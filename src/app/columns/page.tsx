@@ -1,0 +1,52 @@
+import type { Metadata } from "next";
+import Link from "next/link";
+import { getPostsByColumn } from "@/lib/posts";
+import { COLUMNS } from "@/lib/site";
+
+export const metadata: Metadata = {
+  title: "栏目总览 Columns",
+  description: "手感、显示、声音、软件、随笔五个固定栏目。",
+};
+
+export default function ColumnsPage() {
+  return (
+    <div className="page-shell">
+      <div className="page-header">
+        <div className="page-kicker">Columns · 栏目总览</div>
+        <h1 className="page-title">
+          Five lenses on daily hardware
+          <span className="cjk">五个栏目，五种偏心打光的切口</span>
+        </h1>
+        <p className="page-deck">
+          不按发布会节奏切分内容，而是按真实使用里最先被感知的五个维度归档：手感、显示、声音、软件与随笔。
+        </p>
+      </div>
+
+      {COLUMNS.map((col) => {
+        const list = getPostsByColumn(col.id);
+        return (
+          <section key={col.id} className="topic-band">
+            <div>
+              <div className="topic-kicker">{col.en} · {list.length} 篇</div>
+              <Link href={`/columns/${col.id}`} className="topic-title">
+                {col.en}
+                <span className="cjk">{col.zh}</span>
+              </Link>
+              <p className="topic-deck">{col.longDeck}</p>
+            </div>
+            <ul className="topic-list">
+              {list.map((post) => (
+                <li key={post.slug}>
+                  <Link href={`/articles/${post.slug}`}>
+                    {post.enTitle}
+                    <span className="sm">{post.title} · {post.date}</span>
+                  </Link>
+                </li>
+              ))}
+            </ul>
+          </section>
+        );
+      })}
+    </div>
+  );
+}

@@ -1,0 +1,194 @@
+"use client";
+
+import { useMemo, useState } from "react";
+import { Check, Copy, Download } from "lucide-react";
+import { COLUMNS, TOPICS, type ColumnId, type TopicId } from "@/lib/site";
+import { countWordsAndMinutes, renderMarkdown } from "@/lib/markdown";
+
+const INITIAL_BODY = [
+  "*Good tools recede into the background once your hands learn their rhythm.*",
+  "",
+  "在这里直接用 Markdown 起草「侧光」新稿。右侧会按正文排版实时预览，包含英文导语、中文小节标题与侧光引文块。",
+  "",
+  "## 阴影里的观察",
+  "",
+  "把聚光灯留给发布会，把版面留给使用半年后依然留在手上的细节。写完后可一键导出为带完整 Frontmatter 的 Markdown 文件，直接放入 content/posts/ 目录即可发布。",
+  "",
+  "> Clarity begins when the noise stops.",
+  ">",
+  "> 清晰始于噪音退场的那一刻。",
+].join("\n");
+
+export function StudioClient() {
+  const [title, setTitle] = useState("在斜光里重新打量一块金属");
+  const [enTitle, setEnTitle] = useState("Looking at aluminum under oblique light");
+  const [subtitle, setSubtitle] = useState("一句话副标题，交代这篇笔记最诚实的切口。");
+  const [slug, setSlug] = useState("oblique-light-draft");
+  const [column, setColumn] = useState<ColumnId>("feel");
+  const [topic, setTopic] = useState<TopicId | "">("lid");
+  const [tagsText, setTagsText] = useState("MacBook, 手感, 工艺");
+  const [date, setDate] = useState("2026-12-18");
+  const [body, setBody] = useState(INITIAL_BODY);
+  const [copied, setCopied] = useState(false);
+
+  const stats = useMemo(() => countWordsAndMinutes(body), [body]);
+  const rendered = useMemo(() => renderMarkdown(body), [body]);
+  const colMeta = COLUMNS.find((c) => c.id === column);
+
+  const fullMarkdown = useMemo(() => {
+    const tagList = tagsText
+      .split(/[,，]/)
+      .map((s) => s.trim())
+      .filter(Boolean);
+    const lines = [
+      "---",
+      `title: "${title.replace(/"/g, '\\"')}"`,
+      `enTitle: "${enTitle.replace(/"/g, '\\"')}"`,
+      `subtitle: "${subtitle.replace(/"/g, '\\"')}"`,
+      `date: "${date}"`,
+      `column: "${column}"`,
+      ...(topic ? [`topic: "${topic}"`] : []),
+      `tags: [${tagList.map((t) => `"${t.replace(/"/g, '\\"')}"`).join(", ")}]`,
+      "---",
+      "",
+      body.trim(),
+      "",
+    ];
+    return lines.join("\n");
+  }, [title, enTitle, subtitle, date, column, topic, tagsText, body]);
+
+  const handleCopy = async () => {
+    try {
+      await navigator.clipboard.writeText(fullMarkdown);
+      setCopied(true);
+      setTimeout(() => setCopied(false), 1800);
+    } catch {
+      setCopied(false);
+    }
+  };
+
+  const handleDownload = () => {
+    const safeSlug = (slug.trim() || "sidelight-draft").replace(/[^a-zA-Z0-9-_]/g, "-");
+    const blob = new Blob([fullMarkdown], { type: "text/markdown;charset=utf-8" });
+    const url = URL.createObjectURL(blob);
+    const a = document.createElement("a");
+    a.href = url;
+    a.download = `${safeSlug}.md`;
+    document.body.appendChild(a);
+    a.click();
+    a.remove();
+    URL.revokeObjectURL(url);
+  };
+
+  return (
+    <div className="studio-shell">
+      <div className="studio-bar">
+        <div>
+          <div className="page-kicker" style={{ marginBottom: "0.3rem" }}>
+            Writing Studio · 侧光写作台
+          </div>
+          <h1 style={{ fontFamily: "var(--display)", fontSize: "1.9rem", fontWeight: 600, letterSpacing: "-0.02em" }}>
+            Markdown Editorial Desk
+          </h1>
+        </div>
+        <div className="utility-actions">
+          <button type="button" className="btn btn-ghost" onClick={handleCopy}>
+            {copied ? <Check size={13} /> : <Copy size={13} />}
+            <span>{copied ? "已复制 Markdown" : "复制全文"}</span>
+          </button>
+          <button type="button" className="btn btn-primary" onClick={handleDownload}>
+            <Download size={13} />
+            <span>导出 .md 文件</span>
+          </button>
+        </div>
+      </div>
+
+      <div className="studio-meta-grid">
+        <div className="field-box">
+          <label htmlFor="st-title">中文标题</label>
+          <input id="st-title" value={title} onChange={(e) => setTitle(e.target.value)} />
+        </div>
+        <div className="field-box">
+          <label htmlFor="st-entitle">English Display Title</label>
+          <input id="st-entitle" value={enTitle} onChange={(e) => setEnTitle(e.target.value)} />
+        </div>
+        <div className="field-box">
+          <label htmlFor="st-sub">副标题 / 导语</label>
+          <input id="st-sub" value={subtitle} onChange={(e) => setSubtitle(e.target.value)} />
+        </div>
+        <div className="field-box">
+          <label htmlFor="st-slug">文件名 Slug</label>
+          <input id="st-slug" value={slug} onChange={(e) => setSlug(e.target.value)} />
+        </div>
+        <div className="field-box">
+          <label htmlFor="st-col">栏目 Column</label>
+          <select id="st-col" value={column} onChange={(e) => setColumn(e.target.value as ColumnId)}>
+            {COLUMNS.map((c) => (
+              <option key={c.id} value={c.id}>
+                {c.zh} · {c.en}
+              </option>
+            ))}
+          </select>
+        </div>
+        <div className="field-box">
+          <label htmlFor="st-topic">专题 Topic（可选）</label>
+          <select id="st-topic" value={topic} onChange={(e) => setTopic(e.target.value as TopicId | "")}>
+            <option value="">不归入专题</option>
+            {TOPICS.map((t) => (
+              <option key={t.id} value={t.id}>
+                {t.zh} · {t.en}
+              </option>
+            ))}
+          </select>
+        </div>
+        <div className="field-box">
+          <label htmlFor="st-tags">标签（逗号分隔）</label>
+          <input id="st-tags" value={tagsText} onChange={(e) => setTagsText(e.target.value)} />
+        </div>
+        <div className="field-box">
+          <label htmlFor="st-date">发布日期</label>
+          <input id="st-date" type="date" value={date} onChange={(e) => setDate(e.target.value)} />
+        </div>
+      </div>
+
+      <div className="studio-split">
+        <div className="studio-pane">
+          <div className="studio-pane-head">
+            <span>Markdown Source</span>
+            <span>
+              {stats.words} 字 · 约 {stats.readingMinutes} 分钟阅读
+            </span>
+          </div>
+          <textarea
+            className="studio-textarea"
+            value={body}
+            onChange={(e) => setBody(e.target.value)}
+            aria-label="Markdown 正文编辑区"
+          />
+        </div>
+
+        <div className="studio-pane">
+          <div className="studio-pane-head">
+            <span>Live Sidelight Preview · 实时排版预览</span>
+            <span>{colMeta ? `${colMeta.en} · ${colMeta.zh}` : ""}</span>
+          </div>
+          <div className="studio-preview">
+            <div className="article-kicker">
+              {colMeta?.en} · {colMeta?.zh} · {date}
+            </div>
+            <h2 className="article-h1" style={{ fontSize: "clamp(1.7rem, 3vw, 2.4rem)" }}>
+              {enTitle || "Untitled"}
+            </h2>
+            <div className="article-zh-title" style={{ fontSize: "1.35rem" }}>
+              {title || "未命名文章"}
+            </div>
+            <p className="article-deck" style={{ fontSize: "0.95rem" }}>
+              {subtitle}
+            </p>
+            <div className="prose" data-font-size="md" dangerouslySetInnerHTML={{ __html: rendered.html }} />
+          </div>
+        </div>
+      </div>
+    </div>
+  );
+}
