@@ -196,7 +196,11 @@ export function StudioClient() {
               </button>
             </div>
             <span className="studio-counter">
-              {stats.words} 字 · 约 {stats.readingMinutes} 分钟
+              <span className="status-dot" aria-hidden="true" />
+              <span className="studio-counter-label">READY</span>
+              <span>{String(stats.words).padStart(4, "0")} 字</span>
+              <span className="studio-counter-sep">/</span>
+              <span>≈ {String(stats.readingMinutes).padStart(2, "0")} MIN</span>
             </span>
           </div>
           <textarea

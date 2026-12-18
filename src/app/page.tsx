@@ -15,7 +15,7 @@ export default function HomePage() {
 
       <div className="home-body">
         {/* Asymmetric Lead Feature with Bespoke Editorial Plate */}
-        <section id="lead-feature" className="feature">
+        <section id="lead-feature" className="feature is-registered">
           <div className="feature-grid">
             <div className="feature-copy">
               <div className="feature-label">
@@ -52,7 +52,7 @@ export default function HomePage() {
             <h2>In this issue</h2>
             <span className="meta">SEVEN SELECTED NOTES</span>
           </div>
-          <div className="stories">
+          <div className="stories is-telemetry">
             {issuePosts.map((post, i) => {
               const num = String(i + 1).padStart(2, "0");
               const isWide = i === 0;
@@ -122,7 +122,7 @@ export default function HomePage() {
                 return (
                   <div key={topic.id} className="dark-topic-card">
                     <div className="dark-topic-head">
-                      <span className="dark-topic-num">0{idx + 1}</span>
+                      <span className="dark-topic-num">TOPIC // 0{idx + 1}</span>
                       <span className="dark-topic-count">{topicPosts.length} 篇</span>
                     </div>
                     <Link href={`/topics/${topic.id}`} className="dark-topic-title">
