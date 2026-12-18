@@ -1,7 +1,8 @@
 import Link from "next/link";
-import { CoverSidelightSvg } from "@/components/SidelightArt";
+import { CoverHero } from "@/components/CoverHero";
+import { EditorialPlate } from "@/components/EditorialPlate";
 import { getAllPosts, getLeadPost, getPostsByColumn, getPostsByTopic } from "@/lib/posts";
-import { COLUMNS, SITE, TOPICS } from "@/lib/site";
+import { COLUMNS, TOPICS } from "@/lib/site";
 
 export default function HomePage() {
   const posts = getAllPosts();
@@ -10,49 +11,42 @@ export default function HomePage() {
 
   return (
     <>
-      <section className="cover">
-        <div className="cover-copy">
-          <div className="cover-kicker">APPLE ECOSYSTEM · FIELD NOTES</div>
-          <div className="cover-titles">
-            <h1 className="cover-zh">侧光</h1>
-            <div className="cover-en">
-              SIDE<em>LIGHT</em>
-            </div>
-          </div>
-          <p className="cover-deck">{SITE.tagline}</p>
-          <div className="cover-actions">
-            <Link href={`/articles/${lead.slug}`} className="cover-cta">
-              Read the lead →
-            </Link>
-            <Link href="/archive" className="cover-cta cover-cta-muted">
-              All {posts.length} Notes
-            </Link>
-          </div>
-        </div>
-        <div className="cover-art">
-          <CoverSidelightSvg />
-        </div>
-      </section>
+      <CoverHero leadSlug={lead.slug} totalPosts={posts.length} />
 
       <div className="home-body">
-        <section className="feature">
-          <div className="feature-label">Lead · {lead.columnEn} · {lead.columnZh}</div>
-          <Link href={`/articles/${lead.slug}`}>
-            <h2 className="feature-title">
-              When the hinge <em>forgets</em> to announce itself
-              <span className="cjk">{lead.subtitle}</span>
-            </h2>
-          </Link>
-          <div className="feature-row">
-            <p className="feature-deck">
-              不写跑分。写金属与阻尼如何悄悄对齐呼吸——以及「好用」怎样藏进机械公差与经年手感。
-            </p>
-            <Link href={`/articles/${lead.slug}`} className="feature-go">
-              Continue <span />
+        {/* Asymmetric Lead Feature with Bespoke Editorial Plate */}
+        <section id="lead-feature" className="feature">
+          <div className="feature-grid">
+            <div className="feature-copy">
+              <div className="feature-label">
+                Lead Essay · {lead.columnEn} · {lead.columnZh} · {lead.date}
+              </div>
+              <Link href={`/articles/${lead.slug}`} className="feature-title-link">
+                <h2 className="feature-title">
+                  When the hinge <em>forgets</em> to announce itself
+                  <span className="cjk">{lead.subtitle}</span>
+                </h2>
+              </Link>
+              <p className="feature-deck">
+                不写跑分。写金属与阻尼如何悄悄对齐呼吸——以及「好用」怎样藏进机械公差与经年手感。
+              </p>
+              <div className="feature-meta-row">
+                <Link href={`/articles/${lead.slug}`} className="feature-go">
+                  Read Essay <span />
+                </Link>
+                <span className="feature-stats">
+                  {lead.words} 字 · 约 {lead.readingMinutes} 分钟阅读
+                </span>
+              </div>
+            </div>
+
+            <Link href={`/articles/${lead.slug}`} className="feature-plate-link" aria-label={lead.title}>
+              <EditorialPlate column={lead.column} aspect="card" showCaption />
             </Link>
           </div>
         </section>
 
+        {/* Numbered Editorial Index */}
         <section className="sec">
           <div className="sec-head">
             <h2>In this issue</h2>
@@ -71,7 +65,7 @@ export default function HomePage() {
                   <div className="story-num">{num}</div>
                   <div className="story-body">
                     <div className="story-cat">
-                      {post.columnEn} · {post.columnZh}
+                      {post.columnEn} · {post.columnZh} · {post.date}
                     </div>
                     <div className="story-title">
                       {post.enTitle}
@@ -85,60 +79,75 @@ export default function HomePage() {
           </div>
         </section>
 
+        {/* Five Columns Showcase */}
         <section className="sec">
           <div className="sec-head">
             <h2>Columns</h2>
             <Link href="/columns">All columns →</Link>
           </div>
           <div className="col-strip">
-            {COLUMNS.map((col) => {
+            {COLUMNS.map((col, idx) => {
               const count = getPostsByColumn(col.id).length;
               return (
                 <Link key={col.id} href={`/columns/${col.id}`} className="col-card">
                   <div>
+                    <div className="col-index">0{idx + 1}</div>
                     <div className="en">{col.en}</div>
                     <div className="zh">{col.zh}</div>
                     <p className="deck">{col.deck}</p>
                   </div>
-                  <div className="count">{count} notes</div>
+                  <div className="count">{count} notes →</div>
                 </Link>
               );
             })}
           </div>
         </section>
 
-        <section className="sec">
-          <div className="sec-head">
-            <h2>Topics</h2>
-            <Link href="/topics">All topics →</Link>
-          </div>
-          {TOPICS.map((topic) => {
-            const topicPosts = getPostsByTopic(topic.id);
-            return (
-              <div key={topic.id} className="topic-band">
-                <div>
-                  <div className="topic-kicker">Curated Topic · {topicPosts.length} 篇</div>
-                  <Link href={`/topics/${topic.id}`} className="topic-title">
-                    {topic.en}
-                    <span className="cjk">{topic.zh}</span>
-                  </Link>
-                  <p className="topic-deck">{topic.deck}</p>
+        {/* Dark Obsidian Curated Topics Band (Dramatic Light–Dark–Light Magazine Pacing) */}
+        <section id="topics-band" className="dark-band">
+          <div className="dark-band-inner">
+            <div className="sec-head">
+              <div>
+                <div className="cover-kicker" style={{ marginBottom: "0.45rem" }}>
+                  CURATED READING PATHS
                 </div>
-                <ul className="topic-list">
-                  {topicPosts.map((post) => (
-                    <li key={post.slug}>
-                      <Link href={`/articles/${post.slug}`}>
-                        {post.enTitle}
-                        <span className="sm">{post.title} · {post.date}</span>
-                      </Link>
-                    </li>
-                  ))}
-                </ul>
+                <h2>Topics in Shadow</h2>
               </div>
-            );
-          })}
+              <Link href="/topics">All topics →</Link>
+            </div>
+
+            <div className="dark-topics-grid">
+              {TOPICS.map((topic, idx) => {
+                const topicPosts = getPostsByTopic(topic.id);
+                return (
+                  <div key={topic.id} className="dark-topic-card">
+                    <div className="dark-topic-head">
+                      <span className="dark-topic-num">0{idx + 1}</span>
+                      <span className="dark-topic-count">{topicPosts.length} 篇</span>
+                    </div>
+                    <Link href={`/topics/${topic.id}`} className="dark-topic-title">
+                      {topic.en}
+                      <span className="cjk">{topic.zh}</span>
+                    </Link>
+                    <p className="dark-topic-deck">{topic.deck}</p>
+                    <ul className="dark-topic-list">
+                      {topicPosts.slice(0, 4).map((post) => (
+                        <li key={post.slug}>
+                          <Link href={`/articles/${post.slug}`}>
+                            <span className="dt-zh">{post.title}</span>
+                            <span className="dt-date">{post.date}</span>
+                          </Link>
+                        </li>
+                      ))}
+                    </ul>
+                  </div>
+                );
+              })}
+            </div>
+          </div>
         </section>
 
+        {/* Complete Index + RSS & Writing Studio Callout */}
         <section className="sec">
           <div className="sec-head">
             <h2>Complete Index</h2>
@@ -160,6 +169,9 @@ export default function HomePage() {
 
           <div className="utility-band">
             <div>
+              <div className="page-kicker" style={{ marginBottom: "0.35rem" }}>
+                SUBSCRIBE & AUTHORING
+              </div>
               <h3>订阅侧光，或直接起草下一篇笔记</h3>
               <p>支持标准 RSS 2.0 阅读器订阅，也内置了与本站排版一致的 Markdown 写作台。</p>
             </div>

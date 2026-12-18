@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import Link from "next/link";
+import { EditorialPlate } from "@/components/EditorialPlate";
 import { getPostsByColumn } from "@/lib/posts";
 import { COLUMNS } from "@/lib/site";
 
@@ -33,6 +34,11 @@ export default function ColumnsPage() {
                 <span className="cjk">{col.zh}</span>
               </Link>
               <p className="topic-deck">{col.longDeck}</p>
+              <div style={{ marginTop: "1.35rem", maxWidth: "24rem" }}>
+                <Link href={`/columns/${col.id}`} aria-label={`进入 ${col.zh} 栏目`}>
+                  <EditorialPlate column={col.id} aspect="compact" />
+                </Link>
+              </div>
             </div>
             <ul className="topic-list">
               {list.map((post) => (

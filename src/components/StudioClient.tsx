@@ -1,9 +1,11 @@
 "use client";
 
-import { useMemo, useState } from "react";
+import { useMemo, useRef, useState } from "react";
 import { Check, Copy, Download } from "lucide-react";
 import { COLUMNS, TOPICS, type ColumnId, type TopicId } from "@/lib/site";
 import { countWordsAndMinutes, renderMarkdown } from "@/lib/markdown";
+
+type PreviewTheme = "light" | "sepia" | "dark";
 
 const INITIAL_BODY = [
   "*Good tools recede into the background once your hands learn their rhythm.*",
@@ -29,11 +31,30 @@ export function StudioClient() {
   const [tagsText, setTagsText] = useState("MacBook, 手感, 工艺");
   const [date, setDate] = useState("2026-12-18");
   const [body, setBody] = useState(INITIAL_BODY);
+  const [previewTheme, setPreviewTheme] = useState<PreviewTheme>("light");
   const [copied, setCopied] = useState(false);
+  const textareaRef = useRef<HTMLTextAreaElement>(null);
 
   const stats = useMemo(() => countWordsAndMinutes(body), [body]);
   const rendered = useMemo(() => renderMarkdown(body), [body]);
   const colMeta = COLUMNS.find((c) => c.id === column);
+
+  const insertSnippet = (snippet: string) => {
+    const el = textareaRef.current;
+    if (!el) {
+      setBody((prev) => `${prev}\n\n${snippet}`);
+      return;
+    }
+    const start = el.selectionStart;
+    const end = el.selectionEnd;
+    const next = body.slice(0, start) + snippet + body.slice(end);
+    setBody(next);
+    setTimeout(() => {
+      el.focus();
+      const pos = start + snippet.length;
+      el.setSelectionRange(pos, pos);
+    }, 10);
+  };
 
   const fullMarkdown = useMemo(() => {
     const tagList = tagsText
@@ -87,7 +108,7 @@ export function StudioClient() {
           <div className="page-kicker" style={{ marginBottom: "0.3rem" }}>
             Writing Studio · 侧光写作台
           </div>
-          <h1 style={{ fontFamily: "var(--display)", fontSize: "1.9rem", fontWeight: 600, letterSpacing: "-0.02em" }}>
+          <h1 style={{ fontFamily: "var(--display)", fontSize: "2.05rem", fontWeight: 600, letterSpacing: "-0.025em" }}>
             Markdown Editorial Desk
           </h1>
         </div>
@@ -103,63 +124,83 @@ export function StudioClient() {
         </div>
       </div>
 
-      <div className="studio-meta-grid">
-        <div className="field-box">
-          <label htmlFor="st-title">中文标题</label>
-          <input id="st-title" value={title} onChange={(e) => setTitle(e.target.value)} />
-        </div>
-        <div className="field-box">
-          <label htmlFor="st-entitle">English Display Title</label>
-          <input id="st-entitle" value={enTitle} onChange={(e) => setEnTitle(e.target.value)} />
-        </div>
-        <div className="field-box">
-          <label htmlFor="st-sub">副标题 / 导语</label>
-          <input id="st-sub" value={subtitle} onChange={(e) => setSubtitle(e.target.value)} />
-        </div>
-        <div className="field-box">
-          <label htmlFor="st-slug">文件名 Slug</label>
-          <input id="st-slug" value={slug} onChange={(e) => setSlug(e.target.value)} />
-        </div>
-        <div className="field-box">
-          <label htmlFor="st-col">栏目 Column</label>
-          <select id="st-col" value={column} onChange={(e) => setColumn(e.target.value as ColumnId)}>
-            {COLUMNS.map((c) => (
-              <option key={c.id} value={c.id}>
-                {c.zh} · {c.en}
-              </option>
-            ))}
-          </select>
-        </div>
-        <div className="field-box">
-          <label htmlFor="st-topic">专题 Topic（可选）</label>
-          <select id="st-topic" value={topic} onChange={(e) => setTopic(e.target.value as TopicId | "")}>
-            <option value="">不归入专题</option>
-            {TOPICS.map((t) => (
-              <option key={t.id} value={t.id}>
-                {t.zh} · {t.en}
-              </option>
-            ))}
-          </select>
-        </div>
-        <div className="field-box">
-          <label htmlFor="st-tags">标签（逗号分隔）</label>
-          <input id="st-tags" value={tagsText} onChange={(e) => setTagsText(e.target.value)} />
-        </div>
-        <div className="field-box">
-          <label htmlFor="st-date">发布日期</label>
-          <input id="st-date" type="date" value={date} onChange={(e) => setDate(e.target.value)} />
+      <div className="studio-meta-card">
+        <div className="studio-meta-grid">
+          <div className="field-box">
+            <label htmlFor="st-title">中文标题</label>
+            <input id="st-title" value={title} onChange={(e) => setTitle(e.target.value)} />
+          </div>
+          <div className="field-box">
+            <label htmlFor="st-entitle">English Display Title</label>
+            <input id="st-entitle" value={enTitle} onChange={(e) => setEnTitle(e.target.value)} />
+          </div>
+          <div className="field-box">
+            <label htmlFor="st-sub">副标题 / 导语</label>
+            <input id="st-sub" value={subtitle} onChange={(e) => setSubtitle(e.target.value)} />
+          </div>
+          <div className="field-box">
+            <label htmlFor="st-slug">文件名 Slug</label>
+            <input id="st-slug" value={slug} onChange={(e) => setSlug(e.target.value)} />
+          </div>
+          <div className="field-box">
+            <label htmlFor="st-col">栏目 Column</label>
+            <select id="st-col" value={column} onChange={(e) => setColumn(e.target.value as ColumnId)}>
+              {COLUMNS.map((c) => (
+                <option key={c.id} value={c.id}>
+                  {c.zh} · {c.en}
+                </option>
+              ))}
+            </select>
+          </div>
+          <div className="field-box">
+            <label htmlFor="st-topic">专题 Topic（可选）</label>
+            <select id="st-topic" value={topic} onChange={(e) => setTopic(e.target.value as TopicId | "")}>
+              <option value="">不归入专题</option>
+              {TOPICS.map((t) => (
+                <option key={t.id} value={t.id}>
+                  {t.zh} · {t.en}
+                </option>
+              ))}
+            </select>
+          </div>
+          <div className="field-box">
+            <label htmlFor="st-tags">标签（逗号分隔）</label>
+            <input id="st-tags" value={tagsText} onChange={(e) => setTagsText(e.target.value)} />
+          </div>
+          <div className="field-box">
+            <label htmlFor="st-date">发布日期</label>
+            <input id="st-date" type="date" value={date} onChange={(e) => setDate(e.target.value)} />
+          </div>
         </div>
       </div>
 
       <div className="studio-split">
         <div className="studio-pane">
           <div className="studio-pane-head">
-            <span>Markdown Source</span>
-            <span>
-              {stats.words} 字 · 约 {stats.readingMinutes} 分钟阅读
+            <div className="studio-format-bar" role="toolbar" aria-label="Markdown 快捷插入">
+              <button type="button" className="fmt-btn" onClick={() => insertSnippet("\n## 新小节标题\n\n")}>
+                H2
+              </button>
+              <button type="button" className="fmt-btn" onClick={() => insertSnippet("\n*English italic epigraph.*\n\n")}>
+                斜体导语
+              </button>
+              <button
+                type="button"
+                className="fmt-btn"
+                onClick={() => insertSnippet("\n> Pull-quote in English.\n>\n> 中文引文释义。\n\n")}
+              >
+                引文
+              </button>
+              <button type="button" className="fmt-btn" onClick={() => insertSnippet("\n---\n\n")}>
+                分割线
+              </button>
+            </div>
+            <span className="studio-counter">
+              {stats.words} 字 · 约 {stats.readingMinutes} 分钟
             </span>
           </div>
           <textarea
+            ref={textareaRef}
             className="studio-textarea"
             value={body}
             onChange={(e) => setBody(e.target.value)}
@@ -167,16 +208,33 @@ export function StudioClient() {
           />
         </div>
 
-        <div className="studio-pane">
+        <div className={`studio-pane studio-preview-pane is-${previewTheme}`}>
           <div className="studio-pane-head">
-            <span>Live Sidelight Preview · 实时排版预览</span>
-            <span>{colMeta ? `${colMeta.en} · ${colMeta.zh}` : ""}</span>
+            <span>Live Sidelight Preview · {colMeta?.zh}</span>
+            <div className="seg-control seg-compact" role="group" aria-label="预览底色">
+              {(
+                [
+                  { id: "light", label: "冷白" },
+                  { id: "sepia", label: "纸暖" },
+                  { id: "dark", label: "夜读" },
+                ] as const
+              ).map((t) => (
+                <button
+                  key={t.id}
+                  type="button"
+                  className={`seg-btn ${previewTheme === t.id ? "is-active" : ""}`}
+                  onClick={() => setPreviewTheme(t.id)}
+                >
+                  {t.label}
+                </button>
+              ))}
+            </div>
           </div>
           <div className="studio-preview">
             <div className="article-kicker">
               {colMeta?.en} · {colMeta?.zh} · {date}
             </div>
-            <h2 className="article-h1" style={{ fontSize: "clamp(1.7rem, 3vw, 2.4rem)" }}>
+            <h2 className="article-h1" style={{ fontSize: "clamp(1.7rem, 2.8vw, 2.35rem)" }}>
               {enTitle || "Untitled"}
             </h2>
             <div className="article-zh-title" style={{ fontSize: "1.35rem" }}>

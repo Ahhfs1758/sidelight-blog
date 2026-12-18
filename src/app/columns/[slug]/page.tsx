@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { notFound } from "next/navigation";
+import { EditorialPlate } from "@/components/EditorialPlate";
 import { getPostsByColumn } from "@/lib/posts";
 import { COLUMNS, getColumnMeta } from "@/lib/site";
 
@@ -38,13 +39,18 @@ export default async function ColumnDetailPage({
       <Link href="/columns" className="back-link">
         ← All Columns
       </Link>
-      <div className="page-header">
-        <div className="page-kicker">Column · {col.en} · {posts.length} 篇</div>
-        <h1 className="page-title">
-          {col.en}
-          <span className="cjk">{col.zh}</span>
-        </h1>
-        <p className="page-deck">{col.longDeck}</p>
+      <div className="page-header column-header-grid">
+        <div>
+          <div className="page-kicker">Column · {col.en} · {posts.length} 篇</div>
+          <h1 className="page-title">
+            {col.en}
+            <span className="cjk">{col.zh}</span>
+          </h1>
+          <p className="page-deck">{col.longDeck}</p>
+        </div>
+        <div className="column-header-plate">
+          <EditorialPlate column={col.id} aspect="card" showCaption />
+        </div>
       </div>
 
       <div className="stories">

@@ -1,11 +1,18 @@
 import type { Metadata } from "next";
 import Link from "next/link";
+import { EditorialPlate } from "@/components/EditorialPlate";
 import { getPostsByTopic } from "@/lib/posts";
-import { TOPICS } from "@/lib/site";
+import { TOPICS, type ColumnId } from "@/lib/site";
 
 export const metadata: Metadata = {
   title: "专题 Topics",
   description: "跨栏目策展的长期主题合集：合上与打开、光与可读、声音与安静。",
+};
+
+const TOPIC_PLATE: Record<string, ColumnId> = {
+  lid: "feel",
+  light: "display",
+  quiet: "audio",
 };
 
 export default function TopicsPage() {
@@ -33,6 +40,11 @@ export default function TopicsPage() {
                 <span className="cjk">{topic.zh}</span>
               </Link>
               <p className="topic-deck">{topic.longDeck}</p>
+              <div style={{ marginTop: "1.35rem", maxWidth: "24rem" }}>
+                <Link href={`/topics/${topic.id}`} aria-label={`进入专题 ${topic.zh}`}>
+                  <EditorialPlate column={TOPIC_PLATE[topic.id] ?? "essay"} aspect="compact" />
+                </Link>
+              </div>
             </div>
             <ul className="topic-list">
               {list.map((post) => (

@@ -151,6 +151,7 @@ export function SiteHeader({ searchDocs }: { searchDocs: SearchDocument[] }) {
       </header>
 
       <div className={`nav-drawer ${drawerOpen ? "is-open" : ""}`} aria-hidden={!drawerOpen}>
+        <div className="nav-drawer-kicker">SIDELIGHT · NAVIGATION</div>
         {NAV_ITEMS.map((item) => {
           const active =
             item.href === "/"
@@ -169,12 +170,14 @@ export function SiteHeader({ searchDocs }: { searchDocs: SearchDocument[] }) {
         })}
         <button
           type="button"
+          className="nav-drawer-search"
           onClick={() => {
             setDrawerOpen(false);
             setCmdkOpen(true);
           }}
         >
-          Quick Search (⌘K)
+          <Search size={15} />
+          <span>Quick Search (⌘K)</span>
         </button>
       </div>
 
@@ -190,7 +193,7 @@ export function SiteHeader({ searchDocs }: { searchDocs: SearchDocument[] }) {
         >
           <div className="cmdk-modal" onKeyDown={handleModalKeyDown}>
             <div className="cmdk-top">
-              <Search size={16} style={{ opacity: 0.6 }} />
+              <Search size={16} style={{ opacity: 0.55 }} />
               <input
                 ref={inputRef}
                 value={query}
@@ -231,7 +234,7 @@ export function SiteHeader({ searchDocs }: { searchDocs: SearchDocument[] }) {
               )}
             </div>
             <div className="cmdk-foot">
-              <span>↑↓ 选择 · Enter 打开</span>
+              <span>↑↓ 切换 · ↵ 打开 · ESC 关闭</span>
               <Link
                 href={query.trim() ? `/search?q=${encodeURIComponent(query.trim())}` : "/search"}
                 onClick={() => setCmdkOpen(false)}

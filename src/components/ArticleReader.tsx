@@ -4,7 +4,7 @@ import Link from "next/link";
 import { useEffect, useState } from "react";
 import { Check, Link2 } from "lucide-react";
 import type { PostFull, PostSummary } from "@/lib/posts";
-import { ArticleFigureSvg } from "./SidelightArt";
+import { EditorialPlate } from "./EditorialPlate";
 
 type ReadingTheme = "light" | "sepia" | "dark";
 type FontSize = "sm" | "md" | "lg";
@@ -96,7 +96,7 @@ export function ArticleReader({
           setActiveId(visible[0].target.id);
         }
       },
-      { rootMargin: "-90px 0px -65% 0px", threshold: 0.01 }
+      { rootMargin: "-100px 0px -65% 0px", threshold: 0.01 }
     );
 
     headings.forEach((h) => observer.observe(h));
@@ -118,18 +118,18 @@ export function ArticleReader({
       <div className="reading-progress" style={{ width: `${progress}%` }} aria-hidden="true" />
 
       <div className="article-wrap">
-        <div className="article-top-bar">
+        <div className="article-sticky-bar">
           <Link href="/" className="back-link" style={{ marginBottom: 0 }}>
             ← Index
           </Link>
 
           <div className="prefs-bar" aria-label="阅读偏好设置">
-            <div className="prefs-group" role="group" aria-label="字号">
+            <div className="seg-control" role="group" aria-label="字号">
               {(["sm", "md", "lg"] as const).map((sz) => (
                 <button
                   key={sz}
                   type="button"
-                  className={`prefs-btn ${fontSize === sz ? "is-active" : ""}`}
+                  className={`seg-btn ${fontSize === sz ? "is-active" : ""}`}
                   onClick={() => setFontSize(sz)}
                 >
                   {sz === "sm" ? "S" : sz === "md" ? "M" : "L"}
@@ -137,7 +137,7 @@ export function ArticleReader({
               ))}
             </div>
 
-            <div className="prefs-group" role="group" aria-label="阅读底色">
+            <div className="seg-control" role="group" aria-label="阅读底色">
               {(
                 [
                   { id: "light", label: "冷白" },
@@ -148,7 +148,7 @@ export function ArticleReader({
                 <button
                   key={t.id}
                   type="button"
-                  className={`prefs-btn ${theme === t.id ? "is-active" : ""}`}
+                  className={`seg-btn ${theme === t.id ? "is-active" : ""}`}
                   onClick={() => setTheme(t.id)}
                 >
                   {t.label}
@@ -156,14 +156,9 @@ export function ArticleReader({
               ))}
             </div>
 
-            <button
-              type="button"
-              className="prefs-btn"
-              style={{ border: "1px solid var(--line-strong)", borderRadius: 2 }}
-              onClick={handleCopyLink}
-            >
+            <button type="button" className="copy-pill" onClick={handleCopyLink}>
               {copied ? <Check size={12} /> : <Link2 size={12} />}
-              <span>{copied ? "已复制链接" : "复制链接"}</span>
+              <span>{copied ? "已复制" : "复制链接"}</span>
             </button>
           </div>
         </div>
@@ -200,12 +195,9 @@ export function ArticleReader({
               </div>
             </header>
 
-            {post.figure === "sidelight" && (
-              <figure className="article-figure">
-                <ArticleFigureSvg />
-                <figcaption>铝边缘上的一道侧光——机械倒角与明暗交界。</figcaption>
-              </figure>
-            )}
+            <div className="article-plate-wrap">
+              <EditorialPlate column={post.column} aspect="wide" showCaption />
+            </div>
 
             <div
               className="prose"
