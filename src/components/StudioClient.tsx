@@ -8,13 +8,13 @@ import { countWordsAndMinutes, renderMarkdown } from "@/lib/markdown";
 type PreviewTheme = "light" | "sepia" | "dark";
 
 const INITIAL_BODY = [
-  "*Good tools recede into the background once your hands learn their rhythm.*",
+  "*True lacquer never shouts in direct light; it waits for an oblique beam to reveal its depth.*",
   "",
   "在这里直接用 Markdown 起草「侧光」新稿。右侧会按正文排版实时预览，包含英文导语、中文小节标题与侧光引文块。",
   "",
   "## 阴影里的观察",
   "",
-  "把聚光灯留给发布会，把版面留给使用半年后依然留在手上的细节。写完后可一键导出为带完整 Frontmatter 的 Markdown 文件，直接放入 content/posts/ 目录即可发布。",
+  "不在正光里追逐浮艳，把版面留给胎骨、灰料、荫房固化与推光幽光。写完后可一键导出为带完整 Frontmatter 的 Markdown 文件，直接放入 content/posts/ 目录即可发布。",
   "",
   "> Clarity begins when the noise stops.",
   ">",
@@ -22,13 +22,13 @@ const INITIAL_BODY = [
 ].join("\n");
 
 export function StudioClient() {
-  const [title, setTitle] = useState("在斜光里重新打量一块金属");
-  const [enTitle, setEnTitle] = useState("Looking at aluminum under oblique light");
-  const [subtitle, setSubtitle] = useState("一句话副标题，交代这篇笔记最诚实的切口。");
-  const [slug, setSlug] = useState("oblique-light-draft");
-  const [column, setColumn] = useState<ColumnId>("feel");
-  const [topic, setTopic] = useState<TopicId | "">("lid");
-  const [tagsText, setTagsText] = useState("MacBook, 手感, 工艺");
+  const [title, setTitle] = useState("荫房出漆后的第一道细炭推磨");
+  const [enTitle, setEnTitle] = useState("First charcoal polish out of the curing room");
+  const [subtitle, setSubtitle] = useState("当漆膜刚过指干，细炭与水如何在暗处磨出第一层温润。");
+  const [slug, setSlug] = useState("charcoal-polish-draft");
+  const [column, setColumn] = useState<ColumnId>("lacquer");
+  const [topic, setTopic] = useState<TopicId | "">("luster");
+  const [tagsText, setTagsText] = useState("大漆, 推光, 荫房");
   const [date, setDate] = useState("2026-12-18");
   const [body, setBody] = useState(INITIAL_BODY);
   const [previewTheme, setPreviewTheme] = useState<PreviewTheme>("light");

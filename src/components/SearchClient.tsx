@@ -57,7 +57,7 @@ export function SearchClient({ docs, initialQuery = "" }: { docs: SearchDocument
           className="search-input"
           value={query}
           onChange={(e) => setQuery(e.target.value)}
-          placeholder="输入关键词检索标题、副标题、标签或全文内容（如：铰链、夜读、降噪、纳米纹理、Spotlight）…"
+          placeholder="输入关键词检索标题、副标题、标签或全文内容（如：荫房、脱胎夹纻、剔红、薄螺钿、蛇腹断）…"
           aria-label="全文搜索"
         />
       </div>

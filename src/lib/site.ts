@@ -1,5 +1,5 @@
-export type ColumnId = "feel" | "display" | "audio" | "software" | "essay";
-export type TopicId = "lid" | "light" | "quiet";
+export type ColumnId = "lacquer" | "body" | "carving" | "inlay" | "connoisseur";
+export type TopicId = "curing" | "luster" | "layers";
 
 export interface ColumnMeta {
   id: ColumnId;
@@ -21,82 +21,76 @@ export const SITE = {
   zhName: "侧光",
   enName: "SIDELIGHT",
   title: "侧光 SIDELIGHT",
-  tagline: "不追发布会聚光灯——写阴影里才看得见的手感、取舍与经年细节。",
-  description:
-    "IVAN 的苹果生态与消费科技独立专栏。把聚光灯留给发布会，把版面留给手感、显示、声音、软件与经年观察。",
   author: "IVAN",
-  authorBio:
-    "独立科技专栏作者，长期关注苹果生态、硬件工艺、显示可读性与日常软件交互。",
-  url:
-    process.env.NEXT_PUBLIC_SITE_URL ||
-    (process.env.VERCEL_PROJECT_PRODUCTION_URL
-      ? `https://${process.env.VERCEL_PROJECT_PRODUCTION_URL}`
-      : "https://sidelight-blog.vercel.app"),
-  disclaimer: "独立出版物，与 Apple Inc. 无隶属或官方合作关系。",
+  tagline: "不在正光里看浮艳——在斜射的侧光里，端详中国传统大漆的胎骨、层叠与幽光。",
+  description:
+    "IVAN 主理的中国传统漆器工艺研究专栏。围绕大漆、胎骨、雕漆、镶嵌与器韵五个维度，记录荫房固化、脱胎夹纻、剔红剔犀、薄螺钿与宋元素漆的工艺细节。",
+  url: process.env.NEXT_PUBLIC_SITE_URL || "https://sidelight-blog-pi.vercel.app",
+  disclaimer: "独立工艺研究出版物，所有田野笔记、器物观察与技法拆解均为原创整理。",
 } as const;
 
 export const COLUMNS: ColumnMeta[] = [
   {
-    id: "feel",
-    en: "Feel",
-    zh: "手感",
-    deck: "开合、阻尼、触控与经年磨损。",
-    longDeck: "记录那些写不进规格表的机械公差、阻尼曲线、键帽油光与指尖在边缘停顿的半毫米。",
+    id: "lacquer",
+    en: "Raw Urushi",
+    zh: "大漆",
+    deck: "割漆、漆酶固化、荫房温湿度与推光暗光。",
+    longDeck: "回到漆树汁液本身：记录漆酚聚合、荫房温湿博弈、滤漆精制与推光工艺如何造就入木三分的温润幽光。",
   },
   {
-    id: "display",
-    en: "Display",
-    zh: "显示",
-    deck: "可读性、反射、夜读与「看得清」。",
-    longDeck: "在峰值尼特与参数竞赛之外，观察阳光斜射、纳米纹理玻璃与关灯之后的真实可读性。",
+    id: "body",
+    en: "Substrate",
+    zh: "胎骨",
+    deck: "干漆夹纻、木胎挖旋、裱布披灰与灰料梯度。",
+    longDeck: "拆解看不见的底层秩序：脱胎夹纻为何轻而坚韧，木胎如何对抗四季湿胀，瓦灰与鹿角霜怎样逐层托住漆面。",
   },
   {
-    id: "audio",
-    en: "Audio",
-    zh: "声音",
-    deck: "空间音频、降噪与桌面听感。",
-    longDeck: "承认书桌、木面与房间的存在——写声场在日常空间里的边界，以及安静本身的结构。",
+    id: "carving",
+    en: "Carved Lacquer",
+    zh: "雕漆",
+    deck: "剔红百层、剔犀断面、戗金阴刻与填漆。",
+    longDeck: "以刀代笔的厚度美学：从数十乃至百余道髹涂的堆漆耐心，到剔红藏锋、剔犀乌间朱线与戗金勾勒的刀路秩序。",
   },
   {
-    id: "software",
-    en: "Software",
-    zh: "软件",
-    deck: "设置页、沉默改版与肌肉记忆。",
-    longDeck: "追踪没有新闻稿的系统小版本、悄悄迁徙的开关层级，以及长期沉淀下来的键盘节奏。",
+    id: "inlay",
+    en: "Inlay & Gold",
+    zh: "镶嵌",
+    deck: "薄螺钿色散、平脱描金、罩明与犀皮肌理。",
+    longDeck: "当贝壳、金银与色漆沉入同一平面：观察薄螺钿在斜光里的折射、平脱与描金罩明的纵深，以及犀皮漆打磨后的偶然纹理。",
   },
   {
-    id: "essay",
-    en: "Essay",
-    zh: "随笔",
-    deck: "方法、光线与写作立场。",
-    longDeck: "关于偏心打光的观察方法、书桌上的光线日记，以及在第二个秋天重新打量一台机器。",
+    id: "connoisseur",
+    en: "Connoisseurship",
+    zh: "器韵",
+    deck: "宋代一色漆、断纹时间刻度与当代漆器日常。",
+    longDeck: "超越单一技法的长期观看：端详宋代素漆的器沿比例、蛇腹断与冰裂断的时间印记，以及大漆器物在当代书桌上的呼吸。",
   },
 ];
 
 export const TOPICS: TopicMeta[] = [
   {
-    id: "lid",
-    en: "Open & Close",
-    zh: "合上与打开",
-    deck: "铰链、触控边缘、键帽磨损与设置路径——关于开合与触碰的一组笔记。",
+    id: "curing",
+    en: "Shadow & Curing",
+    zh: "荫房与时间",
+    deck: "漆酶、湿热荫房、木胎防裂与经年断纹——漆器与时间签下的契约。",
     longDeck:
-      "一台设备每天被你掀开、敲击、划过、合上几十次。本专题收录关于机械阻尼、玻璃边界、长期磨损与软件交互路径的连续观察。",
+      "大漆不是风干，而是在温暖潮湿的暗处借漆酶缓慢氧化聚合。本专题串联割漆、荫房控制、胎骨防裂与百年断纹，记录时间如何参与每一件漆器的成形与老去。",
   },
   {
-    id: "light",
-    en: "Light & Legibility",
-    zh: "光与可读",
-    deck: "户外、夜读、纳米纹理与偏心打光——可读性在光线里的几种面貌。",
+    id: "luster",
+    en: "Grazing Luster",
+    zh: "侧光与幽光",
+    deck: "推光暗光、薄螺钿色散、描金罩明与宋漆器沿——只在斜光里显形的层次。",
     longDeck:
-      "光线既决定了屏幕能否被看清，也决定了作者的写作立场。从正午街边到午夜台灯，这一组文章讨论光与文字之间的关系。",
+      "正光只照出表面反光，斜射的侧光才显出大漆深处的温润、螺钿的薄片色散与器沿收束的弧度。这组笔记讨论光线如何成为观看漆器的标尺。",
   },
   {
-    id: "quiet",
-    en: "Sound & Quiet",
-    zh: "声音与安静",
-    deck: "空间音频、主动降噪、近场扬声器与克制的更新——关于听觉与安静的秩序。",
+    id: "layers",
+    en: "Strata & Reveal",
+    zh: "层叠与显影",
+    deck: "夹纻麻布、瓦灰梯度、剔红百层、剔犀断面与犀皮打磨——层层叠加后的显影。",
     longDeck:
-      "好的硬件与软件都懂得在恰当的时候保持安静。这一专题把声学观察与克制的产品设计放在同一张书桌上对照阅读。",
+      "漆器是耐心的地层学：麻布、灰料、朱漆、黑漆逐层覆上，再由刻刀或砥石切开显影。本专题记录那些靠层叠与减法共同完成的工艺结构。",
   },
 ];
 

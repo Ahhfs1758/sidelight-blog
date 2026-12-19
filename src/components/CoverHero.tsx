@@ -55,7 +55,7 @@ export function CoverHero({
           {/* eslint-disable-next-line @next/next/no-img-element */}
           <img
             src="/images/cover-hero.webp"
-            alt="深黑背景中，一块倒角钛铝金属块被一道由香槟金过渡到冰蓝的侧光掠过"
+            alt="深黑暗室中，宋式推光黑漆器物边缘在斜射暖香槟侧光下浮现温润幽光与隐约朱漆唇沿"
             width={1280}
             height={720}
             fetchPriority="high"
@@ -104,7 +104,7 @@ export function CoverHero({
 
       <div className="cover-copy">
         <div className="cover-masthead">
-          <span>VOL. 01 · INDEPENDENT APPLE JOURNAL · BY {SITE.author}</span>
+          <span>VOL. 01 · CHINESE LACQUER JOURNAL · BY {SITE.author}</span>
           <span className="cover-masthead-rule" />
           <span>{String(totalPosts).padStart(2, "0")} ESSAYS</span>
         </div>
@@ -112,7 +112,7 @@ export function CoverHero({
         <div className="cover-bottom">
           <div className="cover-kicker">
             <span className="status-dot" aria-hidden="true" />
-            OPTICAL INDEX · {String(totalPosts).padStart(2, "0")} ESSAYS · 05 CHANNELS
+            LACQUER ARCHIVE · {String(totalPosts).padStart(2, "0")} ESSAYS · 05 CRAFTS
           </div>
           <div className="cover-titles">
             <h1 className="cover-zh">侧光</h1>

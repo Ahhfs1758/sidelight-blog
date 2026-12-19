@@ -6,7 +6,7 @@ import { COLUMNS } from "@/lib/site";
 
 export const metadata: Metadata = {
   title: "栏目总览 Columns",
-  description: "手感、显示、声音、软件、随笔五个固定栏目。",
+  description: "大漆、胎骨、雕漆、镶嵌、器韵五个固定工艺栏目。",
 };
 
 export default function ColumnsPage() {
@@ -15,11 +15,11 @@ export default function ColumnsPage() {
       <div className="page-header">
         <div className="page-kicker">Columns · 栏目总览</div>
         <h1 className="page-title">
-          Five lenses on daily hardware
-          <span className="cjk">五个栏目，五种偏心打光的切口</span>
+          Five lenses on Chinese lacquerware
+          <span className="cjk">五个栏目，五道进入大漆工艺的切口</span>
         </h1>
         <p className="page-deck">
-          不按发布会节奏切分内容，而是按真实使用里最先被感知的五个维度归档：手感、显示、声音、软件与随笔。
+          按一件传统漆器从树汁、胎骨到饰面与经年包浆的真实工序归档：大漆、胎骨、雕漆、镶嵌与器韵。
         </p>
       </div>
 

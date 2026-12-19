@@ -2190,3 +2190,46 @@ html[data-reading-theme="dark"] .article-sticky-bar {
   .cover-art { min-height: calc(min(56.25vw, 420px) + 8px); max-height: none; }
   .cover-art .cover-telemetry { top: auto; bottom: 0.2rem; right: 1.25rem; }
 }
+
+/* =========================================================
+   Restrained Cinnabar Vermilion Lacquer Seal Accents
+   ========================================================= */
+:root {
+  --cinnabar: #B83B28;
+  --cinnabar-bright: #C94A34;
+}
+.status-dot {
+  background: var(--cinnabar-bright);
+  box-shadow: 0 0 10px rgba(201, 74, 52, 0.7), 0 0 0 3px rgba(201, 74, 52, 0.16);
+}
+.nav-links a.is-active::after {
+  background: var(--cinnabar-bright);
+  box-shadow: 0 0 8px rgba(201, 74, 52, 0.55);
+}
+.article-progress-bar {
+  background: linear-gradient(90deg, var(--cinnabar) 0%, var(--ember) 55%, var(--sidelight) 100%);
+}
+.feature-label::before {
+  content: "";
+  display: inline-block;
+  width: 6px;
+  height: 6px;
+  border-radius: 999px;
+  background: var(--cinnabar);
+  margin-right: 0.55rem;
+  vertical-align: 1px;
+}
+
+@media (max-width: 560px) {
+  .cover { overflow-x: clip; }
+  .cover-copy { max-width: 100vw; overflow-x: clip; }
+  .cover-masthead { flex-wrap: nowrap; font-size: 8.5px; letter-spacing: 0.11em; }
+  .cover-masthead > span:first-child { white-space: normal; min-width: 0; }
+  .cover-masthead > span:last-child { white-space: nowrap; flex-shrink: 0; }
+  .cover-deck { max-width: 100%; }
+}
+
+@media (max-width: 980px) {
+  .cover { grid-template-columns: minmax(0, 1fr); overflow-x: clip; }
+  .cover-copy, .cover-art { min-width: 0; width: 100%; }
+}

@@ -57,7 +57,7 @@ function parsePostFile(filename: string): PostFull {
   const date = String(data.date ?? "2026-01-01");
   const ym = date.slice(0, 7);
   const year = date.slice(0, 4);
-  const column = (data.column ?? "essay") as ColumnId;
+  const column = (data.column ?? "lacquer") as ColumnId;
   const colMeta = getColumnMeta(column);
   const tags: string[] = Array.isArray(data.tags) ? data.tags.map(String) : [];
   const { words, readingMinutes } = countWordsAndMinutes(content);

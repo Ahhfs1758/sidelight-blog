@@ -23,12 +23,12 @@ export default function HomePage() {
               </div>
               <Link href={`/articles/${lead.slug}`} className="feature-title-link">
                 <h2 className="feature-title">
-                  When the hinge <em>forgets</em> to announce itself
+                  Why polished urushi holds <em>light</em> beneath the surface
                   <span className="cjk">{lead.subtitle}</span>
                 </h2>
               </Link>
               <p className="feature-deck">
-                不写跑分。写金属与阻尼如何悄悄对齐呼吸——以及「好用」怎样藏进机械公差与经年手感。
+                不谈浮艳高光。写漆膜在荫房湿热里凝成温润，又在掌心与细炭的反复推拭间，慢慢沉出入木三分的幽光。
               </p>
               <div className="feature-meta-row">
                 <Link href={`/articles/${lead.slug}`} className="feature-go">
