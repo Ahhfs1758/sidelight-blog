@@ -3,6 +3,7 @@ import { notFound } from "next/navigation";
 import { ArticleReader } from "@/components/ArticleReader";
 import { getAdjacentPosts, getAllPosts, getPostBySlug, getRelatedPosts } from "@/lib/posts";
 import { getTopicMeta } from "@/lib/site";
+import { getCraftSpec } from "@/lib/craft";
 
 export function generateStaticParams() {
   return getAllPosts().map((post) => ({ slug: post.slug }));
@@ -41,6 +42,7 @@ export default async function ArticlePage({
       prev={prev}
       next={next}
       related={related}
+      spec={getCraftSpec(post.slug, post.column)}
       topicLabel={topicMeta ? { id: topicMeta.id, zh: topicMeta.zh, en: topicMeta.en } : undefined}
     />
   );

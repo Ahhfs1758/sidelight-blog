@@ -1,4 +1,5 @@
 import type { ColumnId } from "@/lib/site";
+import { PlateLightbox } from "./PlateLightbox";
 
 const CAPTIONS: Record<ColumnId, { code: string; en: string; zh: string }> = {
   lacquer: { code: "01", en: "PLATE I · RAW URUSHI & LUSTER", zh: "生漆与推光——荫房湿热里凝成的温润暗光。" },
@@ -13,15 +14,17 @@ export function EditorialPlate({
   aspect = "wide",
   showCaption = false,
   customCaption,
+  lightbox = false,
 }: {
   column: ColumnId;
   aspect?: "wide" | "card" | "compact";
   showCaption?: boolean;
   customCaption?: string;
+  lightbox?: boolean;
 }) {
   const caption = CAPTIONS[column] ?? CAPTIONS.lacquer;
 
-  return (
+  const figure = (
     <figure className={"editorial-plate is-" + aspect}>
       <div className="editorial-plate-frame">
         {/* Precision optical blueprint drafting overlay */}
@@ -67,7 +70,7 @@ export function EditorialPlate({
           alt={caption.zh}
           width={1280}
           height={720}
-          loading="lazy"
+          loading={lightbox ? "eager" : "lazy"}
           decoding="async"
         />
       </div>
@@ -79,5 +82,17 @@ export function EditorialPlate({
         </figcaption>
       )}
     </figure>
+  );
+
+  if (!lightbox) return figure;
+
+  return (
+    <PlateLightbox
+      src={"/images/plate-" + column + ".webp"}
+      caption={customCaption ?? caption.zh}
+      code={caption.en}
+    >
+      {figure}
+    </PlateLightbox>
   );
 }

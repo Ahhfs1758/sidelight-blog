@@ -1,10 +1,12 @@
 "use client";
 
 import Link from "next/link";
-import { useEffect, useState } from "react";
+import { Fragment, useEffect, useState } from "react";
 import { Check, Link2 } from "lucide-react";
 import type { PostFull, PostSummary } from "@/lib/posts";
 import { EditorialPlate } from "./EditorialPlate";
+import { CopyLinkButton } from "./CopyLinkButton";
+import type { CraftSpec } from "@/lib/craft";
 
 type ReadingTheme = "light" | "sepia" | "dark";
 type FontSize = "sm" | "md" | "lg";
@@ -18,12 +20,14 @@ export function ArticleReader({
   next,
   related,
   topicLabel,
+  spec,
 }: {
   post: PostFull;
   prev: PostSummary | null;
   next: PostSummary | null;
   related: PostSummary[];
   topicLabel?: { id: string; zh: string; en: string };
+  spec?: CraftSpec;
 }) {
   const [theme, setTheme] = useState<ReadingTheme>("light");
   const [fontSize, setFontSize] = useState<FontSize>("md");
@@ -195,8 +199,37 @@ export function ArticleReader({
               </div>
             </header>
 
+            {spec && (
+              <section className="craft-spec" aria-label="工艺参数笺注">
+                <div className="craft-spec-head">
+                  <span className="craft-spec-dot" aria-hidden="true" />
+                  CRAFT SPEC · 工艺参数笺注
+                </div>
+                <dl className="craft-spec-grid">
+                  <div>
+                    <dt>工艺门类</dt>
+                    <dd>{spec.craft}</dd>
+                  </div>
+                  <div>
+                    <dt>参考荫房温湿度</dt>
+                    <dd className="mono">{spec.curing.split(" · ").map((part, i, arr) => (<Fragment key={part}><span className="nowrap">{part}{i < arr.length - 1 ? " ·" : ""}</span>{i < arr.length - 1 ? " " : ""}</Fragment>))}</dd>
+                  </div>
+                  <div>
+                    <dt>关键工序 / 目数</dt>
+                    <dd>{spec.process}</dd>
+                  </div>
+                  <div>
+                    <dt>层位 · 阅读</dt>
+                    <dd>
+                      {spec.stratum} · 约 {post.readingMinutes} 分钟
+                    </dd>
+                  </div>
+                </dl>
+              </section>
+            )}
+
             <div className="article-plate-wrap">
-              <EditorialPlate column={post.column} aspect="wide" showCaption />
+              <EditorialPlate column={post.column} aspect="wide" showCaption lightbox />
             </div>
 
             <div
@@ -224,11 +257,19 @@ export function ArticleReader({
               </div>
             </nav>
 
+            <div className="article-share">
+              <div>
+                <div className="article-share-kicker">SHARE · 分享本篇</div>
+                <p>若这篇工艺笔记对你有所启发，欢迎把链接转给同样关心大漆的朋友。</p>
+              </div>
+              <CopyLinkButton />
+            </div>
+
             {related.length > 0 && (
               <section className="related-sec" aria-label="相关阅读">
                 <div className="sec-head" style={{ marginBottom: 0 }}>
                   <h2>Related Notes</h2>
-                  <span className="meta">同栏目或同专题延伸阅读</span>
+                  <span className="meta">延伸阅读 · 相关工艺笔记</span>
                 </div>
                 <div className="related-grid">
                   {related.map((item) => (

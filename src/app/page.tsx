@@ -1,6 +1,7 @@
 import Link from "next/link";
 import { CoverHero } from "@/components/CoverHero";
 import { EditorialPlate } from "@/components/EditorialPlate";
+import { StrataExplorer } from "@/components/StrataExplorer";
 import { getAllPosts, getLeadPost, getPostsByColumn, getPostsByTopic } from "@/lib/posts";
 import { COLUMNS, TOPICS } from "@/lib/site";
 
@@ -102,6 +103,9 @@ export default function HomePage() {
             })}
           </div>
         </section>
+
+        {/* Interactive Lacquer Strata & Process Explorer */}
+        <StrataExplorer />
 
         {/* Dark Obsidian Curated Topics Band (Dramatic Light–Dark–Light Magazine Pacing) */}
         <section id="topics-band" className="dark-band">

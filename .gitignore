@@ -6,3 +6,4 @@ qa-shots/
 *.log
 .DS_Store
 .env*.local
+tsconfig.tsbuildinfo
