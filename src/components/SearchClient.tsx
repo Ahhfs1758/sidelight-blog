@@ -4,6 +4,9 @@ import Link from "next/link";
 import { useEffect, useMemo, useState } from "react";
 import type { SiteSearchDocument } from "@/lib/search";
 import { COLUMNS } from "@/lib/site";
+import { useLocale } from "./LocaleProvider";
+import { MASTERS } from "@/lib/masters";
+import { columnName, isForeignLocale, localizeCraftTag, localizeMaster, localizePost, localizeTags } from "@/lib/i18n/content";
 
 function buildSnippet(text: string, query: string): { before: string; match: string; after: string } | null {
   if (!query) return null;
@@ -20,6 +23,19 @@ function buildSnippet(text: string, query: string): { before: string; match: str
 }
 
 export function SearchClient({ docs, initialQuery = "" }: { docs: SiteSearchDocument[]; initialQuery?: string }) {
+  const { locale, messages, fmt } = useLocale();
+  const t = messages.search;
+  const foreign = isForeignLocale(locale);
+  const label = (doc: SiteSearchDocument) => {
+    if (doc.kind === "master") {
+      const m = MASTERS.find((x) => "master-" + x.slug === doc.slug);
+      if (!m) return { title: doc.title, secondary: doc.enTitle, subtitle: doc.subtitle, tags: doc.tags };
+      const lm = localizeMaster(m, locale);
+      return { title: lm.name, secondary: lm.secondaryName + messages.masters.searchDocSuffix, subtitle: lm.summary, tags: m.craftFocus.map((c) => localizeCraftTag(c, locale)) };
+    }
+    const lp = localizePost(doc, locale);
+    return { title: lp.title, secondary: foreign ? doc.title : doc.enTitle, subtitle: lp.subtitle, tags: localizeTags(doc.slug, doc.tags, locale) };
+  };
   const [query, setQuery] = useState(initialQuery);
   const [column, setColumn] = useState<string>("all");
 
@@ -67,8 +83,8 @@ export function SearchClient({ docs, initialQuery = "" }: { docs: SiteSearchDocu
           className="search-input"
           value={query}
           onChange={(e) => setQuery(e.target.value)}
-          placeholder="输入关键词检索标题、副标题、标签或全文内容（如：荫房、脱胎夹纻、剔红、薄螺钿、蛇腹断）…"
-          aria-label="全文搜索"
+          placeholder={t.placeholder}
+          aria-label={t.aria}
         />
       </div>
 
@@ -78,14 +94,14 @@ export function SearchClient({ docs, initialQuery = "" }: { docs: SiteSearchDocu
           className={`pill ${column === "all" ? "is-active" : ""}`}
           onClick={() => setColumn("all")}
         >
-          全部栏目 ({docs.length})
+          {fmt(t.allColumns, { n: docs.length })}
         </button>
         <button
           type="button"
           className={column === "masters" ? "pill is-active" : "pill"}
           onClick={() => setColumn("masters")}
         >
-          名家册 · Masters ({docs.filter((d) => d.kind === "master").length})
+          {fmt(t.masters, { n: docs.filter((d) => d.kind === "master").length })}
         </button>
         {COLUMNS.map((col) => {
           const count = docs.filter((d) => d.column === col.id).length;
@@ -96,20 +112,20 @@ export function SearchClient({ docs, initialQuery = "" }: { docs: SiteSearchDocu
               className={`pill ${column === col.id ? "is-active" : ""}`}
               onClick={() => setColumn(col.id)}
             >
-              {col.zh} · {col.en} ({count})
+              {messages.columns[col.id].zh} · {col.en} ({count})
             </button>
           );
         })}
       </div>
 
       <div style={{ fontFamily: "var(--sans)", fontSize: "11px", letterSpacing: "0.14em", textTransform: "uppercase", color: "var(--mute)", marginBottom: "0.75rem" }}>
-        {trimmed ? `匹配到 ${matches.length} 篇文章` : `共 ${matches.length} 篇文章 · 支持按 ⌘K 随时呼出快速检索`}
+        {trimmed ? fmt(t.matched, { n: matches.length }) : fmt(t.total, { n: matches.length })}
       </div>
 
       <div style={{ borderTop: "1px solid var(--ink)" }}>
         {matches.length === 0 ? (
           <div style={{ padding: "3rem 0", fontFamily: "var(--cjk)", color: "var(--mute)" }}>
-            没有找到包含「{trimmed}」的文章，可以尝试切换栏目筛选或更换关键词。
+            {fmt(t.empty, { q: trimmed })}
           </div>
         ) : (
           matches.map((doc) => {
@@ -117,11 +133,11 @@ export function SearchClient({ docs, initialQuery = "" }: { docs: SiteSearchDocu
             return (
               <Link key={doc.slug} href={doc.href} className="search-result-card">
                 <div className="sr-meta">
-                  {doc.kind === "master" ? "Masters · 名家册" : doc.columnEn + " · " + doc.columnZh + " · " + doc.date + " · " + doc.readingMinutes + " min"}
+                  {doc.kind === "master" ? t.mastersMeta : doc.columnEn + " · " + columnName(messages, doc.column) + " · " + doc.date + " · " + fmt(messages.home.min, { n: doc.readingMinutes })}
                 </div>
                 <div className="sr-title">
-                  {doc.title}
-                  <span className="sr-en">{doc.enTitle}</span>
+                  {label(doc).title}
+                  <span className="sr-en">{label(doc).secondary}</span>
                 </div>
                 <p className="sr-snippet">
                   {snippet ? (
@@ -131,13 +147,13 @@ export function SearchClient({ docs, initialQuery = "" }: { docs: SiteSearchDocu
                       {snippet.after}
                     </>
                   ) : (
-                    doc.subtitle
+                    label(doc).subtitle
                   )}
                 </p>
                 <div className="article-tags" style={{ marginTop: "0.65rem" }}>
-                  {doc.tags.map((t) => (
-                    <span key={t} className="tag-chip">
-                      #{t}
+                  {label(doc).tags.map((tg) => (
+                    <span key={tg} className="tag-chip">
+                      #{tg}
                     </span>
                   ))}
                 </div>

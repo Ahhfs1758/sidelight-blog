@@ -1,9 +1,18 @@
+"use client";
+
 import Link from "next/link";
 import { MASTERS, MASTERS_STATS } from "@/lib/masters";
+import { localizeMaster } from "@/lib/i18n/content";
+import { useLocale } from "./LocaleProvider";
 
 export function MastersBand() {
-  const lead = MASTERS.find((m) => m.featured) ?? MASTERS[0];
-  const others = MASTERS.filter((m) => m.slug !== lead.slug).slice(0, 4);
+  const { locale, messages, fmt } = useLocale();
+  const t = messages.masters;
+  const leadRaw = MASTERS.find((m) => m.featured) ?? MASTERS[0];
+  const lead = { ...leadRaw, l: localizeMaster(leadRaw, locale) };
+  const others = MASTERS.filter((m) => m.slug !== lead.slug)
+    .slice(0, 4)
+    .map((m) => ({ ...m, l: localizeMaster(m, locale) }));
 
   return (
     <section className="masters-band" aria-labelledby="masters-band-title">
@@ -16,19 +25,23 @@ export function MastersBand() {
             </div>
             <h2 id="masters-band-title" className="masters-band-title">
               Chinese Lacquer <em>Masters</em>
-              <span className="cjk">中国大漆名家作品册</span>
+              <span className="cjk">{t.bandTitle}</span>
             </h2>
           </div>
           <div className="masters-band-side">
             <p>
-              依据公开资料整理的名家专章：生平师承、代表作品与逐条来源。{MASTERS_STATS.artists} 位大漆名家 · {MASTERS_STATS.works} 条可查作品 · {MASTERS_STATS.sources} 处权威来源。
+              {fmt(t.bandText, {
+                artists: MASTERS_STATS.artists,
+                works: MASTERS_STATS.works,
+                sources: MASTERS_STATS.sources,
+              })}
             </p>
             <div className="masters-band-actions">
               <Link href="/masters" className="masters-band-btn">
-                进入名家册 →
+                {t.bandEnter}
               </Link>
               <a href="/downloads/urushi-life-masters-vol1.md" download className="masters-band-link">
-                下载作品册 (.md)
+                {t.bandDownload}
               </a>
             </div>
           </div>
@@ -37,26 +50,26 @@ export function MastersBand() {
         <div className="masters-band-grid">
           <Link href={"/masters/" + lead.slug} className="mb-lead">
             <div className="mb-seal" aria-hidden="true">{lead.name.slice(0, 1)}</div>
-            <div className="mb-kicker">FEATURED · 重点章节</div>
+            <div className="mb-kicker">{t.bandFeatured}</div>
             <div className="mb-name">
-              {lead.name}
-              <span>{lead.englishName}</span>
+              {lead.l.name}
+              <span>{lead.l.secondaryName}</span>
             </div>
-            <div className="mb-meta">{lead.regionOrAffiliation}</div>
-            <p className="mb-summary">{lead.summary}</p>
-            <div className="mb-foot">{lead.works.length} 条可查作品 →</div>
+            <div className="mb-meta">{lead.l.region}</div>
+            <p className="mb-summary">{lead.l.summary}</p>
+            <div className="mb-foot">{fmt(t.bandWorks, { n: lead.works.length })}</div>
           </Link>
           <div className="mb-list">
             {others.map((m) => (
               <Link key={m.slug} href={"/masters/" + m.slug} className="mb-item">
                 <div>
                   <div className="mb-item-name">
-                    {m.name}
-                    <span>{m.englishName}</span>
+                    {m.l.name}
+                    <span>{m.l.secondaryName}</span>
                   </div>
-                  <div className="mb-item-tags">{m.craftFocus.slice(0, 3).join(" · ")}</div>
+                  <div className="mb-item-tags">{m.l.craftFocus.slice(0, 3).join(" · ")}</div>
                 </div>
-                <div className="mb-item-count">{m.works.length} 条 →</div>
+                <div className="mb-item-count">{fmt(t.bandItems, { n: m.works.length })}</div>
               </Link>
             ))}
           </div>

@@ -1,6 +1,7 @@
 "use client";
 
 import { useState } from "react";
+import { useLocale } from "./LocaleProvider";
 
 export function MasterWorkImage({
   src,
@@ -13,21 +14,23 @@ export function MasterWorkImage({
   credit?: string | null;
   sourcePage?: string | null;
 }) {
+  const { messages } = useLocale();
+  const t = messages.masters;
   const [failed, setFailed] = useState(false);
 
   return (
     <figure className="master-work-figure">
       {failed ? (
         <div className="master-work-fallback">
-          <span>图版暂未能加载</span>
+          <span>{t.imgFailed}</span>
           {sourcePage && (
             <a href={sourcePage} target="_blank" rel="noopener noreferrer">
-              前往来源页面查看 →
+              {t.imgViewSource}
             </a>
           )}
         </div>
       ) : (
-        <a href={sourcePage ?? src} target="_blank" rel="noopener noreferrer" aria-label={alt + "（来源页面）"}>
+        <a href={sourcePage ?? src} target="_blank" rel="noopener noreferrer" aria-label={alt + t.imgSourceAria}>
           {/* eslint-disable-next-line @next/next/no-img-element */}
           <img
             src={src}
@@ -41,10 +44,10 @@ export function MasterWorkImage({
       )}
       {(credit || sourcePage) && (
         <figcaption>
-          {credit && <span>图版来源：{credit}</span>}
+          {credit && <span>{t.imgCredit}{credit}</span>}
           {sourcePage && (
             <a href={sourcePage} target="_blank" rel="noopener noreferrer">
-              查看来源页面 ↗
+              {t.imgView}
             </a>
           )}
         </figcaption>

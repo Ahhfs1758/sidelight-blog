@@ -2,8 +2,11 @@
 
 import { useState } from "react";
 import { Check, Link2 } from "lucide-react";
+import { useLocale } from "./LocaleProvider";
 
-export function CopyLinkButton({ label = "复制文章链接" }: { label?: string }) {
+export function CopyLinkButton({ label }: { label?: string }) {
+  const { messages } = useLocale();
+  const a = messages.article;
   const [copied, setCopied] = useState(false);
   const [failed, setFailed] = useState(false);
 
@@ -34,7 +37,7 @@ export function CopyLinkButton({ label = "复制文章链接" }: { label?: strin
   return (
     <button type="button" className={`share-copy ${copied ? "is-copied" : ""}`} onClick={copy} aria-live="polite">
       {copied ? <Check size={13} /> : <Link2 size={13} />}
-      <span>{copied ? "已复制链接" : failed ? "复制失败，请手动复制地址栏" : label}</span>
+      <span>{copied ? a.copiedLink : failed ? a.copyFailed : (label ?? a.copyArticle)}</span>
     </button>
   );
 }

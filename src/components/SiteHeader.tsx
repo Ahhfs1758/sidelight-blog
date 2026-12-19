@@ -5,20 +5,26 @@ import { usePathname, useRouter } from "next/navigation";
 import { useEffect, useMemo, useRef, useState } from "react";
 import { Search } from "lucide-react";
 import type { SiteSearchDocument } from "@/lib/search";
+import { useLocale } from "./LocaleProvider";
+import { LanguageSwitcher } from "./LanguageSwitcher";
+import { columnName, isForeignLocale, localizeMaster, localizePost } from "@/lib/i18n/content";
+import { MASTERS } from "@/lib/masters";
 
 const NAV_ITEMS = [
-  { href: "/", label: "Index" },
-  { href: "/columns", label: "Columns" },
-  { href: "/topics", label: "Topics" },
-  { href: "/masters", label: "名家册" },
-  { href: "/archive", label: "Archive" },
-  { href: "/search", label: "Search" },
-  { href: "/studio", label: "Studio" },
-  { href: "/about", label: "About" },
-];
+  { href: "/", key: "index" },
+  { href: "/columns", key: "columns" },
+  { href: "/topics", key: "topics" },
+  { href: "/masters", key: "masters" },
+  { href: "/archive", key: "archive" },
+  { href: "/search", key: "search" },
+  { href: "/studio", key: "studio" },
+  { href: "/about", key: "about" },
+] as const;
 
 export function SiteHeader({ searchDocs }: { searchDocs: SiteSearchDocument[] }) {
   const pathname = usePathname();
+  const { locale, messages, fmt } = useLocale();
+  const t = messages.nav;
   const router = useRouter();
   const isHome = pathname === "/";
   const [scrolled, setScrolled] = useState(false);
@@ -113,17 +119,32 @@ export function SiteHeader({ searchDocs }: { searchDocs: SiteSearchDocument[] })
     }
   };
 
+  const docLabel = (doc: SiteSearchDocument) => {
+    if (doc.kind === "master") {
+      const m = MASTERS.find((x) => "master-" + x.slug === doc.slug);
+      if (!m) return { title: doc.title, secondary: doc.enTitle, subtitle: doc.subtitle };
+      const lm = localizeMaster(m, locale);
+      return {
+        title: lm.name,
+        secondary: lm.secondaryName + messages.masters.searchDocSuffix,
+        subtitle: lm.summary,
+      };
+    }
+    const lp = localizePost({ ...doc, tags: doc.tags, columnZh: doc.columnZh }, locale);
+    return { title: lp.title, secondary: isForeignLocale(locale) ? lp.secondary : doc.enTitle, subtitle: lp.subtitle };
+  };
+
   const navIsCover = isHome && !scrolled && !drawerOpen;
 
   return (
     <>
       <header className={`nav ${navIsCover ? "is-cover" : ""}`}>
-        <Link href="/" className="nav-brand" aria-label="大漆人生 URUSHI LIFE 首页">
-          <em>大漆人生</em>URUSHI LIFE
+        <Link href="/" className="nav-brand" aria-label={t.homeAria}>
+          <em>{messages.home.brandZh}</em>URUSHI LIFE
         </Link>
 
         <div className="nav-right">
-          <nav className="nav-links" aria-label="主导航">
+          <nav className="nav-links" aria-label={t.mainAria}>
             {NAV_ITEMS.map((item) => {
               const active =
                 item.href === "/"
@@ -131,25 +152,27 @@ export function SiteHeader({ searchDocs }: { searchDocs: SiteSearchDocument[] })
                   : pathname === item.href || pathname.startsWith(`${item.href}/`);
               return (
                 <Link key={item.href} href={item.href} className={active ? "is-active" : undefined}>
-                  {item.label}
+                  {t[item.key]}
                 </Link>
               );
             })}
+            <div className="lang-desktop"><LanguageSwitcher /></div>
             <button
               type="button"
               className="nav-cmdk"
               onClick={() => setCmdkOpen(true)}
-              aria-label="打开全站快速检索 (⌘K)"
+              aria-label={t.openSearch}
             >
               <Search size={12} />
               <span>⌘K</span>
             </button>
           </nav>
 
+          <div className="lang-mobile"><LanguageSwitcher /></div>
           <button
             type="button"
             className="nav-toggle"
-            aria-label={drawerOpen ? "关闭菜单" : "打开菜单"}
+            aria-label={drawerOpen ? t.closeMenu : t.openMenu}
             aria-expanded={drawerOpen}
             onClick={() => setDrawerOpen((o) => !o)}
           >
@@ -162,7 +185,7 @@ export function SiteHeader({ searchDocs }: { searchDocs: SiteSearchDocument[] })
       </header>
 
       <div className={`nav-drawer ${drawerOpen ? "is-open" : ""}`} aria-hidden={!drawerOpen}>
-        <div className="nav-drawer-kicker">URUSHI LIFE · NAVIGATION</div>
+        <div className="nav-drawer-kicker">{t.drawerKicker}</div>
         {NAV_ITEMS.map((item) => {
           const active =
             item.href === "/"
@@ -175,7 +198,7 @@ export function SiteHeader({ searchDocs }: { searchDocs: SiteSearchDocument[] })
               className={active ? "is-active" : undefined}
               onClick={() => setDrawerOpen(false)}
             >
-              {item.label}
+              {t[item.key]}
             </Link>
           );
         })}
@@ -188,7 +211,7 @@ export function SiteHeader({ searchDocs }: { searchDocs: SiteSearchDocument[] })
           }}
         >
           <Search size={15} />
-          <span>Quick Search (⌘K)</span>
+          <span>{t.quickSearch}</span>
         </button>
       </div>
 
@@ -197,7 +220,7 @@ export function SiteHeader({ searchDocs }: { searchDocs: SiteSearchDocument[] })
           className="cmdk-backdrop"
           role="dialog"
           aria-modal="true"
-          aria-label="全站快速检索"
+          aria-label={messages.cmdk.label}
           onClick={(e) => {
             if (e.target === e.currentTarget) setCmdkOpen(false);
           }}
@@ -209,14 +232,14 @@ export function SiteHeader({ searchDocs }: { searchDocs: SiteSearchDocument[] })
                 ref={inputRef}
                 value={query}
                 onChange={(e) => setQuery(e.target.value)}
-                placeholder="检索文章、名家、作品或工艺关键词…"
+                placeholder={messages.cmdk.placeholder}
               />
               <span className="cmdk-kbd">ESC</span>
             </div>
             <div className="cmdk-list">
               {results.length === 0 ? (
                 <div style={{ padding: "1.5rem 1.15rem", color: "var(--mute)", fontFamily: "var(--cjk)", fontSize: "0.92rem" }}>
-                  没有找到匹配「{query}」的文章。
+                  {fmt(messages.cmdk.empty, { q: query })}
                 </div>
               ) : (
                 results.map((doc, idx) => (
@@ -231,27 +254,27 @@ export function SiteHeader({ searchDocs }: { searchDocs: SiteSearchDocument[] })
                     }}
                   >
                     <div className="sr-meta">
-                      {doc.columnEn} · {doc.columnZh}{doc.date ? " · " + doc.date : ""}
+                      {doc.kind === "master" ? messages.cmdk.masters : `${doc.columnEn} · ${columnName(messages, doc.column)}`}{doc.date ? " · " + doc.date : ""}
                     </div>
                     <div className="sr-title" style={{ fontSize: "1rem" }}>
-                      {doc.title}
-                      <span className="sr-en">{doc.enTitle}</span>
+                      {docLabel(doc).title}
+                      <span className="sr-en">{docLabel(doc).secondary}</span>
                     </div>
                     <div style={{ fontSize: "0.84rem", color: "var(--mute)", fontFamily: "var(--cjk)", marginTop: "0.2rem" }}>
-                      {doc.subtitle}
+                      {docLabel(doc).subtitle}
                     </div>
                   </button>
                 ))
               )}
             </div>
             <div className="cmdk-foot">
-              <span>↑↓ 切换 · ↵ 打开 · ESC 关闭</span>
+              <span>{messages.cmdk.foot}</span>
               <Link
                 href={query.trim() ? `/search?q=${encodeURIComponent(query.trim())}` : "/search"}
                 onClick={() => setCmdkOpen(false)}
                 style={{ color: "var(--ember)" }}
               >
-                前往全文搜索页 →
+                {messages.cmdk.goto}
               </Link>
             </div>
           </div>

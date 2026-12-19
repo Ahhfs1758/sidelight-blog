@@ -7,6 +7,16 @@ import type { PostFull, PostSummary } from "@/lib/posts";
 import { EditorialPlate } from "./EditorialPlate";
 import { CopyLinkButton } from "./CopyLinkButton";
 import type { CraftSpec } from "@/lib/craft";
+import { useLocale } from "./LocaleProvider";
+import {
+  columnName,
+  isForeignLocale,
+  localizeCraft,
+  localizePost,
+  localizePostBody,
+  localizeTags,
+  topicName,
+} from "@/lib/i18n/content";
 
 type ReadingTheme = "light" | "sepia" | "dark";
 type FontSize = "sm" | "md" | "lg";
@@ -29,6 +39,14 @@ export function ArticleReader({
   topicLabel?: { id: string; zh: string; en: string };
   spec?: CraftSpec;
 }) {
+  const { locale, messages, fmt } = useLocale();
+  const a = messages.article;
+  const foreign = isForeignLocale(locale);
+  const lp = localizePost(post, locale);
+  const body = localizePostBody(post.slug, post.html, post.toc, locale);
+  const tags = localizeTags(post.slug, post.tags, locale);
+  const specL = spec ? localizeCraft(post.slug, post.column, locale, spec) : undefined;
+  const titleOf = (x: PostSummary) => localizePost(x, locale).title;
   const [theme, setTheme] = useState<ReadingTheme>("light");
   const [fontSize, setFontSize] = useState<FontSize>("md");
   const [progress, setProgress] = useState(0);
@@ -124,11 +142,11 @@ export function ArticleReader({
       <div className="article-wrap">
         <div className="article-sticky-bar">
           <Link href="/" className="back-link" style={{ marginBottom: 0 }}>
-            ← Index
+            {a.back}
           </Link>
 
-          <div className="prefs-bar" aria-label="阅读偏好设置">
-            <div className="seg-control" role="group" aria-label="字号">
+          <div className="prefs-bar" aria-label={a.prefsAria}>
+            <div className="seg-control" role="group" aria-label={a.sizeAria}>
               {(["sm", "md", "lg"] as const).map((sz) => (
                 <button
                   key={sz}
@@ -141,12 +159,12 @@ export function ArticleReader({
               ))}
             </div>
 
-            <div className="seg-control" role="group" aria-label="阅读底色">
+            <div className="seg-control" role="group" aria-label={a.themeAria}>
               {(
                 [
-                  { id: "light", label: "冷白" },
-                  { id: "sepia", label: "纸暖" },
-                  { id: "dark", label: "夜读" },
+                  { id: "light", label: a.light },
+                  { id: "sepia", label: a.sepia },
+                  { id: "dark", label: a.dark },
                 ] as const
               ).map((t) => (
                 <button
@@ -162,7 +180,7 @@ export function ArticleReader({
 
             <button type="button" className="copy-pill" onClick={handleCopyLink}>
               {copied ? <Check size={12} /> : <Link2 size={12} />}
-              <span>{copied ? "已复制" : "复制链接"}</span>
+              <span>{copied ? a.copied : a.copy}</span>
             </button>
           </div>
         </div>
@@ -172,26 +190,26 @@ export function ArticleReader({
             <header>
               <div className="article-kicker">
                 <Link href={`/columns/${post.column}`}>
-                  {post.columnEn} · {post.columnZh}
+                  {post.columnEn} · {columnName(messages, post.column)}
                 </Link>
                 {topicLabel && (
                   <>
                     {" / "}
-                    <Link href={`/topics/${topicLabel.id}`}>专题：{topicLabel.zh}</Link>
+                    <Link href={`/topics/${topicLabel.id}`}>{a.topicPrefix}{topicName(messages, topicLabel.id)}</Link>
                   </>
                 )}
               </div>
-              <h1 className="article-h1">{post.enTitle}</h1>
-              <div className="article-zh-title">{post.title}</div>
-              <p className="article-deck">{post.subtitle}</p>
+              <h1 className="article-h1">{foreign ? lp.title : post.enTitle}</h1>
+              <div className="article-zh-title">{foreign ? post.title : lp.title}</div>
+              <p className="article-deck">{lp.subtitle}</p>
 
               <div className="article-meta">
                 <div>
-                  By <strong>IVAN</strong> · {post.date} · {post.words} 字 · 约 {post.readingMinutes} 分钟阅读
+                  {a.by} <strong>IVAN</strong> · {post.date} · {fmt(a.wordsMinutes, { words: post.words, min: post.readingMinutes })}
                 </div>
                 <div className="article-tags">
-                  {post.tags.map((tag) => (
-                    <Link key={tag} href={`/archive?tag=${encodeURIComponent(tag)}`} className="tag-chip">
+                  {tags.map((tag, ti) => (
+                    <Link key={tag} href={`/archive?tag=${encodeURIComponent(post.tags[ti])}`} className="tag-chip">
                       #{tag}
                     </Link>
                   ))}
@@ -199,33 +217,45 @@ export function ArticleReader({
               </div>
             </header>
 
-            {spec && (
-              <section className="craft-spec" aria-label="工艺参数笺注">
+            {specL && spec && (
+              <section className="craft-spec" aria-label={a.specTitle}>
                 <div className="craft-spec-head">
                   <span className="craft-spec-dot" aria-hidden="true" />
-                  CRAFT SPEC · 工艺参数笺注
+                  {a.specTitle}
                 </div>
                 <dl className="craft-spec-grid">
                   <div>
-                    <dt>工艺门类</dt>
-                    <dd>{spec.craft}</dd>
+                    <dt>{a.specCraft}</dt>
+                    <dd>{specL.craft}</dd>
                   </div>
                   <div>
-                    <dt>参考荫房温湿度</dt>
-                    <dd className="mono">{spec.curing.split(" · ").map((part, i, arr) => (<Fragment key={part}><span className="nowrap">{part}{i < arr.length - 1 ? " ·" : ""}</span>{i < arr.length - 1 ? " " : ""}</Fragment>))}</dd>
+                    <dt>{a.specCuring}</dt>
+                    <dd className="mono">{specL.curing.split(" · ").map((part, i, arr) => (<Fragment key={part}><span className="nowrap">{part}{i < arr.length - 1 ? " ·" : ""}</span>{i < arr.length - 1 ? " " : ""}</Fragment>))}</dd>
                   </div>
                   <div>
-                    <dt>关键工序 / 目数</dt>
-                    <dd>{spec.process}</dd>
+                    <dt>{a.specProcess}</dt>
+                    <dd>{specL.process}</dd>
                   </div>
                   <div>
-                    <dt>层位 · 阅读</dt>
+                    <dt>{a.specStratum}</dt>
                     <dd>
-                      {spec.stratum} · 约 {post.readingMinutes} 分钟
+                      {specL.stratum} · {fmt(a.specMinutes, { n: post.readingMinutes })}
                     </dd>
                   </div>
                 </dl>
               </section>
+            )}
+
+            {foreign && lp.abstract && (
+              <section className="curatorial-abstract" aria-label={a.abstractKicker}>
+                <div className="curatorial-abstract-kicker">{a.abstractKicker}</div>
+                <p>{lp.abstract}</p>
+              </section>
+            )}
+            {foreign && (
+              <p className="original-note" role="note">
+                {a.originalNote}
+              </p>
             )}
 
             <div className="article-plate-wrap">
@@ -235,23 +265,23 @@ export function ArticleReader({
             <div
               className="prose"
               data-font-size={fontSize}
-              dangerouslySetInnerHTML={{ __html: post.html }}
+              dangerouslySetInnerHTML={{ __html: body.html }}
             />
 
-            <nav className="article-nav" aria-label="上下篇导航">
+            <nav className="article-nav" aria-label={a.navAria}>
               <div>
                 {prev && (
                   <Link href={`/articles/${prev.slug}`}>
-                    <div className="dir">← 上一篇</div>
-                    <div className="t">{prev.title}</div>
+                    <div className="dir">{a.prev}</div>
+                    <div className="t">{titleOf(prev)}</div>
                   </Link>
                 )}
               </div>
               <div className="next">
                 {next && (
                   <Link href={`/articles/${next.slug}`}>
-                    <div className="dir">下一篇 →</div>
-                    <div className="t">{next.title}</div>
+                    <div className="dir">{a.next}</div>
+                    <div className="t">{titleOf(next)}</div>
                   </Link>
                 )}
               </div>
@@ -259,30 +289,30 @@ export function ArticleReader({
 
             <div className="article-share">
               <div>
-                <div className="article-share-kicker">SHARE · 分享本篇</div>
-                <p>若这篇工艺笔记对你有所启发，欢迎把链接转给同样关心大漆的朋友。</p>
+                <div className="article-share-kicker">{a.shareKicker}</div>
+                <p>{a.shareText}</p>
               </div>
               <CopyLinkButton />
             </div>
 
             {related.length > 0 && (
-              <section className="related-sec" aria-label="相关阅读">
+              <section className="related-sec" aria-label={a.relatedAria}>
                 <div className="sec-head" style={{ marginBottom: 0 }}>
-                  <h2>Related Notes</h2>
-                  <span className="meta">延伸阅读 · 相关工艺笔记</span>
+                  <h2>{a.related}</h2>
+                  <span className="meta">{a.relatedMeta}</span>
                 </div>
                 <div className="related-grid">
                   {related.map((item) => (
                     <Link key={item.slug} href={`/articles/${item.slug}`} className="related-card">
                       <div>
                         <div className="rc-meta">
-                          {item.columnEn} · {item.columnZh}
+                          {item.columnEn} · {columnName(messages, item.column)}
                         </div>
-                        <div className="rc-title">{item.title}</div>
-                        <p className="rc-sub">{item.subtitle}</p>
+                        <div className="rc-title">{localizePost(item, locale).title}</div>
+                        <p className="rc-sub">{localizePost(item, locale).subtitle}</p>
                       </div>
                       <div className="rc-meta" style={{ color: "var(--mute)" }}>
-                        {item.date} · {item.readingMinutes} min
+                        {item.date} · {fmt(messages.home.min, { n: item.readingMinutes })}
                       </div>
                     </Link>
                   ))}
@@ -292,10 +322,10 @@ export function ArticleReader({
           </article>
 
           {post.toc.length > 0 && (
-            <aside className="article-toc" aria-label="文章目录">
-              <div className="article-toc-title">Contents 目录</div>
+            <aside className="article-toc" aria-label={a.tocAria}>
+              <div className="article-toc-title">{a.toc}</div>
               <ul>
-                {post.toc.map((item) => (
+                {body.toc.map((item) => (
                   <li key={item.id}>
                     <a
                       href={`#${item.id}`}

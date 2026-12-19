@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { LocalizedPageHeader } from "@/components/LocalizedPageHeader";
 import { SearchClient } from "@/components/SearchClient";
 import { getSiteSearchIndex } from "@/lib/search";
 
@@ -17,16 +18,7 @@ export default async function SearchPage({
 
   return (
     <div className="page-shell">
-      <div className="page-header">
-        <div className="page-kicker">Full-Text Search · 全站检索</div>
-        <h1 className="page-title">
-          Search the notes
-          <span className="cjk">在标题、标签与正文中即时查找</span>
-        </h1>
-        <p className="page-deck">
-          支持中英文关键词匹配，自动摘录命中上下文，也可在任意页面按 ⌘K（或 Ctrl+K）快速呼出检索窗。
-        </p>
-      </div>
+      <LocalizedPageHeader kind="search" />
 
       <SearchClient docs={docs} initialQuery={q ?? ""} />
     </div>

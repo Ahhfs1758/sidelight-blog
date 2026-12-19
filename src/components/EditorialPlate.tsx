@@ -1,5 +1,8 @@
+"use client";
+
 import type { ColumnId } from "@/lib/site";
 import { PlateLightbox } from "./PlateLightbox";
+import { useLocale } from "./LocaleProvider";
 
 const CAPTIONS: Record<ColumnId, { code: string; en: string; zh: string }> = {
   lacquer: { code: "01", en: "PLATE I · RAW URUSHI & LUSTER", zh: "生漆与推光——荫房湿热里凝成的温润暗光。" },
@@ -22,7 +25,9 @@ export function EditorialPlate({
   customCaption?: string;
   lightbox?: boolean;
 }) {
+  const { messages } = useLocale();
   const caption = CAPTIONS[column] ?? CAPTIONS.lacquer;
+  const captionZh = messages.plates[column] ?? caption.zh;
 
   const figure = (
     <figure className={"editorial-plate is-" + aspect}>
@@ -67,7 +72,7 @@ export function EditorialPlate({
         <img
           className="plate-photo"
           src={"/images/plate-" + column + ".webp"}
-          alt={caption.zh}
+          alt={captionZh}
           width={1280}
           height={720}
           loading={lightbox ? "eager" : "lazy"}
@@ -78,7 +83,7 @@ export function EditorialPlate({
       {showCaption && (
         <figcaption className="editorial-plate-caption">
           <span className="plate-code">{caption.en}</span>
-          <span>{customCaption ?? caption.zh}</span>
+          <span>{customCaption ?? captionZh}</span>
         </figcaption>
       )}
     </figure>
@@ -89,7 +94,7 @@ export function EditorialPlate({
   return (
     <PlateLightbox
       src={"/images/plate-" + column + ".webp"}
-      caption={customCaption ?? caption.zh}
+      caption={customCaption ?? captionZh}
       code={caption.en}
     >
       {figure}

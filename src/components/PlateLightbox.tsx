@@ -1,6 +1,7 @@
 "use client";
 
 import { useCallback, useEffect, useRef, useState } from "react";
+import { useLocale } from "./LocaleProvider";
 
 export function PlateLightbox({
   src,
@@ -13,6 +14,8 @@ export function PlateLightbox({
   code?: string;
   children: React.ReactNode;
 }) {
+  const { messages } = useLocale();
+  const lb = messages.lightbox;
   const [open, setOpen] = useState(false);
   const [zoomed, setZoomed] = useState(false);
   const closeRef = useRef<HTMLButtonElement>(null);
@@ -46,11 +49,11 @@ export function PlateLightbox({
         type="button"
         className="plate-lightbox-trigger"
         onClick={() => setOpen(true)}
-        aria-label="在暗房灯箱中查看图版"
+        aria-label={lb.openAria}
       >
         {children}
         <span className="plate-lightbox-hint" aria-hidden="true">
-          ⊕ 暗房检视
+          {lb.hint}
         </span>
       </button>
 
@@ -65,13 +68,13 @@ export function PlateLightbox({
           }}
         >
           <div className="lightbox-bar">
-            <span className="lightbox-code">{code ?? "DARKROOM"} · 暗房检视</span>
+            <span className="lightbox-code">{code ?? "DARKROOM"} · {lb.darkroom}</span>
             <div className="lightbox-actions">
               <button type="button" className="lightbox-btn" onClick={() => setZoomed((z) => !z)}>
-                {zoomed ? "还原 1×" : "放大 1.6×"}
+                {zoomed ? lb.reset : lb.zoom}
               </button>
-              <button ref={closeRef} type="button" className="lightbox-btn" onClick={close} aria-label="关闭灯箱">
-                关闭 ✕
+              <button ref={closeRef} type="button" className="lightbox-btn" onClick={close} aria-label={lb.closeAria}>
+                {lb.close}
               </button>
             </div>
           </div>

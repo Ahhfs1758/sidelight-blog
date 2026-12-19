@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { LocalizedPageHeader } from "@/components/LocalizedPageHeader";
 import { ArchiveClient } from "@/components/ArchiveClient";
 import { getAllPosts, getAllTags } from "@/lib/posts";
 
@@ -18,16 +19,7 @@ export default async function ArchivePage({
 
   return (
     <div className="page-shell">
-      <div className="page-header">
-        <div className="page-kicker">Archive · 全部归档</div>
-        <h1 className="page-title">
-          Chronological index
-          <span className="cjk">按时间与标签回看全部 {posts.length} 篇笔记</span>
-        </h1>
-        <p className="page-deck">
-          每一篇都标注了发布日期、所属栏目与关键词标签，可按栏目或标签即时筛选。
-        </p>
-      </div>
+      <LocalizedPageHeader kind="archive" count={posts.length} />
 
       <ArchiveClient posts={posts} tags={tags} initialTag={tag ?? ""} />
     </div>

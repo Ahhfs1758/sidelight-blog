@@ -4,6 +4,8 @@ import Link from "next/link";
 import { useMemo, useState } from "react";
 import type { PostSummary } from "@/lib/posts";
 import { COLUMNS } from "@/lib/site";
+import { useLocale } from "./LocaleProvider";
+import { columnName, isForeignLocale, localizePost, localizeTags } from "@/lib/i18n/content";
 
 export function ArchiveClient({
   posts,
@@ -14,6 +16,15 @@ export function ArchiveClient({
   tags: { tag: string; count: number }[];
   initialTag?: string;
 }) {
+  const { locale, messages, fmt } = useLocale();
+  const t = messages.archive;
+  const foreign = isForeignLocale(locale);
+  const tagLabel = (tag: string) => {
+    const owner = posts.find((p) => p.tags.includes(tag));
+    if (!owner) return tag;
+    const i = owner.tags.indexOf(tag);
+    return localizeTags(owner.slug, owner.tags, locale)[i] ?? tag;
+  };
   const [selectedColumn, setSelectedColumn] = useState<string>("all");
   const [selectedTag, setSelectedTag] = useState<string>(initialTag);
 
@@ -39,7 +50,7 @@ export function ArchiveClient({
     <div>
       <div style={{ marginBottom: "1.25rem" }}>
         <div style={{ fontFamily: "var(--sans)", fontSize: "10px", letterSpacing: "0.16em", textTransform: "uppercase", color: "var(--mute)", marginBottom: "0.55rem" }}>
-          Filter by Column 栏目筛选
+          {t.byColumn}
         </div>
         <div className="pill-row">
           <button
@@ -47,7 +58,7 @@ export function ArchiveClient({
             className={`pill ${selectedColumn === "all" ? "is-active" : ""}`}
             onClick={() => setSelectedColumn("all")}
           >
-            全部 ({posts.length})
+            {fmt(t.all, { n: posts.length })}
           </button>
           {COLUMNS.map((col) => (
             <button
@@ -56,7 +67,7 @@ export function ArchiveClient({
               className={`pill ${selectedColumn === col.id ? "is-active" : ""}`}
               onClick={() => setSelectedColumn(col.id)}
             >
-              {col.zh}
+              {messages.columns[col.id].zh}
             </button>
           ))}
         </div>
@@ -64,12 +75,12 @@ export function ArchiveClient({
 
       <div style={{ marginBottom: "2.5rem" }}>
         <div style={{ fontFamily: "var(--sans)", fontSize: "10px", letterSpacing: "0.16em", textTransform: "uppercase", color: "var(--mute)", marginBottom: "0.55rem" }}>
-          Filter by Tag 标签筛选
+          {t.byTag}
         </div>
         <div className="pill-row">
           {selectedTag && (
             <button type="button" className="pill is-active" onClick={() => setSelectedTag("")}>
-              #{selectedTag} ×
+              #{tagLabel(selectedTag)} ×
             </button>
           )}
           {tags.slice(0, 14).map(({ tag, count }) =>
@@ -80,7 +91,7 @@ export function ArchiveClient({
                 className="pill"
                 onClick={() => setSelectedTag(tag)}
               >
-                #{tag} ({count})
+                #{tagLabel(tag)} ({count})
               </button>
             )
           )}
@@ -89,25 +100,25 @@ export function ArchiveClient({
 
       {groups.length === 0 ? (
         <p style={{ fontFamily: "var(--cjk)", color: "var(--mute)" }}>
-          当前筛选条件下暂无文章，可点击上方按钮重置筛选。
+          {t.empty}
         </p>
       ) : (
         groups.map(([ym, list]) => (
           <section key={ym} className="archive-group">
             <h2 className="archive-ym">
               {ym}
-              <span>{list.length} 篇</span>
+              <span>{fmt(t.count, { n: list.length })}</span>
             </h2>
             <div>
               {list.map((post) => (
                 <Link key={post.slug} href={`/articles/${post.slug}`} className="latest-row">
                   <span className="d">{post.date}</span>
-                  <span className="c">{post.columnZh}</span>
+                  <span className="c">{columnName(messages, post.column)}</span>
                   <span className="lt">
-                    {post.title}
-                    <span className="en-sub">{post.enTitle}</span>
+                    {localizePost(post, locale).title}
+                    <span className="en-sub">{foreign ? post.title : post.enTitle}</span>
                   </span>
-                  <span className="rt">{post.readingMinutes} min</span>
+                  <span className="rt">{fmt(messages.home.min, { n: post.readingMinutes })}</span>
                 </Link>
               ))}
             </div>

@@ -2,6 +2,8 @@
 
 import Link from "next/link";
 import { useState } from "react";
+import { useLocale } from "./LocaleProvider";
+import { localizePost } from "@/lib/i18n/content";
 
 interface Stratum {
   id: string;
@@ -123,9 +125,21 @@ const X1 = 470;
 const TOP = 46;
 const GAP = 3;
 
+type LayerKey = "topcoat" | "decor" | "sealer" | "ground" | "core";
+
 export function StrataExplorer() {
+  const { locale, messages } = useLocale();
+  const st = messages.strata;
+  const layerText = (id: string) => st.layers[id as LayerKey];
+  const linkLabel = (href: string, fallback: string) => {
+    const slug = href.replace("/articles/", "");
+    // Titles are resolved from the localized post table; fallback keeps the original label.
+    const t = localizePost({ slug, title: fallback, enTitle: fallback, subtitle: "", tags: [], column: "", columnZh: "", columnEn: "" }, locale);
+    return locale === "zh-CN" ? fallback : t.title;
+  };
   const [active, setActive] = useState(0);
   const cur = STRATA[active];
+  const curText = layerText(cur.id);
 
   let y = TOP;
   const bands = STRATA.map((s) => {
@@ -142,15 +156,15 @@ export function StrataExplorer() {
           <div>
             <div className="strata-kicker">
               <span className="strata-dot" aria-hidden="true" />
-              OPTICAL LAB · CROSS-SECTION
+              {st.kicker}
             </div>
             <h2 id="strata-title" className="strata-title">
               Lacquer Strata <em>&amp; Process</em>
-              <span className="cjk">大漆层叠剖面与工序图谱</span>
+              <span className="cjk">{st.titleZh}</span>
             </h2>
           </div>
           <p className="strata-intro">
-            从掌心推光的面漆，到木胎与夹纻的胎骨——点击或悬停任一层，查看这一层的荫房条件、打磨目数与对应工艺笔记。
+            {st.intro}
           </p>
         </div>
 
@@ -159,7 +173,7 @@ export function StrataExplorer() {
             <svg
               viewBox={`0 0 640 ${bottom + 44}`}
               role="img"
-              aria-label="大漆层叠剖面示意图，自上而下为推光面漆、朱漆雕漆镶嵌层、中涂糙漆、灰胎与胎骨"
+              aria-label={st.svgAria}
               className="strata-svg"
             >
               <defs>
@@ -217,7 +231,7 @@ export function StrataExplorer() {
                     tabIndex={0}
                     role="button"
                     aria-pressed={on}
-                    aria-label={`${b.no} ${b.zh}`}
+                    aria-label={`${b.no} ${layerText(b.id).zh}`}
                     onKeyDown={(e) => {
                       if (e.key === "Enter" || e.key === " ") {
                         e.preventDefault();
@@ -259,7 +273,7 @@ export function StrataExplorer() {
                       fontFamily="'Noto Serif SC', serif"
                       pointerEvents="none"
                     >
-                      {b.zh}
+                      {layerText(b.id).zh}
                     </text>
                     <text
                       x={X1 - 16}
@@ -292,7 +306,7 @@ export function StrataExplorer() {
           </div>
 
           <div className="strata-panel">
-            <div className="strata-tabs" role="tablist" aria-label="选择漆层层位">
+            <div className="strata-tabs" role="tablist" aria-label={st.tabsAria}>
               {STRATA.map((s, i) => (
                 <button
                   key={s.id}
@@ -304,7 +318,7 @@ export function StrataExplorer() {
                   onMouseEnter={() => setActive(i)}
                 >
                   <span className="st-no">{s.no}</span>
-                  <span className="st-zh">{SHORT[s.id]}</span>
+                  <span className="st-zh">{layerText(s.id).short}</span>
                 </button>
               ))}
             </div>
@@ -314,23 +328,23 @@ export function StrataExplorer() {
                 {cur.no} / 05 · STRATUM
               </div>
               <h3 className="strata-detail-title">
-                {cur.zh}
+                {curText.zh}
                 <span>{cur.en}</span>
               </h3>
-              <p className="strata-note">{cur.note}</p>
+              <p className="strata-note">{curText.note}</p>
               <dl className="strata-params">
-                {cur.params.map((p) => (
-                  <div key={p.label}>
-                    <dt>{p.label}</dt>
-                    <dd>{p.value}</dd>
+                {curText.params.map((p) => (
+                  <div key={p[0]}>
+                    <dt>{p[0]}</dt>
+                    <dd>{p[1]}</dd>
                   </div>
                 ))}
               </dl>
               <div className="strata-links">
-                <div className="strata-links-label">对应工艺笔记</div>
+                <div className="strata-links-label">{st.linksLabel}</div>
                 {cur.links.map((l) => (
                   <Link key={l.href} href={l.href} className="strata-link">
-                    <span>{l.label}</span>
+                    <span>{linkLabel(l.href, l.label)}</span>
                     <span aria-hidden="true">→</span>
                   </Link>
                 ))}

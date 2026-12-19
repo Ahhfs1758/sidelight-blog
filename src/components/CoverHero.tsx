@@ -3,6 +3,7 @@
 import Link from "next/link";
 import { useEffect, useRef, useState } from "react";
 import { SITE } from "@/lib/site";
+import { useLocale } from "./LocaleProvider";
 
 export function CoverHero({
   leadSlug,
@@ -11,6 +12,8 @@ export function CoverHero({
   leadSlug: string;
   totalPosts: number;
 }) {
+  const { messages, fmt } = useLocale();
+  const h = messages.home;
   const [tilt, setTilt] = useState({ x: 0, y: 0 });
   const [angle, setAngle] = useState(24);
   const [coord, setCoord] = useState({ x: 0.5, y: 0.5 });
@@ -55,7 +58,7 @@ export function CoverHero({
           {/* eslint-disable-next-line @next/next/no-img-element */}
           <img
             src="/images/cover-hero.webp"
-            alt="深黑暗室中，宋式推光黑漆器物边缘在斜射暖香槟侧光下浮现温润幽光与隐约朱漆唇沿"
+            alt={h.coverAlt}
             width={1280}
             height={720}
             fetchPriority="high"
@@ -104,30 +107,30 @@ export function CoverHero({
 
       <div className="cover-copy">
         <div className="cover-masthead">
-          <span>VOL. 01 · CHINESE LACQUER JOURNAL · BY {SITE.author}</span>
+          <span>{fmt(h.masthead, { author: SITE.author })}</span>
           <span className="cover-masthead-rule" />
-          <span>{String(totalPosts).padStart(2, "0")} ESSAYS</span>
+          <span>{fmt(h.essays, { n: String(totalPosts).padStart(2, "0") })}</span>
         </div>
 
         <div className="cover-bottom">
           <div className="cover-kicker">
             <span className="status-dot" aria-hidden="true" />
-            LACQUER ARCHIVE · {String(totalPosts).padStart(2, "0")} ESSAYS · 05 CRAFTS
+            {fmt(h.kicker, { n: String(totalPosts).padStart(2, "0") })}
           </div>
           <div className="cover-titles">
-            <h1 className="cover-zh">大漆人生</h1>
+            <h1 className="cover-zh">{h.brandZh}</h1>
             <div className="cover-en">
               URUSHI <em>LIFE</em>
             </div>
           </div>
-          <p className="cover-deck">{SITE.tagline}</p>
+          <p className="cover-deck">{messages.footer.tagline}</p>
           <div className="cover-actions">
             <Link href={`/articles/${leadSlug}`} className="cover-glass-btn is-primary">
-              <span>Read the lead</span>
+              <span>{h.readLead}</span>
               <span aria-hidden="true">→</span>
             </Link>
             <Link href="/archive" className="cover-glass-btn">
-              <span>All {totalPosts} Notes</span>
+              <span>{fmt(h.allNotes, { n: totalPosts })}</span>
             </Link>
           </div>
         </div>
@@ -142,7 +145,7 @@ export function CoverHero({
           </span>
         </div>
 
-        <a href="#lead-feature" className="cover-scroll-cue" aria-label="向下滚动阅读">
+        <a href="#lead-feature" className="cover-scroll-cue" aria-label={h.scrollAria}>
           <span>SCROLL</span>
           <span className="scroll-arrow">↓</span>
         </a>

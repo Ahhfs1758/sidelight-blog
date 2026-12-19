@@ -2,6 +2,7 @@
 
 import { useMemo, useRef, useState } from "react";
 import { Check, Copy, Download } from "lucide-react";
+import { useLocale } from "./LocaleProvider";
 import { COLUMNS, TOPICS, type ColumnId, type TopicId } from "@/lib/site";
 import { countWordsAndMinutes, renderMarkdown } from "@/lib/markdown";
 
@@ -22,6 +23,8 @@ const INITIAL_BODY = [
 ].join("\n");
 
 export function StudioClient() {
+  const { messages, fmt } = useLocale();
+  const st = messages.studio;
   const [title, setTitle] = useState("荫房出漆后的第一道细炭推磨");
   const [enTitle, setEnTitle] = useState("First charcoal polish out of the curing room");
   const [subtitle, setSubtitle] = useState("当漆膜刚过指干，细炭与水如何在暗处磨出第一层温润。");
@@ -106,7 +109,7 @@ export function StudioClient() {
       <div className="studio-bar">
         <div>
           <div className="page-kicker" style={{ marginBottom: "0.3rem" }}>
-            Writing Studio · 大漆人生写作台
+            {st.kicker}
           </div>
           <h1 style={{ fontFamily: "var(--display)", fontSize: "2.05rem", fontWeight: 600, letterSpacing: "-0.025em" }}>
             Markdown Editorial Desk
@@ -115,11 +118,11 @@ export function StudioClient() {
         <div className="utility-actions">
           <button type="button" className="btn btn-ghost" onClick={handleCopy}>
             {copied ? <Check size={13} /> : <Copy size={13} />}
-            <span>{copied ? "已复制 Markdown" : "复制全文"}</span>
+            <span>{copied ? st.copied : st.copy}</span>
           </button>
           <button type="button" className="btn btn-primary" onClick={handleDownload}>
             <Download size={13} />
-            <span>导出 .md 文件</span>
+            <span>{st.export}</span>
           </button>
         </div>
       </div>
@@ -127,7 +130,7 @@ export function StudioClient() {
       <div className="studio-meta-card">
         <div className="studio-meta-grid">
           <div className="field-box">
-            <label htmlFor="st-title">中文标题</label>
+            <label htmlFor="st-title">{st.title}</label>
             <input id="st-title" value={title} onChange={(e) => setTitle(e.target.value)} />
           </div>
           <div className="field-box">
@@ -135,40 +138,40 @@ export function StudioClient() {
             <input id="st-entitle" value={enTitle} onChange={(e) => setEnTitle(e.target.value)} />
           </div>
           <div className="field-box">
-            <label htmlFor="st-sub">副标题 / 导语</label>
+            <label htmlFor="st-sub">{st.subtitle}</label>
             <input id="st-sub" value={subtitle} onChange={(e) => setSubtitle(e.target.value)} />
           </div>
           <div className="field-box">
-            <label htmlFor="st-slug">文件名 Slug</label>
+            <label htmlFor="st-slug">{st.slug}</label>
             <input id="st-slug" value={slug} onChange={(e) => setSlug(e.target.value)} />
           </div>
           <div className="field-box">
-            <label htmlFor="st-col">栏目 Column</label>
+            <label htmlFor="st-col">{st.column}</label>
             <select id="st-col" value={column} onChange={(e) => setColumn(e.target.value as ColumnId)}>
               {COLUMNS.map((c) => (
                 <option key={c.id} value={c.id}>
-                  {c.zh} · {c.en}
+                  {messages.columns[c.id].zh} · {c.en}
                 </option>
               ))}
             </select>
           </div>
           <div className="field-box">
-            <label htmlFor="st-topic">专题 Topic（可选）</label>
+            <label htmlFor="st-topic">{st.topic}</label>
             <select id="st-topic" value={topic} onChange={(e) => setTopic(e.target.value as TopicId | "")}>
-              <option value="">不归入专题</option>
+              <option value="">{st.noTopic}</option>
               {TOPICS.map((t) => (
                 <option key={t.id} value={t.id}>
-                  {t.zh} · {t.en}
+                  {messages.topics[t.id].zh} · {t.en}
                 </option>
               ))}
             </select>
           </div>
           <div className="field-box">
-            <label htmlFor="st-tags">标签（逗号分隔）</label>
+            <label htmlFor="st-tags">{st.tags}</label>
             <input id="st-tags" value={tagsText} onChange={(e) => setTagsText(e.target.value)} />
           </div>
           <div className="field-box">
-            <label htmlFor="st-date">发布日期</label>
+            <label htmlFor="st-date">{st.date}</label>
             <input id="st-date" type="date" value={date} onChange={(e) => setDate(e.target.value)} />
           </div>
         </div>
@@ -177,28 +180,28 @@ export function StudioClient() {
       <div className="studio-split">
         <div className="studio-pane">
           <div className="studio-pane-head">
-            <div className="studio-format-bar" role="toolbar" aria-label="Markdown 快捷插入">
-              <button type="button" className="fmt-btn" onClick={() => insertSnippet("\n## 新小节标题\n\n")}>
+            <div className="studio-format-bar" role="toolbar" aria-label={st.toolbarAria}>
+              <button type="button" className="fmt-btn" onClick={() => insertSnippet("\n## " + st.heading + "\n\n")}>
                 H2
               </button>
               <button type="button" className="fmt-btn" onClick={() => insertSnippet("\n*English italic epigraph.*\n\n")}>
-                斜体导语
+                {st.italic}
               </button>
               <button
                 type="button"
                 className="fmt-btn"
                 onClick={() => insertSnippet("\n> Pull-quote in English.\n>\n> 中文引文释义。\n\n")}
               >
-                引文
+                {st.quote}
               </button>
               <button type="button" className="fmt-btn" onClick={() => insertSnippet("\n---\n\n")}>
-                分割线
+                {st.divider}
               </button>
             </div>
             <span className="studio-counter">
               <span className="status-dot" aria-hidden="true" />
               <span className="studio-counter-label">READY</span>
-              <span>{String(stats.words).padStart(4, "0")} 字</span>
+              <span>{fmt(st.words, { n: String(stats.words).padStart(4, "0") })}</span>
               <span className="studio-counter-sep">/</span>
               <span>≈ {String(stats.readingMinutes).padStart(2, "0")} MIN</span>
             </span>
@@ -208,19 +211,19 @@ export function StudioClient() {
             className="studio-textarea"
             value={body}
             onChange={(e) => setBody(e.target.value)}
-            aria-label="Markdown 正文编辑区"
+            aria-label={st.bodyAria}
           />
         </div>
 
         <div className={`studio-pane studio-preview-pane is-${previewTheme}`}>
           <div className="studio-pane-head">
-            <span>Live Urushi Life Preview · {colMeta?.zh}</span>
-            <div className="seg-control seg-compact" role="group" aria-label="预览底色">
+            <span>{st.preview} · {colMeta?.zh}</span>
+            <div className="seg-control seg-compact" role="group" aria-label={st.previewThemeAria}>
               {(
                 [
-                  { id: "light", label: "冷白" },
-                  { id: "sepia", label: "纸暖" },
-                  { id: "dark", label: "夜读" },
+                  { id: "light", label: messages.article.light },
+                  { id: "sepia", label: messages.article.sepia },
+                  { id: "dark", label: messages.article.dark },
                 ] as const
               ).map((t) => (
                 <button
@@ -242,7 +245,7 @@ export function StudioClient() {
               {enTitle || "Untitled"}
             </h2>
             <div className="article-zh-title" style={{ fontSize: "1.35rem" }}>
-              {title || "未命名文章"}
+              {title || st.untitled}
             </div>
             <p className="article-deck" style={{ fontSize: "0.95rem" }}>
               {subtitle}

@@ -4,8 +4,17 @@ import Link from "next/link";
 import { useMemo, useState } from "react";
 import { Search } from "lucide-react";
 import type { Master } from "@/lib/masters";
+import { useLocale } from "./LocaleProvider";
+import { localizeCraftTag, localizeMaster, localizeWork } from "@/lib/i18n/content";
 
 export function MastersCatalog({ masters, tags }: { masters: Master[]; tags: { tag: string; count: number }[] }) {
+  const { locale, messages, fmt } = useLocale();
+  const t = messages.masters;
+  const hitTitle = (m: Master, title: string) => {
+    const i = m.works.findIndex((w) => w.title === title);
+    return i >= 0 ? localizeWork(m.slug, i, m.works[i], locale).title : title;
+  };
+  const sep = locale === "en" || locale === "es" || locale === "de" || locale === "it" || locale === "fr" || locale === "pt" || locale === "ru" ? ", " : "、";
   const [query, setQuery] = useState("");
   const [tag, setTag] = useState<string | null>(null);
 
@@ -46,13 +55,13 @@ export function MastersCatalog({ masters, tags }: { masters: Master[]; tags: { t
             type="search"
             value={query}
             onChange={(e) => setQuery(e.target.value)}
-            placeholder="检索名家、作品、工艺或收藏机构…"
-            aria-label="检索名家或作品"
+            placeholder={t.searchPlaceholder}
+            aria-label={t.searchAria}
           />
         </label>
-        <div className="masters-tags" role="group" aria-label="按工艺方向筛选">
+        <div className="masters-tags" role="group" aria-label={t.tagsAria}>
           <button type="button" className={"masters-tag" + (tag === null ? " is-active" : "")} onClick={() => setTag(null)}>
-            全部
+            {t.all}
           </button>
           {tags.map((t) => (
             <button
@@ -62,18 +71,18 @@ export function MastersCatalog({ masters, tags }: { masters: Master[]; tags: { t
               onClick={() => setTag(tag === t.tag ? null : t.tag)}
               aria-pressed={tag === t.tag}
             >
-              {t.tag}
+              {localizeCraftTag(t.tag, locale)}
             </button>
           ))}
         </div>
         <div className="masters-filter-meta" aria-live="polite">
-          {filtered.length} 位名家
-          {query.trim() && workHits > 0 ? " · " + workHits + " 条作品命中" : ""}
+          {fmt(t.mastersCount, { n: filtered.length })}
+          {query.trim() && workHits > 0 ? " · " + fmt(t.workHits, { n: workHits }) : ""}
         </div>
       </div>
 
       {filtered.length === 0 && (
-        <p className="masters-empty">没有找到匹配的名家或作品，换个关键词或清除工艺筛选试试。</p>
+        <p className="masters-empty">{t.empty}</p>
       )}
 
       {lead && (
@@ -84,27 +93,27 @@ export function MastersCatalog({ masters, tags }: { masters: Master[]; tags: { t
           <div className="master-lead-body">
             <div className="master-kicker">
               <span className="master-seal-dot" aria-hidden="true" />
-              FEATURED CHAPTER · 重点章节 · 01
+              {t.featured}
             </div>
             <h2 className="master-lead-name">
-              {lead.m.name}
-              <span>{lead.m.englishName}</span>
+              {localizeMaster(lead.m, locale).name}
+              <span>{localizeMaster(lead.m, locale).secondaryName}</span>
             </h2>
             <div className="master-meta">
-              {lead.m.eraOrGeneration} · {lead.m.regionOrAffiliation}
+              {localizeMaster(lead.m, locale).era} · {localizeMaster(lead.m, locale).region}
             </div>
-            <p className="master-summary">{lead.m.summary}</p>
+            <p className="master-summary">{localizeMaster(lead.m, locale).summary}</p>
             <div className="master-chips">
-              {lead.m.craftFocus.map((t) => (
-                <span key={t}>{t}</span>
+              {lead.m.craftFocus.map((c) => (
+                <span key={c}>{localizeCraftTag(c, locale)}</span>
               ))}
             </div>
             {lead.hits.length > 0 && (
-              <div className="master-hits">命中作品：{lead.hits.slice(0, 4).join("、")}{lead.hits.length > 4 ? " 等" : ""}</div>
+              <div className="master-hits">{t.hits}{lead.hits.slice(0, 4).map((h) => hitTitle(lead.m, h)).join(sep)}{lead.hits.length > 4 ? t.hitsMore : ""}</div>
             )}
             <div className="master-lead-foot">
-              <span>{lead.m.works.length} 条可查作品</span>
-              <span className="master-go">阅读本章 →</span>
+              <span>{fmt(t.worksCount, { n: lead.m.works.length })}</span>
+              <span className="master-go">{t.readChapter}</span>
             </div>
           </div>
         </Link>
@@ -118,23 +127,23 @@ export function MastersCatalog({ masters, tags }: { masters: Master[]; tags: { t
               <Link key={m.slug} href={"/masters/" + m.slug} className="master-card">
                 <div className="master-card-top">
                   <span className="master-card-no">{String(idx).padStart(2, "0")}</span>
-                  <span className="master-card-count">{m.works.length} 条作品</span>
+                  <span className="master-card-count">{fmt(t.worksShort, { n: m.works.length })}</span>
                 </div>
                 <h3 className="master-card-name">
-                  {m.name}
-                  <span>{m.englishName}</span>
+                  {localizeMaster(m, locale).name}
+                  <span>{localizeMaster(m, locale).secondaryName}</span>
                 </h3>
-                <div className="master-meta">{m.regionOrAffiliation}</div>
-                <p className="master-summary">{m.summary}</p>
+                <div className="master-meta">{localizeMaster(m, locale).region}</div>
+                <p className="master-summary">{localizeMaster(m, locale).summary}</p>
                 <div className="master-chips">
                   {m.craftFocus.map((t) => (
                     <span key={t}>{t}</span>
                   ))}
                 </div>
                 {hits.length > 0 && (
-                  <div className="master-hits">命中作品：{hits.slice(0, 3).join("、")}{hits.length > 3 ? " 等" : ""}</div>
+                  <div className="master-hits">{t.hits}{hits.slice(0, 3).map((h) => hitTitle(m, h)).join(sep)}{hits.length > 3 ? t.hitsMore : ""}</div>
                 )}
-                <div className="master-card-foot">阅读本章 →</div>
+                <div className="master-card-foot">{t.readChapter}</div>
               </Link>
             );
           })}
