@@ -33,6 +33,7 @@ export function SiteFooter() {
 
         <div className="foot-col">
           <h4>Publication</h4>
+          <Link href="/masters">名家作品册 Masters</Link>
           <Link href="/archive">年月归档 Archive</Link>
           <Link href="/search">全文检索 Search</Link>
           <Link href="/studio">写作台 Studio</Link>

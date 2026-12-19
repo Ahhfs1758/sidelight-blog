@@ -2,7 +2,7 @@
 
 import Link from "next/link";
 import { useEffect, useMemo, useState } from "react";
-import type { SearchDocument } from "@/lib/posts";
+import type { SiteSearchDocument } from "@/lib/search";
 import { COLUMNS } from "@/lib/site";
 
 function buildSnippet(text: string, query: string): { before: string; match: string; after: string } | null {
@@ -19,7 +19,7 @@ function buildSnippet(text: string, query: string): { before: string; match: str
   };
 }
 
-export function SearchClient({ docs, initialQuery = "" }: { docs: SearchDocument[]; initialQuery?: string }) {
+export function SearchClient({ docs, initialQuery = "" }: { docs: SiteSearchDocument[]; initialQuery?: string }) {
   const [query, setQuery] = useState(initialQuery);
   const [column, setColumn] = useState<string>("all");
 
@@ -46,6 +46,16 @@ export function SearchClient({ docs, initialQuery = "" }: { docs: SearchDocument
         .join(" ")
         .toLowerCase();
       return hay.includes(q);
+    }).sort((a, b) => {
+      const score = (d: SiteSearchDocument) => {
+        const t = d.title.toLowerCase();
+        const e = d.enTitle.toLowerCase();
+        if (t.startsWith(q) || e.startsWith(q)) return 3;
+        if (t.includes(q) || e.includes(q)) return 2;
+        if (d.tags.some((x) => x.toLowerCase().includes(q))) return 1;
+        return 0;
+      };
+      return score(b) - score(a);
     });
   }, [docs, trimmed, column]);
 
@@ -69,6 +79,13 @@ export function SearchClient({ docs, initialQuery = "" }: { docs: SearchDocument
           onClick={() => setColumn("all")}
         >
           全部栏目 ({docs.length})
+        </button>
+        <button
+          type="button"
+          className={column === "masters" ? "pill is-active" : "pill"}
+          onClick={() => setColumn("masters")}
+        >
+          名家册 · Masters ({docs.filter((d) => d.kind === "master").length})
         </button>
         {COLUMNS.map((col) => {
           const count = docs.filter((d) => d.column === col.id).length;
@@ -98,9 +115,9 @@ export function SearchClient({ docs, initialQuery = "" }: { docs: SearchDocument
           matches.map((doc) => {
             const snippet = buildSnippet(doc.plainText, trimmed);
             return (
-              <Link key={doc.slug} href={`/articles/${doc.slug}`} className="search-result-card">
+              <Link key={doc.slug} href={doc.href} className="search-result-card">
                 <div className="sr-meta">
-                  {doc.columnEn} · {doc.columnZh} · {doc.date} · {doc.readingMinutes} min
+                  {doc.kind === "master" ? "Masters · 名家册" : doc.columnEn + " · " + doc.columnZh + " · " + doc.date + " · " + doc.readingMinutes + " min"}
                 </div>
                 <div className="sr-title">
                   {doc.title}

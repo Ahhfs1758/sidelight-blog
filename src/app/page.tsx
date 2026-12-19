@@ -2,6 +2,7 @@ import Link from "next/link";
 import { CoverHero } from "@/components/CoverHero";
 import { EditorialPlate } from "@/components/EditorialPlate";
 import { StrataExplorer } from "@/components/StrataExplorer";
+import { MastersBand } from "@/components/MastersBand";
 import { getAllPosts, getLeadPost, getPostsByColumn, getPostsByTopic } from "@/lib/posts";
 import { COLUMNS, TOPICS } from "@/lib/site";
 
@@ -150,6 +151,9 @@ export default function HomePage() {
             </div>
           </div>
         </section>
+
+        {/* Masters Monograph Showcase */}
+        <MastersBand />
 
         {/* Complete Index + RSS & Writing Studio Callout */}
         <section className="sec">

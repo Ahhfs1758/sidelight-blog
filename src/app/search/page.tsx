@@ -1,6 +1,6 @@
 import type { Metadata } from "next";
 import { SearchClient } from "@/components/SearchClient";
-import { getSearchIndex } from "@/lib/posts";
+import { getSiteSearchIndex } from "@/lib/search";
 
 export const metadata: Metadata = {
   title: "全文搜索 Search",
@@ -13,7 +13,7 @@ export default async function SearchPage({
   searchParams: Promise<{ q?: string }>;
 }) {
   const { q } = await searchParams;
-  const docs = getSearchIndex();
+  const docs = getSiteSearchIndex();
 
   return (
     <div className="page-shell">

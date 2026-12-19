@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import "./globals.css";
 import { SiteHeader } from "@/components/SiteHeader";
 import { SiteFooter } from "@/components/SiteFooter";
-import { getSearchIndex } from "@/lib/posts";
+import { getSiteSearchIndex } from "@/lib/search";
 import { SITE } from "@/lib/site";
 
 export const metadata: Metadata = {
@@ -28,7 +28,7 @@ export const metadata: Metadata = {
 };
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {
-  const searchDocs = getSearchIndex();
+  const searchDocs = getSiteSearchIndex();
 
   return (
     <html lang="zh-Hans">

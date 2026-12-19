@@ -4,19 +4,20 @@ import Link from "next/link";
 import { usePathname, useRouter } from "next/navigation";
 import { useEffect, useMemo, useRef, useState } from "react";
 import { Search } from "lucide-react";
-import type { SearchDocument } from "@/lib/posts";
+import type { SiteSearchDocument } from "@/lib/search";
 
 const NAV_ITEMS = [
   { href: "/", label: "Index" },
   { href: "/columns", label: "Columns" },
   { href: "/topics", label: "Topics" },
+  { href: "/masters", label: "名家册" },
   { href: "/archive", label: "Archive" },
   { href: "/search", label: "Search" },
   { href: "/studio", label: "Studio" },
   { href: "/about", label: "About" },
 ];
 
-export function SiteHeader({ searchDocs }: { searchDocs: SearchDocument[] }) {
+export function SiteHeader({ searchDocs }: { searchDocs: SiteSearchDocument[] }) {
   const pathname = usePathname();
   const router = useRouter();
   const isHome = pathname === "/";
@@ -63,6 +64,15 @@ export function SiteHeader({ searchDocs }: { searchDocs: SearchDocument[] }) {
     }
   }, [cmdkOpen]);
 
+  const rank = (doc: SiteSearchDocument, q: string) => {
+    const title = doc.title.toLowerCase();
+    const en = doc.enTitle.toLowerCase();
+    if (title.startsWith(q) || en.startsWith(q)) return 3;
+    if (title.includes(q) || en.includes(q)) return 2;
+    if (doc.tags.some((t) => t.toLowerCase().includes(q))) return 1;
+    return 0;
+  };
+
   const results = useMemo(() => {
     const q = query.trim().toLowerCase();
     if (!q) return searchDocs.slice(0, 6);
@@ -81,6 +91,7 @@ export function SiteHeader({ searchDocs }: { searchDocs: SearchDocument[] }) {
           .toLowerCase();
         return hay.includes(q);
       })
+      .sort((a, b) => rank(b, q) - rank(a, q))
       .slice(0, 8);
   }, [query, searchDocs]);
 
@@ -97,7 +108,7 @@ export function SiteHeader({ searchDocs }: { searchDocs: SearchDocument[] }) {
       setSelectedIndex((i) => (results.length ? (i - 1 + results.length) % results.length : 0));
     } else if (e.key === "Enter" && results[selectedIndex]) {
       e.preventDefault();
-      router.push(`/articles/${results[selectedIndex].slug}`);
+      router.push(results[selectedIndex].href);
       setCmdkOpen(false);
     }
   };
@@ -198,7 +209,7 @@ export function SiteHeader({ searchDocs }: { searchDocs: SearchDocument[] }) {
                 ref={inputRef}
                 value={query}
                 onChange={(e) => setQuery(e.target.value)}
-                placeholder="检索标题、栏目、标签或正文关键词…"
+                placeholder="检索文章、名家、作品或工艺关键词…"
               />
               <span className="cmdk-kbd">ESC</span>
             </div>
@@ -215,12 +226,12 @@ export function SiteHeader({ searchDocs }: { searchDocs: SearchDocument[] }) {
                     className={`cmdk-item ${idx === selectedIndex ? "is-selected" : ""}`}
                     onMouseEnter={() => setSelectedIndex(idx)}
                     onClick={() => {
-                      router.push(`/articles/${doc.slug}`);
+                      router.push(doc.href);
                       setCmdkOpen(false);
                     }}
                   >
                     <div className="sr-meta">
-                      {doc.columnEn} · {doc.columnZh} · {doc.date}
+                      {doc.columnEn} · {doc.columnZh}{doc.date ? " · " + doc.date : ""}
                     </div>
                     <div className="sr-title" style={{ fontSize: "1rem" }}>
                       {doc.title}

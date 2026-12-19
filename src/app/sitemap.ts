@@ -1,12 +1,13 @@
 import type { MetadataRoute } from "next";
 import { getAllPosts } from "@/lib/posts";
 import { COLUMNS, SITE, TOPICS } from "@/lib/site";
+import { MASTERS } from "@/lib/masters";
 
 export default function sitemap(): MetadataRoute.Sitemap {
   const baseUrl = SITE.url.replace(/\/$/, "");
   const posts = getAllPosts();
 
-  const staticRoutes = ["", "/columns", "/topics", "/archive", "/search", "/studio", "/about"].map(
+  const staticRoutes = ["", "/columns", "/topics", "/masters", "/archive", "/search", "/studio", "/about"].map(
     (route) => ({
       url: `${baseUrl}${route}`,
       lastModified: new Date("2026-12-18"),
@@ -28,5 +29,10 @@ export default function sitemap(): MetadataRoute.Sitemap {
     lastModified: new Date(p.date),
   }));
 
-  return [...staticRoutes, ...columnRoutes, ...topicRoutes, ...postRoutes];
+  const masterRoutes = MASTERS.map((m) => ({
+    url: baseUrl + "/masters/" + m.slug,
+    lastModified: new Date("2026-12-19"),
+  }));
+
+  return [...masterRoutes, ...staticRoutes, ...columnRoutes, ...topicRoutes, ...postRoutes];
 }
