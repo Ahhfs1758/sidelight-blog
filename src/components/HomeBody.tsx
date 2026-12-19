@@ -1,7 +1,8 @@
 "use client";
 
 import Link from "next/link";
-import { EditorialPlate } from "@/components/EditorialPlate";
+import { PackPlate } from "@/components/PackPlate";
+import { POST_HEROES } from "@/lib/lacquerPack";
 import { StrataExplorer } from "@/components/StrataExplorer";
 import { MastersBand } from "@/components/MastersBand";
 import { useLocale } from "@/components/LocaleProvider";
@@ -54,7 +55,7 @@ export function HomeBody({
           </div>
 
           <Link href={`/articles/${lead.slug}`} className="feature-plate-link" aria-label={leadL.title}>
-            <EditorialPlate column={lead.column} aspect="card" showCaption />
+            {POST_HEROES[lead.slug] ? <PackPlate image={POST_HEROES[lead.slug]} aspect="card" showCaption /> : null}
           </Link>
         </div>
       </section>

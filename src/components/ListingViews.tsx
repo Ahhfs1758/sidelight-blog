@@ -2,6 +2,8 @@
 
 import Link from "next/link";
 import { EditorialPlate } from "./EditorialPlate";
+import { PackPlate } from "./PackPlate";
+import { TOPIC_PLATES } from "@/lib/lacquerPack";
 import { LocalizedPageHeader } from "./LocalizedPageHeader";
 import { useLocale } from "./LocaleProvider";
 import { columnName, isForeignLocale, localizePost } from "@/lib/i18n/content";
@@ -87,7 +89,7 @@ export function TopicsIndex({ lists }: { lists: Record<string, PostSummary[]> })
               <p className="topic-deck">{tm.longDeck}</p>
               <div style={{ marginTop: "1.35rem", maxWidth: "24rem" }}>
                 <Link href={`/topics/${topic.id}`} aria-label={fmt(messages.topicsPage.enterAria, { name: tm.zh })}>
-                  <EditorialPlate column={TOPIC_PLATE[topic.id] ?? "connoisseur"} aspect="compact" />
+                  {TOPIC_PLATES[topic.id] ? <PackPlate image={TOPIC_PLATES[topic.id]} aspect="compact" showCaption={false} /> : <EditorialPlate column={TOPIC_PLATE[topic.id] ?? "connoisseur"} aspect="compact" />}
                 </Link>
               </div>
             </div>
@@ -169,6 +171,12 @@ export function TopicDetail({ topicId, topicEn, posts }: { topicId: string; topi
         </h1>
         <p className="page-deck">{tm.longDeck}</p>
       </div>
+
+      {TOPIC_PLATES[topicId] && (
+        <div className="topic-detail-plate">
+          <PackPlate image={TOPIC_PLATES[topicId]} aspect="wide" lightbox code={"TOPIC · " + topicEn.toUpperCase()} />
+        </div>
+      )}
 
       <div className="latest">
         {posts.map((post) => (

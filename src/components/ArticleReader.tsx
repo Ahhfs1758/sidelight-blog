@@ -4,7 +4,8 @@ import Link from "next/link";
 import { Fragment, useEffect, useState } from "react";
 import { Check, Link2 } from "lucide-react";
 import type { PostFull, PostSummary } from "@/lib/posts";
-import { EditorialPlate } from "./EditorialPlate";
+import { PackPlate } from "./PackPlate";
+import { POST_HEROES, POST_INLINE } from "@/lib/lacquerPack";
 import { CopyLinkButton } from "./CopyLinkButton";
 import type { CraftSpec } from "@/lib/craft";
 import { useLocale } from "./LocaleProvider";
@@ -17,6 +18,11 @@ import {
   localizeTags,
   topicName,
 } from "@/lib/i18n/content";
+
+/** Split rendered article HTML into the intro and one chunk per ## (h2) section. */
+function splitSections(html: string): string[] {
+  return html.split(/(?=<h2[\s>])/);
+}
 
 type ReadingTheme = "light" | "sepia" | "dark";
 type FontSize = "sm" | "md" | "lg";
@@ -259,14 +265,46 @@ export function ArticleReader({
             )}
 
             <div className="article-plate-wrap">
-              <EditorialPlate column={post.column} aspect="wide" showCaption lightbox />
+              {POST_HEROES[post.slug] ? (
+                <PackPlate image={POST_HEROES[post.slug]} aspect="wide" lightbox eager code={"PLATE · " + post.columnEn.toUpperCase()} />
+              ) : null}
             </div>
 
-            <div
-              className="prose"
-              data-font-size={fontSize}
-              dangerouslySetInnerHTML={{ __html: body.html }}
-            />
+            {(() => {
+              const chunks = splitSections(body.html);
+              const inline = POST_INLINE[post.slug] ?? [];
+              const sectionChunks = chunks.filter((c) => c.startsWith("<h2"));
+              const lead = chunks.length && !chunks[0].startsWith("<h2") ? chunks[0] : "";
+              let figNo = 0;
+              return (
+                <div className="prose" data-font-size={fontSize}>
+                  {lead && <div dangerouslySetInnerHTML={{ __html: lead }} />}
+                  {sectionChunks.map((chunk, k) => {
+                    const figs = inline.filter((f) => f.afterSectionIndex === k);
+                    return (
+                      <Fragment key={k}>
+                        <div dangerouslySetInnerHTML={{ __html: chunk }} />
+                        {figs.map((f) => {
+                          figNo += 1;
+                          return (
+                            <div key={f.src + k} className="inline-figure">
+                              <PackPlate image={f} aspect="inline" lightbox index={figNo} />
+                            </div>
+                          );
+                        })}
+                      </Fragment>
+                    );
+                  })}
+                  {inline
+                    .filter((f) => f.afterSectionIndex >= sectionChunks.length)
+                    .map((f) => (
+                      <div key={f.src} className="inline-figure">
+                        <PackPlate image={f} aspect="inline" lightbox />
+                      </div>
+                    ))}
+                </div>
+              );
+            })()}
 
             <nav className="article-nav" aria-label={a.navAria}>
               <div>

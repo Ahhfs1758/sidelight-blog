@@ -3551,3 +3551,39 @@ html[data-locale="ar"] .prose, html[data-locale="ar"] .prose .p-zh { line-height
   [dir="rtl"] .cover-art .cover-telemetry { left: 1.25rem; }
 }
 
+
+/* =========================================================
+   Lacquer pack photography (27 plates)
+   ========================================================= */
+.pack-plate-frame { background: #0A0A09; }
+.pack-plate-photo {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 16 / 9;
+  object-fit: cover;
+}
+.pack-plate.is-card .pack-plate-photo { aspect-ratio: 4 / 3; }
+.pack-plate.is-compact .pack-plate-photo { aspect-ratio: 16 / 10; }
+.pack-plate-frame { position: relative; }
+.pack-plate-hint { opacity: 0; transform: translateY(-3px); transition: opacity 0.2s ease, transform 0.2s ease; pointer-events: none; }
+.plate-lightbox-trigger:hover .pack-plate-hint,
+.plate-lightbox-trigger:focus-visible .pack-plate-hint { opacity: 1; transform: none; }
+@media (hover: none) { .pack-plate-hint { opacity: 0.9; transform: none; } }
+
+/* Subtle framing for very dark plates so their edges stay legible */
+.pack-plate.is-dark-plate .pack-plate-frame {
+  border: 1px solid rgba(232, 215, 184, 0.28);
+  box-shadow: 0 0 0 1px rgba(232, 215, 184, 0.08), inset 0 0 0 6px rgba(10, 10, 9, 0.0), 0 14px 36px rgba(10, 10, 9, 0.18);
+  padding: 5px;
+  background: #141311;
+}
+.pack-plate.is-dark-plate .pack-plate-photo { border-radius: 2px; }
+
+.inline-figure {
+  margin: 2.4rem 0 2.6rem;
+}
+.inline-figure .pack-plate-caption { font-size: 0.8rem; }
+.topic-detail-plate { margin: 0 0 2.6rem; }
+[dir="rtl"] .pack-plate-hint { right: auto; left: 0.8rem; }
+
