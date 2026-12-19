@@ -2092,3 +2092,101 @@ html[data-reading-theme="dark"] .article-sticky-bar {
 @media (prefers-reduced-motion: reduce) {
   .status-dot, .cover-rings, .cover-edge-sheen { animation: none; }
 }
+
+
+/* =========================================================
+   Grok Imagine photography integration
+   ========================================================= */
+.cover-photo {
+  position: absolute;
+  inset: 0;
+  z-index: 1;
+  transition: transform 0.6s cubic-bezier(0.22, 1, 0.36, 1);
+  will-change: transform;
+  -webkit-mask-image:
+    linear-gradient(90deg, transparent 0%, rgba(0,0,0,0.15) 14%, #000 38%, #000 100%),
+    linear-gradient(180deg, transparent 0%, #000 14%, #000 84%, transparent 100%);
+  -webkit-mask-composite: source-in;
+  mask-image:
+    linear-gradient(90deg, transparent 0%, rgba(0,0,0,0.15) 14%, #000 38%, #000 100%),
+    linear-gradient(180deg, transparent 0%, #000 14%, #000 84%, transparent 100%);
+  mask-composite: intersect;
+}
+.cover-photo img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: 62% 50%;
+  display: block;
+}
+.cover-art { position: relative; }
+.cover-art .cover-telemetry,
+.cover-art .cover-scroll-cue { z-index: 4; }
+
+.plate-photo {
+  position: relative;
+  z-index: 1;
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 16 / 9;
+  object-fit: cover;
+  transition: transform 0.8s cubic-bezier(0.22, 1, 0.36, 1), filter 0.5s ease;
+}
+.editorial-plate-frame:hover .plate-photo,
+.feature-plate-link:hover .plate-photo {
+  transform: scale(1.03);
+  filter: brightness(1.06);
+}
+.plate-drafting { z-index: 2; }
+.plate-sweep { z-index: 3; }
+
+@media (max-width: 980px) {
+  .cover-photo {
+    -webkit-mask-image: linear-gradient(180deg, #000 0%, #000 70%, transparent 100%);
+    mask-image: linear-gradient(180deg, #000 0%, #000 70%, transparent 100%);
+  }
+  .cover-photo img { object-position: 68% 50%; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .cover-photo, .plate-photo { transition: none; }
+}
+
+.cover > .cover-photo { z-index: 0; }
+.cover-atmosphere { z-index: 0; opacity: 0.35; }
+.cover > .cover-photo {
+  -webkit-mask-image:
+    linear-gradient(90deg, transparent 0%, rgba(0,0,0,0.05) 30%, rgba(0,0,0,0.7) 46%, #000 60%),
+    linear-gradient(180deg, transparent 0%, #000 10%, #000 86%, transparent 100%);
+  mask-image:
+    linear-gradient(90deg, transparent 0%, rgba(0,0,0,0.05) 30%, rgba(0,0,0,0.7) 46%, #000 60%),
+    linear-gradient(180deg, transparent 0%, #000 10%, #000 86%, transparent 100%);
+}
+.cover-photo img { object-position: 100% 50%; }
+@media (max-width: 980px) {
+  .cover > .cover-photo {
+    inset: 0 0 auto 0;
+    height: 52vh;
+    -webkit-mask-image: linear-gradient(180deg, #000 0%, #000 72%, transparent 100%);
+    mask-image: linear-gradient(180deg, #000 0%, #000 72%, transparent 100%);
+  }
+  .cover > .cover-photo img { object-position: 80% 50%; }
+}
+
+@media (max-width: 980px) {
+  .cover-art .cover-telemetry { top: 1.1rem; bottom: auto; right: 1.25rem; }
+  .cover > .cover-photo { height: 58vw; min-height: 220px; max-height: 46vh; }
+  .cover-art { min-height: 58vw; max-height: 46vh; }
+}
+
+@media (max-width: 980px) {
+  .cover > .cover-photo {
+    top: 66px;
+    height: min(56.25vw, 420px);
+    -webkit-mask-image: linear-gradient(180deg, transparent 0%, #000 8%, #000 82%, transparent 100%);
+    mask-image: linear-gradient(180deg, transparent 0%, #000 8%, #000 82%, transparent 100%);
+  }
+  .cover > .cover-photo img { object-fit: contain; object-position: 100% 50%; }
+  .cover-art { min-height: calc(min(56.25vw, 420px) + 8px); max-height: none; }
+  .cover-art .cover-telemetry { top: auto; bottom: 0.2rem; right: 1.25rem; }
+}
