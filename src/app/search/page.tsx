@@ -4,7 +4,7 @@ import { getSearchIndex } from "@/lib/posts";
 
 export const metadata: Metadata = {
   title: "全文搜索 Search",
-  description: "实时检索「侧光」全站文章标题、副标题、标签与正文内容。",
+  description: "实时检索「大漆人生」全站文章标题、副标题、标签与正文内容。",
 };
 
 export default async function SearchPage({

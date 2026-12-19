@@ -18,9 +18,9 @@ export interface TopicMeta {
 }
 
 export const SITE = {
-  zhName: "侧光",
-  enName: "SIDELIGHT",
-  title: "侧光 SIDELIGHT",
+  zhName: "大漆人生",
+  enName: "URUSHI LIFE",
+  title: "大漆人生 URUSHI LIFE",
   author: "IVAN",
   tagline: "不在正光里看浮艳——在斜射的侧光里，端详中国传统大漆的胎骨、层叠与幽光。",
   description:

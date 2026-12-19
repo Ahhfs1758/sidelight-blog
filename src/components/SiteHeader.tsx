@@ -107,8 +107,8 @@ export function SiteHeader({ searchDocs }: { searchDocs: SearchDocument[] }) {
   return (
     <>
       <header className={`nav ${navIsCover ? "is-cover" : ""}`}>
-        <Link href="/" className="nav-brand" aria-label="侧光 SIDELIGHT 首页">
-          <em>侧光</em>SIDELIGHT
+        <Link href="/" className="nav-brand" aria-label="大漆人生 URUSHI LIFE 首页">
+          <em>大漆人生</em>URUSHI LIFE
         </Link>
 
         <div className="nav-right">
@@ -151,7 +151,7 @@ export function SiteHeader({ searchDocs }: { searchDocs: SearchDocument[] }) {
       </header>
 
       <div className={`nav-drawer ${drawerOpen ? "is-open" : ""}`} aria-hidden={!drawerOpen}>
-        <div className="nav-drawer-kicker">SIDELIGHT · NAVIGATION</div>
+        <div className="nav-drawer-kicker">URUSHI LIFE · NAVIGATION</div>
         {NAV_ITEMS.map((item) => {
           const active =
             item.href === "/"

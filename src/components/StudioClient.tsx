@@ -10,7 +10,7 @@ type PreviewTheme = "light" | "sepia" | "dark";
 const INITIAL_BODY = [
   "*True lacquer never shouts in direct light; it waits for an oblique beam to reveal its depth.*",
   "",
-  "在这里直接用 Markdown 起草「侧光」新稿。右侧会按正文排版实时预览，包含英文导语、中文小节标题与侧光引文块。",
+  "在这里直接用 Markdown 起草「大漆人生」新稿。右侧会按正文排版实时预览，包含英文导语、中文小节标题与斜体引文块。",
   "",
   "## 阴影里的观察",
   "",
@@ -89,7 +89,7 @@ export function StudioClient() {
   };
 
   const handleDownload = () => {
-    const safeSlug = (slug.trim() || "sidelight-draft").replace(/[^a-zA-Z0-9-_]/g, "-");
+    const safeSlug = (slug.trim() || "urushi-life-draft").replace(/[^a-zA-Z0-9-_]/g, "-");
     const blob = new Blob([fullMarkdown], { type: "text/markdown;charset=utf-8" });
     const url = URL.createObjectURL(blob);
     const a = document.createElement("a");
@@ -106,7 +106,7 @@ export function StudioClient() {
       <div className="studio-bar">
         <div>
           <div className="page-kicker" style={{ marginBottom: "0.3rem" }}>
-            Writing Studio · 侧光写作台
+            Writing Studio · 大漆人生写作台
           </div>
           <h1 style={{ fontFamily: "var(--display)", fontSize: "2.05rem", fontWeight: 600, letterSpacing: "-0.025em" }}>
             Markdown Editorial Desk
@@ -214,7 +214,7 @@ export function StudioClient() {
 
         <div className={`studio-pane studio-preview-pane is-${previewTheme}`}>
           <div className="studio-pane-head">
-            <span>Live Sidelight Preview · {colMeta?.zh}</span>
+            <span>Live Urushi Life Preview · {colMeta?.zh}</span>
             <div className="seg-control seg-compact" role="group" aria-label="预览底色">
               {(
                 [

@@ -115,9 +115,9 @@ export function CoverHero({
             LACQUER ARCHIVE · {String(totalPosts).padStart(2, "0")} ESSAYS · 05 CRAFTS
           </div>
           <div className="cover-titles">
-            <h1 className="cover-zh">侧光</h1>
+            <h1 className="cover-zh">大漆人生</h1>
             <div className="cover-en">
-              SIDE<em>LIGHT</em>
+              URUSHI <em>LIFE</em>
             </div>
           </div>
           <p className="cover-deck">{SITE.tagline}</p>

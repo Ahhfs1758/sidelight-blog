@@ -5,7 +5,7 @@ import { COLUMNS, SITE, TOPICS } from "@/lib/site";
 
 export const metadata: Metadata = {
   title: "关于 About",
-  description: "关于「侧光 SIDELIGHT」中国传统漆器工艺研究专栏与作者 IVAN 的写作立场。",
+  description: "关于「大漆人生 URUSHI LIFE」中国传统漆器工艺研究专栏与作者 IVAN 的写作立场。",
 };
 
 export default function AboutPage() {
@@ -17,7 +17,7 @@ export default function AboutPage() {
         <div className="page-kicker">About · Colophon</div>
         <h1 className="page-title">
           Reading lacquer in oblique light
-          <span className="cjk">关于「侧光」与大漆工艺笔记</span>
+          <span className="cjk">关于「大漆人生」与大漆工艺笔记</span>
         </h1>
       </div>
 
@@ -27,7 +27,7 @@ export default function AboutPage() {
             Direct light flattens lacquer into a mirror. Oblique light reveals its depth, its strata, and the quiet patience of the curing room.
           </p>
           <p className="p-zh">
-            「侧光 SIDELIGHT」是 IVAN 主理的中国传统漆器工艺独立研究专栏。这里不把漆器简化为展柜里的华丽装饰，而是用偏心打光的方式，把版面留给真正决定一件器物寿命与气质的底层工序：割漆与漆酶固化、荫房里的温湿度控制、脱胎夹纻与木胎防裂、瓦灰与鹿角霜的粗细梯度、剔红百层与剔犀断面、薄螺钿的微光色散，以及宋代一色漆器的素雅比例。
+            「大漆人生 URUSHI LIFE」是 IVAN 主理的中国传统漆器工艺独立研究专栏。这里不把漆器简化为展柜里的华丽装饰，而是用偏心打光的方式，把版面留给真正决定一件器物寿命与气质的底层工序：割漆与漆酶固化、荫房里的温湿度控制、脱胎夹纻与木胎防裂、瓦灰与鹿角霜的粗细梯度、剔红百层与剔犀断面、薄螺钿的微光色散，以及宋代一色漆器的素雅比例。
           </p>
           <h2 className="prose-h2">为什么这样分栏目</h2>
           <p className="p-zh">

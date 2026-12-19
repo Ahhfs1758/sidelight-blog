@@ -172,7 +172,7 @@ export default function HomePage() {
               <div className="page-kicker" style={{ marginBottom: "0.35rem" }}>
                 SUBSCRIBE & AUTHORING
               </div>
-              <h3>订阅侧光，或直接起草下一篇笔记</h3>
+              <h3>订阅大漆人生，或直接起草下一篇笔记</h3>
               <p>支持标准 RSS 2.0 阅读器订阅，也内置了与本站排版一致的 Markdown 写作台。</p>
             </div>
             <div className="utility-actions">
