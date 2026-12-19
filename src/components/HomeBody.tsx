@@ -9,6 +9,7 @@ import { useLocale } from "@/components/LocaleProvider";
 import { columnName, isForeignLocale, localizePost } from "@/lib/i18n/content";
 import type { PostSummary } from "@/lib/posts";
 import { COLUMNS, TOPICS } from "@/lib/site";
+import { V2_UI } from "@/lib/v2Content";
 
 export function HomeBody({
   posts,
@@ -25,6 +26,7 @@ export function HomeBody({
 }) {
   const { locale, messages, fmt, href } = useLocale();
   const h = messages.home;
+  const v2 = V2_UI[locale];
   const foreign = isForeignLocale(locale);
   const L = (p: PostSummary) => localizePost(p, locale);
   const leadL = L(lead);
@@ -59,6 +61,63 @@ export function HomeBody({
           </Link>
         </div>
       </section>
+      <section className="v2-home-band" aria-label={v2.homeBand.title}>
+        <div className="v2-home-head">
+          <div className="v2-kicker">{v2.homeBand.kicker}</div>
+          <h2 className="v2-home-title">{v2.homeBand.title}</h2>
+          <p className="v2-home-deck">{v2.homeBand.deck}</p>
+        </div>
+        <div className="v2-home-grid">
+          {[
+            {
+              path: "/timeline",
+              code: "01",
+              src: "/images/lacquer-pack-v2/timeline-hemudu-bowl.webp",
+              title: v2.timeline.title,
+              desc: v2.timeline.deck,
+              stat: `8 ${v2.timeline.erasUnit} · 20 ${v2.timeline.milestonesUnit}`,
+            },
+            {
+              path: "/schools",
+              code: "02",
+              src: "/images/lacquer-pack-v2/school-fuzhou-bodiless.webp",
+              title: v2.schools.title,
+              desc: v2.schools.deck,
+              stat: `8 ${v2.schools.schoolsUnit}`,
+            },
+            {
+              path: "/glossary",
+              code: "03",
+              src: "/images/lacquer-pack-v2/glossary-raw-urushi-filter.webp",
+              title: v2.glossary.title,
+              desc: v2.glossary.deck,
+              stat: `45 ${v2.glossary.termsUnit}`,
+            },
+            {
+              path: "/gallery",
+              code: "04",
+              src: "/images/lacquer-pack-v2/gallery-cinnabar-peony-box.webp",
+              title: v2.gallery.title,
+              desc: v2.gallery.deck,
+              stat: `53 ${v2.gallery.platesUnit}`,
+            },
+          ].map((pillar) => (
+            <Link key={pillar.path} href={href(pillar.path)} className="v2-pillar-card">
+              <div className="v2-pillar-media">
+                <img src={pillar.src} alt={pillar.title} loading="lazy" decoding="async" />
+                <span className="v2-plate-code">{pillar.code}</span>
+              </div>
+              <div className="v2-pillar-body">
+                <div className="v2-pillar-stat">{pillar.stat}</div>
+                <h3 className="v2-pillar-title">{pillar.title}</h3>
+                <p className="v2-pillar-desc">{pillar.desc}</p>
+                <span className="v2-pillar-cta">{v2.homeBand.enter} →</span>
+              </div>
+            </Link>
+          ))}
+        </div>
+      </section>
+
 
       <section className="sec">
         <div className="sec-head">

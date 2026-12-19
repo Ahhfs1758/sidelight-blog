@@ -1,0 +1,1045 @@
+{
+  "schemaVersion": "2.0.0",
+  "dataset": "urushi-life-schools",
+  "schools": [
+    {
+      "id": "school-fuzhou",
+      "slug": "fuzhou-tuotai",
+      "name": {
+        "zh-CN": "福州脱胎漆器",
+        "zh-TW": "福州脫胎漆器",
+        "en": "Fuzhou Bodiless Lacquerware"
+      },
+      "region": {
+        "name": {
+          "zh-CN": "福建福州",
+          "zh-TW": "福建福州",
+          "en": "Fuzhou, Fujian Province"
+        },
+        "lat": 26.0745,
+        "lng": 119.2965
+      },
+      "eraSpan": {
+        "zh-CN": "清代乾隆年间复原定型，十九世纪末至当代持续兴盛并拓展至现代漆画",
+        "zh-TW": "清代乾隆年間復原定型，十九世紀末至當代持續興盛並拓展至現代漆畫",
+        "en": "Revived and codified during the Qing Qianlong reign, thriving internationally from the late nineteenth century into contemporary lacquer painting"
+      },
+      "signatureTechniques": {
+        "items": {
+          "zh-CN": [
+            "脱胎夹纻",
+            "赤宝砂",
+            "薄料推光",
+            "罩明",
+            "现代漆画"
+          ],
+          "zh-TW": [
+            "脫胎夾紵",
+            "赤寶砂",
+            "薄料推光",
+            "罩明",
+            "現代漆畫"
+          ],
+          "en": [
+            "Bodiless Dry Lacquer",
+            "Crimson Glitter Lacquer",
+            "Thin-Film Hand Polishing",
+            "Translucent Overglaze",
+            "Modern Lacquer Painting"
+          ]
+        },
+        "relatedTermIds": [
+          "term-dry-lacquer-tuotai",
+          "term-chibaosha-red-glitter",
+          "term-tuiguang-polishing",
+          "term-zhaoming-glazing",
+          "term-lacquer-painting"
+        ]
+      },
+      "styleCharacteristics": {
+        "zh-CN": "以泥模或木模裱贴夏布与生漆、成型后脱去内胎著称，成器轻若无物而坚若陶瓷，耐热耐潮且不易变形。装饰上善用赤宝砂、晕金、薄料彩绘与罩明推光，既承清代沈氏华美流光，又在当代孕育出全国最具活力的漆画创作群落。",
+        "zh-TW": "以泥模或木模裱貼夏布與生漆、成型後脫去內胎著稱，成器輕若無物而堅若陶瓷，耐熱耐潮且不易變形。裝飾上善用赤寶砂、暈金、薄料彩繪與罩明推光，既承清代沈氏華美流光，又在當代孕育出全國最具活力的漆畫創作群落。",
+        "en": "Celebrated for laminating ramie cloth and raw lacquer over clay or wooden molds before removing the inner core, yielding vessels astonishingly light yet rigid, heat-resistant, and dimensionally stable. Finished with crimson glitter, translucent overglazes, and mirror polishing, Fuzhou also became a major cradle of contemporary Chinese lacquer painting."
+      },
+      "representativeForms": {
+        "zh-CN": [
+          "脱胎花瓶",
+          "漆器佛像",
+          "茶具与文房清供",
+          "捧盒果盘",
+          "大型漆壁画与漆画"
+        ],
+        "zh-TW": [
+          "脫胎花瓶",
+          "漆器佛像",
+          "茶具與文房清供",
+          "捧盒果盤",
+          "大型漆壁畫與漆畫"
+        ],
+        "en": [
+          "Bodiless vases",
+          "Dry-lacquer Buddhist sculptures",
+          "Tea vessels and scholar studio objects",
+          "Covered boxes and trays",
+          "Large-scale lacquer murals and paintings"
+        ]
+      },
+      "heritageStatus": {
+        "zh-CN": "福州脱胎漆器髹饰技艺于二零零六年列入中国第一批国家级非物质文化遗产名录，并入选第一批国家传统工艺振兴目录。",
+        "zh-TW": "福州脫胎漆器髹飾技藝於二零零六年列入中國第一批國家級非物質文化遺產名錄，並入選第一批國家傳統工藝振興目錄。",
+        "en": "Inscribed on China's First National List of Intangible Cultural Heritage in 2006 under Fuzhou Bodiless Lacquerware Techniques, and included in the First National Traditional Crafts Revitalization Directory."
+      },
+      "representativeMastersAndSources": {
+        "catalogMasterSlugs": [
+          "tang-mingxiu",
+          "shen-kelong",
+          "tang-zhiyi"
+        ],
+        "historicalMasters": {
+          "zh-CN": [
+            "沈绍安（清代乾隆年间复原脱胎夹纻鼻祖）",
+            "沈正镐、沈正恂（清末沈氏后人，屡获国际博览会金奖）",
+            "郑益坤、黄时忠（当代国家级非遗传承人）"
+          ],
+          "zh-TW": [
+            "沈紹安（清代乾隆年間復原脫胎夾紵鼻祖）",
+            "沈正鎬、沈正恂（清末沈氏後人，屢獲國際博覽會金獎）",
+            "鄭益坤、黃時忠（當代國家級非遺傳承人）"
+          ],
+          "en": [
+            "Shen Shao'an, Qing Qianlong-era pioneer who revived bodiless dry lacquer",
+            "Shen Zhenggao and Shen Zhengxun, late Qing successors honored at international expositions",
+            "Zheng Yikun and Huang Shizhong, contemporary national intangible heritage inheritors"
+          ]
+        },
+        "textualSources": {
+          "zh-CN": [
+            "清代李渔《闲情偶寄》关于八闽漆艺记载",
+            "中国非物质文化遗产网《福州脱胎漆器髹饰技艺》档案",
+            "国家图书馆《大漆髹饰传承人口述史》"
+          ],
+          "zh-TW": [
+            "清代李漁《閒情偶寄》關於八閩漆藝記載",
+            "中國非物質文化遺產網《福州脫胎漆器髹飾技藝》檔案",
+            "國家圖書館《大漆髹飾傳承人口述史》"
+          ],
+          "en": [
+            "Notes on Fujian lacquerware in Li Yu's Qing-era Casual Expressions of Idle Feeling",
+            "China Intangible Cultural Heritage Digital Museum archive for Fuzhou Bodiless Lacquerware",
+            "National Library of China Oral History of Lacquer Inheritors"
+          ]
+        }
+      },
+      "relatedArticleSlugs": [
+        "dry-lacquer-ramie",
+        "tuiguang-luster",
+        "urushi-daily-vessel"
+      ],
+      "suggestedImageSlotId": "v2-slot-06"
+    },
+    {
+      "id": "school-yangzhou",
+      "slug": "yangzhou-qiqi",
+      "name": {
+        "zh-CN": "扬州漆器·点螺与雕漆嵌玉",
+        "zh-TW": "揚州漆器·點螺與雕漆嵌玉",
+        "en": "Yangzhou Lacquerware: Thin-Shell and Jade Inlay"
+      },
+      "region": {
+        "name": {
+          "zh-CN": "江苏扬州",
+          "zh-TW": "江蘇揚州",
+          "en": "Yangzhou, Jiangsu Province"
+        },
+        "lat": 32.3942,
+        "lng": 119.4129
+      },
+      "eraSpan": {
+        "zh-CN": "战国秦汉广陵漆器发源，唐代平脱螺钿繁荣，明清点螺、百宝嵌与雕漆嵌玉鼎盛至今",
+        "zh-TW": "戰國秦漢廣陵漆器發源，唐代平脫螺鈿繁榮，明清點螺、百寶嵌與雕漆嵌玉鼎盛至今",
+        "en": "Originating in Han-era Guangling, flourishing in Tang metal and shell inlay, and peaking from Ming-Qing thin mother-of-pearl and jade-inlaid carved lacquer to the present"
+      },
+      "signatureTechniques": {
+        "items": {
+          "zh-CN": [
+            "点螺",
+            "厚螺钿",
+            "百宝嵌",
+            "雕漆嵌玉",
+            "款彩",
+            "金银平脱"
+          ],
+          "zh-TW": [
+            "點螺",
+            "厚螺鈿",
+            "百寶嵌",
+            "雕漆嵌玉",
+            "款彩",
+            "金銀平脫"
+          ],
+          "en": [
+            "Ultra-Thin Mother-of-Pearl Inlay",
+            "Thick Mother-of-Pearl Inlay",
+            "Hundred-Treasures Inlay",
+            "Carved Lacquer with Jade Inlay",
+            "Incised Polychrome Carving",
+            "Flush Gold and Silver Inlay"
+          ]
+        },
+        "relatedTermIds": [
+          "term-dianluo-thin-shell",
+          "term-thick-luodian",
+          "term-baibaoqian-hundred-treasures",
+          "term-tihong-cinnabar",
+          "term-kuancai-coromandel",
+          "term-pingtuo-metal-inlay"
+        ]
+      },
+      "styleCharacteristics": {
+        "zh-CN": "以精工巧嵌与富丽清雅并蓄闻名。点螺工艺将青贝、夜光贝剥磨至蝉翼薄度，随天然虹彩点缀山水人物，在黑漆地上流光幻彩；雕漆嵌玉与百宝嵌则融合玉石、玛瑙、珊瑚与红黑雕漆，兼具宫廷气度与江南文人秀韵。",
+        "zh-TW": "以精工巧嵌與富麗清雅並蓄聞名。點螺工藝將青貝、夜光貝剝磨至蟬翼薄度，隨天然虹彩點綴山水人物，在黑漆地上流光幻彩；雕漆嵌玉與百寶嵌則融合玉石、瑪瑙、珊瑚與紅黑雕漆，兼具宮廷氣度與江南文人秀韻。",
+        "en": "Renowned for exquisite mosaic precision balancing sumptuous material richness with Jiangnan literary elegance. Its micro-thin dianluo shell pieces shimmer with natural iridescence flush against black lacquer, while carved lacquer inlaid with jade and semi-precious stones creates sculptural grandeur."
+      },
+      "representativeForms": {
+        "zh-CN": [
+          "点螺文玩盒与赏盘",
+          "大型雕漆嵌玉屏风",
+          "挂屏与地屏",
+          "百宝嵌漆木家具",
+          "捧盒与茶盘"
+        ],
+        "zh-TW": [
+          "點螺文玩盒與賞盤",
+          "大型雕漆嵌玉屏風",
+          "掛屏與地屏",
+          "百寶嵌漆木家具",
+          "捧盒與茶盤"
+        ],
+        "en": [
+          "Thin-shell scholar boxes and display plates",
+          "Monumental carved lacquer folding screens inlaid with jade",
+          "Hanging panels and floor screens",
+          "Hundred-treasures lacquer furniture",
+          "Presentation boxes and tea trays"
+        ]
+      },
+      "heritageStatus": {
+        "zh-CN": "扬州漆器髹饰技艺于二零零六年列入中国第一批国家级非物质文化遗产名录，并入选第一批国家传统工艺振兴目录。",
+        "zh-TW": "揚州漆器髹飾技藝於二零零六年列入中國第一批國家級非物質文化遺產名錄，並入選第一批國家傳統工藝振興目錄。",
+        "en": "Inscribed on China's First National List of Intangible Cultural Heritage in 2006 under Yangzhou Lacquerware Techniques, and included in the First National Traditional Crafts Revitalization Directory."
+      },
+      "representativeMastersAndSources": {
+        "catalogMasterSlugs": [],
+        "historicalMasters": {
+          "zh-CN": [
+            "周翥（明代嘉靖年间扬州百宝嵌名匠，世称周制）",
+            "江千里（明末清初扬州薄螺钿点螺宗师）",
+            "张宇、赵如柏（当代国家级非遗传承人）"
+          ],
+          "zh-TW": [
+            "周翥（明代嘉靖年間揚州百寶嵌名匠，世稱周製）",
+            "江千里（明末清初揚州薄螺鈿點螺宗師）",
+            "張宇、趙如柏（當代國家級非遺傳承人）"
+          ],
+          "en": [
+            "Zhou Zhu, Ming Jiajing-era pioneer of hundred-treasures inlay in Yangzhou",
+            "Jiang Qianli, late Ming to early Qing master of ultra-thin mother-of-pearl inlay",
+            "Zhang Yu and Zhao Rubai, contemporary national intangible heritage inheritors"
+          ]
+        },
+        "textualSources": {
+          "zh-CN": [
+            "明代黄成著、杨明注《髹饰录》关于螺钿与百宝嵌记述",
+            "清代王士祯《池北偶谈》记江千里螺钿器",
+            "中国非物质文化遗产网《扬州漆器髹饰技艺》档案"
+          ],
+          "zh-TW": [
+            "明代黃成著、楊明注《髹飾錄》關於螺鈿與百寶嵌記述",
+            "清代王士禎《池北偶談》記江千里螺鈿器",
+            "中國非物質文化遺產網《揚州漆器髹飾技藝》檔案"
+          ],
+          "en": [
+            "Records of shell and precious inlay in Huang Cheng's Ming treatise Xiushilu with Yang Ming's commentary",
+            "Qing scholar Wang Shizhen's notes on Jiang Qianli's shell-inlaid wares",
+            "China Intangible Cultural Heritage Digital Museum archive for Yangzhou Lacquerware"
+          ]
+        }
+      },
+      "relatedArticleSlugs": [
+        "thin-mother-of-pearl",
+        "pingtuo-gold-glaze"
+      ],
+      "suggestedImageSlotId": "v2-slot-01"
+    },
+    {
+      "id": "school-beijing",
+      "slug": "beijing-diaoqi",
+      "name": {
+        "zh-CN": "北京雕漆·剔红",
+        "zh-TW": "北京雕漆·剔紅",
+        "en": "Beijing Carved Lacquer"
+      },
+      "region": {
+        "name": {
+          "zh-CN": "北京",
+          "zh-TW": "北京",
+          "en": "Beijing"
+        },
+        "lat": 39.9042,
+        "lng": 116.4074
+      },
+      "eraSpan": {
+        "zh-CN": "承唐宋雕漆源流与元代嘉兴名匠技艺，自明永乐果园厂与清内务府造办处立足京城传承至今",
+        "zh-TW": "承唐宋雕漆源流與元代嘉興名匠技藝，自明永樂果園廠與清內務府造辦處立足京城傳承至今",
+        "en": "Inheriting Tang-Song and Yuan carved traditions, anchored in Beijing from the Ming Yongle Orchard Factory and Qing Imperial Household Workshops to the present"
+      },
+      "signatureTechniques": {
+        "items": {
+          "zh-CN": [
+            "剔红",
+            "剔黑",
+            "剔彩",
+            "剔犀",
+            "填漆"
+          ],
+          "zh-TW": [
+            "剔紅",
+            "剔黑",
+            "剔彩",
+            "剔犀",
+            "填漆"
+          ],
+          "en": [
+            "Carved Red Lacquer",
+            "Carved Black Lacquer",
+            "Carved Polychrome Lacquer",
+            "Carved Marbled Strata",
+            "Filled-In Lacquer"
+          ]
+        },
+        "relatedTermIds": [
+          "term-tihong-cinnabar",
+          "term-tihei-black",
+          "term-ticai-polychrome",
+          "term-tixi-guri",
+          "term-tianqi-filled-in"
+        ]
+      },
+      "styleCharacteristics": {
+        "zh-CN": "以百层髹朱、深浮雕运刀与宫廷法度严谨著称。明代果园厂剔红漆层肥厚、圆润藏锋、构图饱满；清代乾隆造办处雕工益趋繁密锋利、锦地工整。整体气象庄重富丽，构图多见山水楼阁、牡丹花卉与云龙瑞兽。",
+        "zh-TW": "以百層髹朱、深浮雕運刀與宮廷法度嚴謹著稱。明代果園廠剔紅漆層肥厚、圓潤藏鋒、構圖飽滿；清代乾隆造辦處雕工益趨繁密鋒利、錦地工整。整體氣象莊重富麗，構圖多見山水樓閣、牡丹花卉與雲龍瑞獸。",
+        "en": "Defined by monumental cinnabar build-up, disciplined imperial composition, and deep relief carving. Ming Orchard Factory works display plush, rounded contours, while Qing Qianlong court pieces achieve razor-crisp diaper grounds and intricate architectural and floral reliefs."
+      },
+      "representativeForms": {
+        "zh-CN": [
+          "剔红牡丹圆盒与捧盒",
+          "雕漆赏盘",
+          "剔彩龙纹宝座与屏风",
+          "雕漆插屏与花瓶",
+          "文房笔筒与印盒"
+        ],
+        "zh-TW": [
+          "剔紅牡丹圓盒與捧盒",
+          "雕漆賞盤",
+          "剔彩龍紋寶座與屏風",
+          "雕漆插屏與花瓶",
+          "文房筆筒與印盒"
+        ],
+        "en": [
+          "Carved cinnabar peony boxes",
+          "Imperial carved display dishes",
+          "Polychrome carved thrones and screens",
+          "Table screens and vases",
+          "Scholar brush pots and seal boxes"
+        ]
+      },
+      "heritageStatus": {
+        "zh-CN": "北京雕漆技艺于二零零六年列入中国第一批国家级非物质文化遗产名录，并入选第一批国家传统工艺振兴目录。",
+        "zh-TW": "北京雕漆技藝於二零零六年列入中國第一批國家級非物質文化遺產名錄，並入選第一批國家傳統工藝振興目錄。",
+        "en": "Inscribed on China's First National List of Intangible Cultural Heritage in 2006 under Carved Lacquer Techniques in Beijing, and included in the First National Traditional Crafts Revitalization Directory."
+      },
+      "representativeMastersAndSources": {
+        "catalogMasterSlugs": [
+          "qiao-shiguang",
+          "zhong-sheng"
+        ],
+        "historicalMasters": {
+          "zh-CN": [
+            "张成、杨茂（元代嘉兴雕漆宗师，深刻影响明代京师果园厂法度）",
+            "肖乐安、梁福盛（清末民初北京继古斋雕漆名师）",
+            "文乾刚、殷秀云（当代北京雕漆国家级非遗传承人）"
+          ],
+          "zh-TW": [
+            "張成、楊茂（元代嘉興雕漆宗師，深刻影響明代京師果園廠法度）",
+            "肖樂安、梁福盛（清末民初北京繼古齋雕漆名師）",
+            "文乾剛、殷秀雲（當代北京雕漆國家級非遺傳承人）"
+          ],
+          "en": [
+            "Zhang Cheng and Yang Mao, Yuan dynasty masters whose style shaped Ming Beijing court carving",
+            "Xiao Le'an and Liang Fusheng, late Qing and early Republican Beijing Jigu Studio masters",
+            "Wen Qiangang and Yin Xiuyun, contemporary national intangible heritage inheritors of Beijing carved lacquer"
+          ]
+        },
+        "textualSources": {
+          "zh-CN": [
+            "明代曹昭《格古要论》关于剔红与果园厂记载",
+            "故宫博物院清宫造办处活计档与雕漆藏品图录",
+            "中国非物质文化遗产网《雕漆技艺》档案"
+          ],
+          "zh-TW": [
+            "明代曹昭《格古要論》關於剔紅與果園廠記載",
+            "故宮博物院清宮造辦處活計檔與雕漆藏品圖錄",
+            "中國非物質文化遺產網《雕漆技藝》檔案"
+          ],
+          "en": [
+            "Ming connoisseur Cao Zhao's Essential Criteria of Antiquities on carved red lacquer",
+            "Palace Museum archives of the Qing Imperial Household Workshops",
+            "China Intangible Cultural Heritage Digital Museum archive for Carved Lacquer Techniques"
+          ]
+        }
+      },
+      "relatedArticleSlugs": [
+        "cinnabar-hundred-coats",
+        "tixi-cloud-strata"
+      ],
+      "suggestedImageSlotId": "v2-slot-14"
+    },
+    {
+      "id": "school-huizhou",
+      "slug": "huizhou-xipi",
+      "name": {
+        "zh-CN": "徽州·屯溪犀皮漆",
+        "zh-TW": "徽州·屯溪犀皮漆",
+        "en": "Huizhou and Tunxi Marbled Lacquer"
+      },
+      "region": {
+        "name": {
+          "zh-CN": "安徽黄山屯溪",
+          "zh-TW": "安徽黃山屯溪",
+          "en": "Tunxi, Huangshan, Anhui Province"
+        },
+        "lat": 29.7147,
+        "lng": 118.3375
+      },
+      "eraSpan": {
+        "zh-CN": "南宋至明清徽商与新安文人推动兴盛，明代诞生《髹饰录》，当代在屯溪实现犀皮漆与漆砂砚高水平复兴",
+        "zh-TW": "南宋至明清徽商與新安文人推動興盛，明代誕生《髹飾錄》，當代在屯溪實現犀皮漆與漆砂硯高水平復興",
+        "en": "Flourishing from the Southern Song through Ming-Qing under Huizhou merchant and scholar patronage, birthing the treatise Xiushilu and experiencing a major contemporary revival in Tunxi"
+      },
+      "signatureTechniques": {
+        "items": {
+          "zh-CN": [
+            "犀皮漆",
+            "漆砂胎",
+            "螺钿",
+            "剔犀",
+            "脱胎夹纻"
+          ],
+          "zh-TW": [
+            "犀皮漆",
+            "漆砂胎",
+            "螺鈿",
+            "剔犀",
+            "脫胎夾紵"
+          ],
+          "en": [
+            "Marbled Lacquer",
+            "Lacquer-Sand Core",
+            "Mother-of-Pearl Inlay",
+            "Carved Marbled Strata",
+            "Bodiless Dry Lacquer"
+          ]
+        },
+        "relatedTermIds": [
+          "term-xipi-marbled",
+          "term-lacquer-sand-core",
+          "term-luodian-mother-of-pearl",
+          "term-tixi-guri",
+          "term-dry-lacquer-tuotai"
+        ]
+      },
+      "styleCharacteristics": {
+        "zh-CN": "深具新安文人雅玩气质。徽州犀皮漆（俗称菠萝漆）借稠漆打捻起峰、层层叠色再经细磨显露如烟云旋涡、松鳞虎斑般的天然斑纹，无一雷同；徽州漆砂砚则轻如木石、发墨温润，将文房实用与大漆美学融为一体。",
+        "zh-TW": "深具新安文人雅玩氣質。徽州犀皮漆（俗稱菠蘿漆）借稠漆打捻起峰、層層疊色再經細磨顯露如煙雲旋渦、松鱗虎斑般的天然斑紋，無一雷同；徽州漆砂硯則輕如木石、發墨溫潤，將文房實用與大漆美學融為一體。",
+        "en": "Steeped in Xin'an literati connoisseurship. Huizhou marbled xipi lacquer reveals unrepeatable swirling nebulae and pine-bark rings ground flat from textured polychrome layers, while Huizhou lacquer-sand inkstones unite featherweight portability with fine ink-grinding performance."
+      },
+      "representativeForms": {
+        "zh-CN": [
+          "犀皮漆赏盒与茶仓",
+          "徽州漆砂砚",
+          "文房香盒与镇纸",
+          "脱胎犀皮梅瓶",
+          "螺钿文玩盘"
+        ],
+        "zh-TW": [
+          "犀皮漆賞盒與茶倉",
+          "徽州漆砂硯",
+          "文房香盒與鎮紙",
+          "脫胎犀皮梅瓶",
+          "螺鈿文玩盤"
+        ],
+        "en": [
+          "Marbled lacquer tea caddies and boxes",
+          "Huizhou lacquer-sand inkstones",
+          "Scholar incense boxes and paperweights",
+          "Bodiless marbled vases",
+          "Shell-inlaid scholar trays"
+        ]
+      },
+      "heritageStatus": {
+        "zh-CN": "徽州漆器髹饰技艺于二零零八年列入中国第二批国家级非物质文化遗产名录。",
+        "zh-TW": "徽州漆器髹飾技藝於二零零八年列入中國第二批國家級非物質文化遺產名錄。",
+        "en": "Inscribed on China's Second National List of Intangible Cultural Heritage in 2008 under Huizhou Lacquerware Techniques."
+      },
+      "representativeMastersAndSources": {
+        "catalogMasterSlugs": [
+          "gan-erke"
+        ],
+        "historicalMasters": {
+          "zh-CN": [
+            "黄成（明代隆庆年间新安漆工名家，《髹饰录》著者）",
+            "甘而可（当代徽州漆器髹饰技艺国家级非遗传承人）"
+          ],
+          "zh-TW": [
+            "黃成（明代隆慶年間新安漆工名家，《髹飾錄》著者）",
+            "甘而可（當代徽州漆器髹飾技藝國家級非遺傳承人）"
+          ],
+          "en": [
+            "Huang Cheng, Ming Longqing-era Xin'an lacquer master and author of Xiushilu",
+            "Gan Erke, contemporary national intangible heritage inheritor of Huizhou lacquerware"
+          ]
+        },
+        "textualSources": {
+          "zh-CN": [
+            "明代黄成著、杨明注《髹饰录》犀皮与漆砂相关条目",
+            "中国非物质文化遗产网《徽州漆器髹饰技艺》档案"
+          ],
+          "zh-TW": [
+            "明代黃成著、楊明注《髹飾錄》犀皮與漆砂相關條目",
+            "中國非物質文化遺產網《徽州漆器髹飾技藝》檔案"
+          ],
+          "en": [
+            "Entries on marbled lacquer and sand-lacquer grounds in Huang Cheng's Xiushilu",
+            "China Intangible Cultural Heritage Digital Museum archive for Huizhou Lacquerware"
+          ]
+        }
+      },
+      "relatedArticleSlugs": [
+        "xipi-marbled-lacquer",
+        "tile-ash-antler"
+      ],
+      "suggestedImageSlotId": "v2-slot-04"
+    },
+    {
+      "id": "school-pingyao",
+      "slug": "pingyao-tuiguang",
+      "name": {
+        "zh-CN": "平遥推光漆器",
+        "zh-TW": "平遙推光漆器",
+        "en": "Pingyao Hand-Polished Lacquerware"
+      },
+      "region": {
+        "name": {
+          "zh-CN": "山西平遥",
+          "zh-TW": "山西平遙",
+          "en": "Pingyao, Shanxi Province"
+        },
+        "lat": 37.1892,
+        "lng": 112.1753
+      },
+      "eraSpan": {
+        "zh-CN": "唐代开元年间已有盛名，明清随晋商贸易网络大兴，沿袭北方推光描金传统至今",
+        "zh-TW": "唐代開元年間已有盛名，明清隨晉商貿易網絡大興，沿襲北方推光描金傳統至今",
+        "en": "Already noted by the Tang Kaiyuan era, expanding dramatically under Ming-Qing Shanxi merchant patronage and sustaining northern hand-polished traditions today"
+      },
+      "signatureTechniques": {
+        "items": {
+          "zh-CN": [
+            "推光",
+            "描金",
+            "彩绘",
+            "罩明",
+            "揩清"
+          ],
+          "zh-TW": [
+            "推光",
+            "描金",
+            "彩繪",
+            "罩明",
+            "揩清"
+          ],
+          "en": [
+            "Hand-Polished Mirror Finish",
+            "Gold-Painted Lacquer",
+            "Painted Lacquer",
+            "Translucent Overglaze",
+            "Wiping Lacquer"
+          ]
+        },
+        "relatedTermIds": [
+          "term-tuiguang-polishing",
+          "term-tuiguang-lacquer",
+          "term-miaojin-gold-painting",
+          "term-painted-lacquer",
+          "term-zhaoming-glazing",
+          "term-kaiqing-wiping"
+        ]
+      },
+      "styleCharacteristics": {
+        "zh-CN": "以人手掌心反复蘸细灰推磨出镜面宝光为最大标志，漆面平整光洁、沉静照人而不刺目。北方松木与桐木胎骨厚实沉稳，装饰善用描金彩绘、堆鼓罩漆与沥粉贴金，在凝重黑漆上挥洒典雅富贵的晋商气象。",
+        "zh-TW": "以人手掌心反覆蘸細灰推磨出鏡面寶光為最大標誌，漆面平整光潔、沉靜照人而不刺目。北方松木與桐木胎骨厚實沉穩，裝飾善用描金彩繪、堆鼓罩漆與瀝粉貼金，在凝重黑漆上揮灑典雅富貴的晉商氣象。",
+        "en": "Distinguished by bare-palm burnishing with ultra-fine ash powder until the dark lacquer gleams like a calm black mirror. Built over sturdy northern pine and paulownia wood cores, its gilded brushwork and raised gold relief reflect the dignified opulence of Shanxi merchant households."
+      },
+      "representativeForms": {
+        "zh-CN": [
+          "描金推光首饰匣",
+          "大漆立柜与箱橱",
+          "彩绘围屏与挂屏",
+          "推光茶盘与果盒",
+          "文房笔筒与炕桌"
+        ],
+        "zh-TW": [
+          "描金推光首飾匣",
+          "大漆立櫃與箱櫥",
+          "彩繪圍屏與掛屏",
+          "推光茶盤與果盒",
+          "文房筆筒與炕桌"
+        ],
+        "en": [
+          "Hand-polished gilded jewelry caskets",
+          "Lacquered cabinets and chests",
+          "Painted folding and hanging screens",
+          "Mirror-black tea trays and sweetmeat boxes",
+          "Brush pots and low kang tables"
+        ]
+      },
+      "heritageStatus": {
+        "zh-CN": "平遥推光漆器髹饰技艺于二零零六年列入中国第一批国家级非物质文化遗产名录，并入选第一批国家传统工艺振兴目录。",
+        "zh-TW": "平遙推光漆器髹飾技藝於二零零六年列入中國第一批國家級非物質文化遺產名錄，並入選第一批國家傳統工藝振興目錄。",
+        "en": "Inscribed on China's First National List of Intangible Cultural Heritage in 2006 under Pingyao Hand-Polished Lacquerware Techniques, and included in the First National Traditional Crafts Revitalization Directory."
+      },
+      "representativeMastersAndSources": {
+        "catalogMasterSlugs": [],
+        "historicalMasters": {
+          "zh-CN": [
+            "明清平遥古城推光漆器世家与晋商定制工坊",
+            "薛生金、梁中秀（当代国家级非遗传承人）"
+          ],
+          "zh-TW": [
+            "明清平遙古城推光漆器世家與晉商定製工坊",
+            "薛生金、梁中秀（當代國家級非遺傳承人）"
+          ],
+          "en": [
+            "Ming-Qing workshops of Pingyao serving Shanxi merchant houses",
+            "Xue Shengjin and Liang Zhongxiu, contemporary national intangible heritage inheritors"
+          ]
+        },
+        "textualSources": {
+          "zh-CN": [
+            "中国非物质文化遗产网《平遥推光漆器髹饰技艺》档案",
+            "国家图书馆《大漆髹饰传承人口述史》平遥卷"
+          ],
+          "zh-TW": [
+            "中國非物質文化遺產網《平遙推光漆器髹飾技藝》檔案",
+            "國家圖書館《大漆髹飾傳承人口述史》平遙卷"
+          ],
+          "en": [
+            "China Intangible Cultural Heritage Digital Museum archive for Pingyao Hand-Polished Lacquerware",
+            "National Library of China Oral History of Lacquer Inheritors, Pingyao volume"
+          ]
+        }
+      },
+      "relatedArticleSlugs": [
+        "tuiguang-luster",
+        "wood-core-linen"
+      ],
+      "suggestedImageSlotId": "v2-slot-16"
+    },
+    {
+      "id": "school-chengdu",
+      "slug": "chengdu-qiqi",
+      "name": {
+        "zh-CN": "成都漆艺",
+        "zh-TW": "成都漆藝",
+        "en": "Chengdu Lacquer Craft"
+      },
+      "region": {
+        "name": {
+          "zh-CN": "四川成都",
+          "zh-TW": "四川成都",
+          "en": "Chengdu, Sichuan Province"
+        },
+        "lat": 30.5728,
+        "lng": 104.0668
+      },
+      "eraSpan": {
+        "zh-CN": "商周金沙与战国商业街船棺漆器肇始，汉代蜀郡西工官造漆器名满天下，当代以三雕一刻独步西南",
+        "zh-TW": "商周金沙與戰國商業街船棺漆器肇始，漢代蜀郡西工官造漆器名滿天下，當代以三雕一刻獨步西南",
+        "en": "Tracing back to Shang-Zhou Jinsha and Warring States boat-coffin burials, famed under the Han Western Workshop of Shu, and flourishing today through intricate carved and silver-inlaid lacquer"
+      },
+      "signatureTechniques": {
+        "items": {
+          "zh-CN": [
+            "雕银丝光",
+            "填漆",
+            "戗金",
+            "彩绘",
+            "竹胎"
+          ],
+          "zh-TW": [
+            "雕銀絲光",
+            "填漆",
+            "戧金",
+            "彩繪",
+            "竹胎"
+          ],
+          "en": [
+            "Carved Silver-Thread Luster",
+            "Filled-In Lacquer",
+            "Incised Gold Lacquer",
+            "Painted Lacquer",
+            "Bamboo Core"
+          ]
+        },
+        "relatedTermIds": [
+          "term-silver-silk-carving",
+          "term-tianqi-filled-in",
+          "term-qiangjin-incised-gold",
+          "term-painted-lacquer",
+          "term-bamboo-core"
+        ]
+      },
+      "styleCharacteristics": {
+        "zh-CN": "素以雕花填彩、雕银（锡）丝光、雕漆隐花与拉刀针刻等精微绝技见长。工致繁缛却清雅不躁，尤善在黑红漆面间借细密刻丝与暗花营造含蓄流转的金属丝光与层次感，延续两千余年蜀工细作的血脉。",
+        "zh-TW": "素以雕花填彩、雕銀（錫）絲光、雕漆隱花與拉刀針刻等精微絕技見長。工緻繁縟卻清雅不躁，尤善在黑紅漆面間借細密刻絲與暗花營造含蓄流轉的金屬絲光與層次感，延續兩千餘年蜀工細作的血脈。",
+        "en": "Celebrated for carved polychrome filling, carved silver-thread luster, hidden-motif carving, and pulled-blade needle engraving. Dense yet poised, Chengdu work balances rich color against shimmering micro-incised metallic sheen, extending over two millennia of Sichuan workshop precision."
+      },
+      "representativeForms": {
+        "zh-CN": [
+          "雕银丝光宝盒与茶罐",
+          "雕花填彩赏盘",
+          "拉刀针刻漆画",
+          "竹胎大漆茶器",
+          "厅堂漆屏风"
+        ],
+        "zh-TW": [
+          "雕銀絲光寶盒與茶罐",
+          "雕花填彩賞盤",
+          "拉刀針刻漆畫",
+          "竹胎大漆茶器",
+          "廳堂漆屏風"
+        ],
+        "en": [
+          "Carved silver-luster treasure boxes and tea caddies",
+          "Carved-and-filled display plates",
+          "Needle-incised lacquer paintings",
+          "Bamboo-core tea vessels",
+          "Decorative lacquer screens"
+        ]
+      },
+      "heritageStatus": {
+        "zh-CN": "成都漆艺于二零零六年列入中国第一批国家级非物质文化遗产名录，并入选第一批国家传统工艺振兴目录。",
+        "zh-TW": "成都漆藝於二零零六年列入中國第一批國家級非物質文化遺產名錄，並入選第一批國家傳統工藝振興目錄。",
+        "en": "Inscribed on China's First National List of Intangible Cultural Heritage in 2006 under Chengdu Lacquer Craft, and included in the First National Traditional Crafts Revitalization Directory."
+      },
+      "representativeMastersAndSources": {
+        "catalogMasterSlugs": [
+          "song-xiping"
+        ],
+        "historicalMasters": {
+          "zh-CN": [
+            "汉代蜀郡西工官造漆工匠群",
+            "陈春和（现当代成都漆艺名师）",
+            "宋西平、尹利萍（当代成都漆艺国家级非遗传承人）"
+          ],
+          "zh-TW": [
+            "漢代蜀郡西工官造漆工匠群",
+            "陳春和（現當代成都漆藝名師）",
+            "宋西平、尹利萍（當代成都漆藝國家級非遺傳承人）"
+          ],
+          "en": [
+            "Imperial artisans of the Han Western Workshop of Shu",
+            "Chen Chunhe, modern Chengdu lacquer master",
+            "Song Xiping and Yin Liping, contemporary national intangible heritage inheritors of Chengdu lacquer"
+          ]
+        },
+        "textualSources": {
+          "zh-CN": [
+            "成都商业街船棺葬与金沙遗址漆器考古报告",
+            "汉代蜀郡西工铭文漆器考据文献",
+            "中国非物质文化遗产网《成都漆艺》档案"
+          ],
+          "zh-TW": [
+            "成都商業街船棺葬與金沙遺址漆器考古報告",
+            "漢代蜀郡西工銘文漆器考據文獻",
+            "中國非物質文化遺產網《成都漆藝》檔案"
+          ],
+          "en": [
+            "Archaeological reports on Chengdu Shangye Street boat-coffin and Jinsha lacquer finds",
+            "Epigraphic studies of Han Western Workshop of Shu lacquerware",
+            "China Intangible Cultural Heritage Digital Museum archive for Chengdu Lacquer Craft"
+          ]
+        }
+      },
+      "relatedArticleSlugs": [
+        "qiangjin-incised-gold",
+        "cinnabar-hundred-coats"
+      ],
+      "suggestedImageSlotId": "v2-slot-11"
+    },
+    {
+      "id": "school-chu",
+      "slug": "chu-lacquer",
+      "name": {
+        "zh-CN": "楚地漆器",
+        "zh-TW": "楚地漆器",
+        "en": "Chu-Region Lacquerware"
+      },
+      "region": {
+        "name": {
+          "zh-CN": "湖北荆州与湖南长沙一带",
+          "zh-TW": "湖北荊州與湖南長沙一帶",
+          "en": "Jingzhou, Hubei and Changsha, Hunan"
+        },
+        "lat": 30.3351,
+        "lng": 112.2397
+      },
+      "eraSpan": {
+        "zh-CN": "战国楚文化与西汉长沙国时期臻于中国古代漆器首个高峰，当代荆州延续楚式漆器髹饰非遗传承",
+        "zh-TW": "戰國楚文化與西漢長沙國時期臻於中國古代漆器首個高峰，當代荊州延續楚式漆器髹飾非遺傳承",
+        "en": "Reaching the first golden age of Chinese lacquer in Warring States Chu and Western Han Changsha, with contemporary Chu-style craftsmanship preserved in Jingzhou"
+      },
+      "signatureTechniques": {
+        "items": {
+          "zh-CN": [
+            "木胎",
+            "脱胎夹纻",
+            "彩绘",
+            "朱漆",
+            "黑漆"
+          ],
+          "zh-TW": [
+            "木胎",
+            "脫胎夾紵",
+            "彩繪",
+            "朱漆",
+            "黑漆"
+          ],
+          "en": [
+            "Wood Core",
+            "Bodiless Dry Lacquer",
+            "Painted Lacquer",
+            "Cinnabar Lacquer",
+            "Black Lacquer"
+          ]
+        },
+        "relatedTermIds": [
+          "term-wood-core",
+          "term-dry-lacquer-tuotai",
+          "term-painted-lacquer",
+          "term-cinnabar-lacquer",
+          "term-black-lacquer"
+        ]
+      },
+      "styleCharacteristics": {
+        "zh-CN": "以浪漫奇崛的造型想象与黑底朱绘的强烈色彩张力冠绝先秦秦汉。木雕与髹漆高度融合，常见虎座鸟架鼓、彩绘凤鸟、云气卷草与羽觞耳杯，线条飞动流转，奠定了中国大漆艺术的古典母题与美学精神。",
+        "zh-TW": "以浪漫奇崛的造型想像與黑底朱繪的強烈色彩張力冠絕先秦秦漢。木雕與髹漆高度融合，常見虎座鳥架鼓、彩繪鳳鳥、雲氣捲草與羽觴耳杯，線條飛動流轉，奠定了中國大漆藝術的古典母題與美學精神。",
+        "en": "Unrivaled in antiquity for imaginative sculptural silhouettes and electric contrasts of cinnabar over jet-black grounds. Fusing expressive wood carving with flowing painted cloud scrolls and phoenix motifs, Chu and Han lacquer established China's enduring classical iconography."
+      },
+      "representativeForms": {
+        "zh-CN": [
+          "虎座鸟架鼓与乐器漆架",
+          "彩绘漆耳杯与漆案",
+          "夹纻漆奁与漆鼎",
+          "彩绘漆盾与漆瑟",
+          "楚式彩绘木雕漆器"
+        ],
+        "zh-TW": [
+          "虎座鳥架鼓與樂器漆架",
+          "彩繪漆耳杯與漆案",
+          "夾紵漆奩與漆鼎",
+          "彩繪漆盾與漆瑟",
+          "楚式彩繪木雕漆器"
+        ],
+        "en": [
+          "Phoenix-and-tiger drum stands and musical racks",
+          "Painted winged ear-cups and low tables",
+          "Dry-lacquer cosmetic boxes and tripod vessels",
+          "Painted shields and lacquered zithers",
+          "Chu-style carved and painted ritual sculptures"
+        ]
+      },
+      "heritageStatus": {
+        "zh-CN": "楚式漆器髹饰技艺于二零一一年列入中国第三批国家级非物质文化遗产名录（湖北荆州）。",
+        "zh-TW": "楚式漆器髹飾技藝於二零一一年列入中國第三批國家級非物質文化遺產名錄（湖北荊州）。",
+        "en": "Inscribed on China's Third National List of Intangible Cultural Heritage in 2011 under Chu-Style Lacquerware Techniques in Jingzhou, Hubei."
+      },
+      "representativeMastersAndSources": {
+        "catalogMasterSlugs": [],
+        "historicalMasters": {
+          "zh-CN": [
+            "战国曾侯乙墓与包山楚墓无名漆工",
+            "西汉马王堆汉墓官营漆作坊匠师",
+            "邹德香（当代楚式漆器髹饰技艺国家级非遗传承人）"
+          ],
+          "zh-TW": [
+            "戰國曾侯乙墓與包山楚墓無名漆工",
+            "西漢馬王堆漢墓官營漆作坊匠師",
+            "鄒德香（當代楚式漆器髹飾技藝國家級非遺傳承人）"
+          ],
+          "en": [
+            "Master artisans behind the Marquis Yi of Zeng and Baoshan Chu tombs",
+            "Western Han lacquerers of the Mawangdui workshops",
+            "Zou Dexiang, contemporary national intangible heritage inheritor of Chu-style lacquerware"
+          ]
+        },
+        "textualSources": {
+          "zh-CN": [
+            "湖北省博物馆曾侯乙墓漆木器考古报告",
+            "湖南博物院长沙马王堆一号汉墓发掘报告",
+            "中国非物质文化遗产网《楚式漆器髹饰技艺》档案"
+          ],
+          "zh-TW": [
+            "湖北省博物館曾侯乙墓漆木器考古報告",
+            "湖南博物院長沙馬王堆一號漢墓發掘報告",
+            "中國非物質文化遺產網《楚式漆器髹飾技藝》檔案"
+          ],
+          "en": [
+            "Hubei Provincial Museum excavation reports for the Tomb of Marquis Yi of Zeng",
+            "Hunan Museum excavation reports for Mawangdui Han Tomb One",
+            "China Intangible Cultural Heritage Digital Museum archive for Chu-Style Lacquerware"
+          ]
+        }
+      },
+      "relatedArticleSlugs": [
+        "wood-core-linen",
+        "dry-lacquer-ramie"
+      ],
+      "suggestedImageSlotId": "v2-slot-10"
+    },
+    {
+      "id": "school-tianshui",
+      "slug": "tianshui-diaotian",
+      "name": {
+        "zh-CN": "天水雕填漆器",
+        "zh-TW": "天水雕填漆器",
+        "en": "Tianshui Carved-and-Filled Lacquerware"
+      },
+      "region": {
+        "name": {
+          "zh-CN": "甘肃天水",
+          "zh-TW": "甘肅天水",
+          "en": "Tianshui, Gansu Province"
+        },
+        "lat": 34.5809,
+        "lng": 105.7249
+      },
+      "eraSpan": {
+        "zh-CN": "承陇右千年髹漆传统，清代同治光绪年间成熟定型雕填髹饰技法，成为西北漆艺重镇",
+        "zh-TW": "承隴右千年髹漆傳統，清代同治光緒年間成熟定型雕填髹飾技法，成為西北漆藝重鎮",
+        "en": "Rooted in over a millennium of Longyou lacquering, codifying its distinctive carved-and-filled style during the late Qing Tongzhi and Guangxu reigns as northwestern China's foremost lacquer center"
+      },
+      "signatureTechniques": {
+        "items": {
+          "zh-CN": [
+            "填漆",
+            "款彩",
+            "描金",
+            "木胎",
+            "黑漆"
+          ],
+          "zh-TW": [
+            "填漆",
+            "款彩",
+            "描金",
+            "木胎",
+            "黑漆"
+          ],
+          "en": [
+            "Filled-In Lacquer",
+            "Incised Polychrome Carving",
+            "Gold-Painted Lacquer",
+            "Wood Core",
+            "Black Lacquer"
+          ]
+        },
+        "relatedTermIds": [
+          "term-tianqi-filled-in",
+          "term-kuancai-coromandel",
+          "term-miaojin-gold-painting",
+          "term-wood-core",
+          "term-black-lacquer"
+        ]
+      },
+      "styleCharacteristics": {
+        "zh-CN": "融合丝路古韵与西北雄浑审美，以黑漆底上深浅雕填彩漆、镶嵌骨石与贴金描金见长。胎骨采用西北优质松木、楸木并披麻挂灰，坚固耐干燥气候，画面构图饱满庄重，色泽古雅深沉。",
+        "zh-TW": "融合絲路古韻與西北雄渾審美，以黑漆底上深淺雕填彩漆、鑲嵌骨石與貼金描金見長。胎骨採用西北優質松木、楸木並披麻掛灰，堅固耐乾燥氣候，畫面構圖飽滿莊重，色澤古雅深沉。",
+        "en": "Blending Silk Road heritage with bold northwestern restraint, Tianshui lacquer excels at carving and filling polychrome pigments, bone and stone inlay, and gold accents into luminous black grounds over linen-wrapped northern timber engineered for arid climates."
+      },
+      "representativeForms": {
+        "zh-CN": [
+          "雕填大漆屏风",
+          "黑漆描金衣柜与条案",
+          "雕填挂屏与匾额",
+          "嵌骨石漆木茶几",
+          "传统礼盒与文房器"
+        ],
+        "zh-TW": [
+          "雕填大漆屏風",
+          "黑漆描金衣櫃與條案",
+          "雕填掛屏與匾額",
+          "嵌骨石漆木茶几",
+          "傳統禮盒與文房器"
+        ],
+        "en": [
+          "Carved-and-filled standing screens",
+          "Black-and-gold lacquered wardrobes and altar tables",
+          "Hanging lacquer panels and plaques",
+          "Bone-and-stone inlaid tea tables",
+          "Ceremonial boxes and desk objects"
+        ]
+      },
+      "heritageStatus": {
+        "zh-CN": "甘肃省天水市雕漆技艺于二零零八年列入第二批国家级非物质文化遗产扩展项目名录。",
+        "zh-TW": "甘肅省天水市雕漆技藝於二零零八年列入第二批國家級非物質文化遺產擴展項目名錄。",
+        "en": "Inscribed in 2008 as part of the Second National List of Intangible Cultural Heritage expansion under Carved Lacquer Techniques in Qinzhou District, Tianshui, Gansu."
+      },
+      "representativeMastersAndSources": {
+        "catalogMasterSlugs": [],
+        "historicalMasters": {
+          "zh-CN": [
+            "清代同治光绪年间天水雕填作坊先师",
+            "张国栋（当代天水雕漆技艺国家级非遗传承人）"
+          ],
+          "zh-TW": [
+            "清代同治光緒年間天水雕填作坊先師",
+            "張國棟（當代天水雕漆技藝國家級非遺傳承人）"
+          ],
+          "en": [
+            "Late Qing Tongzhi and Guangxu-era workshop founders of Tianshui carved-and-filled lacquer",
+            "Zhang Guodong, contemporary national intangible heritage inheritor of Tianshui carved lacquer"
+          ]
+        },
+        "textualSources": {
+          "zh-CN": [
+            "中国非物质文化遗产网《雕漆技艺（甘肃省天水市秦州区）》档案",
+            "国家图书馆《大漆髹饰传承人口述史》甘肃雕漆卷"
+          ],
+          "zh-TW": [
+            "中國非物質文化遺產網《雕漆技藝（甘肅省天水市秦州區）》檔案",
+            "國家圖書館《大漆髹飾傳承人口述史》甘肅雕漆卷"
+          ],
+          "en": [
+            "China Intangible Cultural Heritage Digital Museum archive for Tianshui Carved Lacquer",
+            "National Library of China Oral History of Lacquer Inheritors, Gansu volume"
+          ]
+        }
+      },
+      "relatedArticleSlugs": [
+        "qiangjin-incised-gold",
+        "wood-core-linen"
+      ],
+      "suggestedImageSlotId": "v2-slot-05"
+    }
+  ]
+}

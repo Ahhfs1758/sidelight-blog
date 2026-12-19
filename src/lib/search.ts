@@ -1,5 +1,6 @@
 import { getSearchIndex, type SearchDocument } from "./posts";
 import { MASTERS } from "./masters";
+import { V2_UI, getGlossaryData, getSchoolsData, getTimelineData, pickV2List, pickV2Text } from "./v2Content";
 import { DEFAULT_LOCALE, type Locale } from "./i18n/locales";
 import { MESSAGES } from "./i18n/messages";
 import {
@@ -16,7 +17,7 @@ import {
 export type SiteSearchDocument = Omit<SearchDocument, "column"> & {
   column: string;
   href: string;
-  kind: "article" | "master";
+  kind: "article" | "master" | "timeline" | "school" | "glossary";
 };
 
 export function getSiteSearchIndex(locale: Locale = DEFAULT_LOCALE): SiteSearchDocument[] {

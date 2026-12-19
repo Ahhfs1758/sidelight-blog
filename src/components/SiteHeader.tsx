@@ -10,22 +10,40 @@ import { LanguageSwitcher } from "./LanguageSwitcher";
 import { columnName, isForeignLocale, localizeMaster, localizePost } from "@/lib/i18n/content";
 import { stripLocale } from "@/lib/i18n/routing";
 import { MASTERS } from "@/lib/masters";
+import { V2_UI } from "@/lib/v2Content";
 
 const NAV_ITEMS = [
-  { href: "/", key: "index" },
-  { href: "/columns", key: "columns" },
-  { href: "/topics", key: "topics" },
-  { href: "/masters", key: "masters" },
-  { href: "/archive", key: "archive" },
-  { href: "/search", key: "search" },
-  { href: "/studio", key: "studio" },
-  { href: "/about", key: "about" },
+  { href: "/", key: "index", v2: false },
+  { href: "/columns", key: "columns", v2: false },
+  { href: "/timeline", key: "timeline", v2: true },
+  { href: "/schools", key: "schools", v2: true },
+  { href: "/glossary", key: "glossary", v2: true },
+  { href: "/gallery", key: "gallery", v2: true },
+  { href: "/masters", key: "masters", v2: false },
+  { href: "/about", key: "about", v2: false },
+] as const;
+
+const DRAWER_ITEMS = [
+  { href: "/", key: "index", v2: false },
+  { href: "/columns", key: "columns", v2: false },
+  { href: "/topics", key: "topics", v2: false },
+  { href: "/timeline", key: "timeline", v2: true },
+  { href: "/schools", key: "schools", v2: true },
+  { href: "/glossary", key: "glossary", v2: true },
+  { href: "/gallery", key: "gallery", v2: true },
+  { href: "/masters", key: "masters", v2: false },
+  { href: "/archive", key: "archive", v2: false },
+  { href: "/search", key: "search", v2: false },
+  { href: "/studio", key: "studio", v2: false },
+  { href: "/about", key: "about", v2: false },
 ] as const;
 
 export function SiteHeader({ searchDocs }: { searchDocs: SiteSearchDocument[] }) {
   const pathname = usePathname();
   const { locale, messages, fmt, href } = useLocale();
   const t = messages.nav;
+  const v2Nav = V2_UI[locale].nav;
+  const navLabel = (item: { key: string; v2: boolean }) => (item.v2 ? v2Nav[item.key as keyof typeof v2Nav] : t[item.key as keyof typeof t]);
   const router = useRouter();
   const cleanPath = stripLocale(pathname);
   const isHome = cleanPath === "/";
@@ -154,7 +172,7 @@ export function SiteHeader({ searchDocs }: { searchDocs: SiteSearchDocument[] })
                   : cleanPath === item.href || cleanPath.startsWith(`${item.href}/`);
               return (
                 <Link key={item.href} href={href(item.href)} className={active ? "is-active" : undefined}>
-                  {t[item.key]}
+                  {navLabel(item)}
                 </Link>
               );
             })}
@@ -188,11 +206,11 @@ export function SiteHeader({ searchDocs }: { searchDocs: SiteSearchDocument[] })
 
       <div className={`nav-drawer ${drawerOpen ? "is-open" : ""}`} aria-hidden={!drawerOpen}>
         <div className="nav-drawer-kicker">{t.drawerKicker}</div>
-        {NAV_ITEMS.map((item) => {
+        {DRAWER_ITEMS.map((item) => {
           const active =
             item.href === "/"
-              ? pathname === "/"
-              : pathname === item.href || pathname.startsWith(`${item.href}/`);
+              ? cleanPath === "/"
+              : cleanPath === item.href || cleanPath.startsWith(`${item.href}/`);
           return (
             <Link
               key={item.href}
@@ -200,7 +218,7 @@ export function SiteHeader({ searchDocs }: { searchDocs: SiteSearchDocument[] })
               className={active ? "is-active" : undefined}
               onClick={() => setDrawerOpen(false)}
             >
-              {t[item.key]}
+              {navLabel(item)}
             </Link>
           );
         })}

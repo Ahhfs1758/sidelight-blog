@@ -1,0 +1,1341 @@
+{
+  "schemaVersion": "2.0.0",
+  "dataset": "urushi-life-timeline",
+  "eras": [
+    {
+      "id": "era-neolithic",
+      "order": 1,
+      "name": {
+        "zh-CN": "新石器起源",
+        "zh-TW": "新石器起源",
+        "en": "Neolithic Origins"
+      },
+      "yearRange": {
+        "startYear": -6200,
+        "endYear": -4000,
+        "display": {
+          "zh-CN": "约公元前六千二百年至公元前四千年",
+          "zh-TW": "約西元前六千二百年至西元前四千年",
+          "en": "c. 6200 BCE to 4000 BCE"
+        }
+      }
+    },
+    {
+      "id": "era-shang-zhou",
+      "order": 2,
+      "name": {
+        "zh-CN": "商周礼器与镶嵌萌芽",
+        "zh-TW": "商周禮器與鑲嵌萌芽",
+        "en": "Shang and Zhou Ritual Lacquer"
+      },
+      "yearRange": {
+        "startYear": -1600,
+        "endYear": -476,
+        "display": {
+          "zh-CN": "约公元前一千六百年至公元前四百七十六年",
+          "zh-TW": "約西元前一千六百年至西元前四百七十六年",
+          "en": "c. 1600 BCE to 476 BCE"
+        }
+      }
+    },
+    {
+      "id": "era-warring-states-chu",
+      "order": 3,
+      "name": {
+        "zh-CN": "战国楚漆巅峰",
+        "zh-TW": "戰國楚漆巔峰",
+        "en": "Warring States Chu Peak"
+      },
+      "yearRange": {
+        "startYear": -475,
+        "endYear": -221,
+        "display": {
+          "zh-CN": "公元前四百七十五年至公元前二百二十一年",
+          "zh-TW": "西元前四百七十五年至西元前二百二十一年",
+          "en": "475 BCE to 221 BCE"
+        }
+      }
+    },
+    {
+      "id": "era-qin-han",
+      "order": 4,
+      "name": {
+        "zh-CN": "秦汉工官与马王堆",
+        "zh-TW": "秦漢工官與馬王堆",
+        "en": "Qin and Han Imperial Workshops"
+      },
+      "yearRange": {
+        "startYear": -221,
+        "endYear": 220,
+        "display": {
+          "zh-CN": "公元前二百二十一年至公元二百二十年",
+          "zh-TW": "西元前二百二十一年至西元二百二十年",
+          "en": "221 BCE to 220 CE"
+        }
+      }
+    },
+    {
+      "id": "era-wei-jin-sui-tang",
+      "order": 5,
+      "name": {
+        "zh-CN": "魏晋南北朝至隋唐华彩",
+        "zh-TW": "魏晉南北朝至隋唐華彩",
+        "en": "Wei-Jin through Sui-Tang Splendor"
+      },
+      "yearRange": {
+        "startYear": 220,
+        "endYear": 907,
+        "display": {
+          "zh-CN": "公元二百二十年至九百零七年",
+          "zh-TW": "西元二百二十年至九百零七年",
+          "en": "220 CE to 907 CE"
+        }
+      }
+    },
+    {
+      "id": "era-song",
+      "order": 6,
+      "name": {
+        "zh-CN": "宋代一色漆与剔犀",
+        "zh-TW": "宋代一色漆與剔犀",
+        "en": "Song Monochrome and Carved Strata"
+      },
+      "yearRange": {
+        "startYear": 960,
+        "endYear": 1279,
+        "display": {
+          "zh-CN": "公元九百六十年至一千二百七十九年",
+          "zh-TW": "西元九百六十年至一千二百七十九年",
+          "en": "960 CE to 1279 CE"
+        }
+      }
+    },
+    {
+      "id": "era-yuan-ming",
+      "order": 7,
+      "name": {
+        "zh-CN": "元明剔红与《髹饰录》",
+        "zh-TW": "元明剔紅與《髹飾錄》",
+        "en": "Yuan-Ming Carved Lacquer and Xiushilu"
+      },
+      "yearRange": {
+        "startYear": 1271,
+        "endYear": 1644,
+        "display": {
+          "zh-CN": "公元一千二百七十一年至一千六百四十四年",
+          "zh-TW": "西元一千二百七十一年至一千六百四十四年",
+          "en": "1271 CE to 1644 CE"
+        }
+      }
+    },
+    {
+      "id": "era-qing-to-contemporary",
+      "order": 8,
+      "name": {
+        "zh-CN": "清代流派至当代漆艺复兴",
+        "zh-TW": "清代流派至當代漆藝復興",
+        "en": "Qing Regional Schools to Contemporary Revival"
+      },
+      "yearRange": {
+        "startYear": 1644,
+        "endYear": 2026,
+        "display": {
+          "zh-CN": "公元一千六百四十四年至今",
+          "zh-TW": "西元一千六百四十四年至今",
+          "en": "1644 CE to Present"
+        }
+      }
+    }
+  ],
+  "nodes": [
+    {
+      "id": "tl-01-kuahuqiao",
+      "eraId": "era-neolithic",
+      "sortOrder": 1,
+      "yearRange": {
+        "startYear": -6000,
+        "endYear": -5500,
+        "display": {
+          "zh-CN": "约公元前六千年（距今约八千年）",
+          "zh-TW": "約西元前六千年（距今約八千年）",
+          "en": "c. 6000 BCE (c. 8,000 years ago)"
+        }
+      },
+      "period": {
+        "zh-CN": "新石器时代·跨湖桥文化",
+        "zh-TW": "新石器時代·跨湖橋文化",
+        "en": "Neolithic Period, Kuahuqiao Culture"
+      },
+      "title": {
+        "zh-CN": "跨湖桥漆弓：已知最早的中国大漆实物实证",
+        "zh-TW": "跨湖橋漆弓：已知最早的中國大漆實物實證",
+        "en": "The Kuahuqiao Lacquered Bow: Earliest Known Chinese Urushi"
+      },
+      "breakthrough": {
+        "zh-CN": "先民已掌握采集天然生漆并髹涂于桑木弓身的防水防腐技术，证明长江下游早在约八千年前便开始有意识地运用大漆保护木质器具。",
+        "zh-TW": "先民已掌握採集天然生漆並髹塗於桑木弓身的防水防腐技術，證明長江下游早在約八千年前便開始有意識地運用大漆保護木質器具。",
+        "en": "Neolithic artisans harvested natural urushi sap and coated mulberry-wood bows for moisture protection and durability, establishing deliberate lacquer technology in the lower Yangtze basin roughly eight millennia ago."
+      },
+      "representativeArtifact": {
+        "name": {
+          "zh-CN": "跨湖桥文化漆弓",
+          "zh-TW": "跨湖橋文化漆弓",
+          "en": "Kuahuqiao Lacquered Mulberry Bow"
+        },
+        "provenanceOrCollection": {
+          "zh-CN": "浙江杭州萧山跨湖桥遗址出土，跨湖桥遗址博物馆藏",
+          "zh-TW": "浙江杭州蕭山跨湖橋遺址出土，跨湖橋遺址博物館藏",
+          "en": "Excavated at Kuahuqiao, Xiaoshan, Hangzhou; Kuahuqiao Site Museum"
+        },
+        "description": {
+          "zh-CN": "残长逾一米，弓身以桑木制成，外裹细绳并髹涂黑褐色天然漆膜，经科技检测确认属天然大漆成分。",
+          "zh-TW": "殘長逾一公尺，弓身以桑木製成，外裹細繩並髹塗黑褐色天然漆膜，經科技檢測確認屬天然大漆成分。",
+          "en": "Over one meter in surviving length, fashioned from mulberry wood wrapped with cordage and sealed with dark brown natural lacquer confirmed by scientific analysis."
+        }
+      },
+      "suggestedImageSlotId": "v2-slot-20",
+      "relatedSchoolIds": [],
+      "relatedTermIds": [
+        "term-raw-urushi",
+        "term-wood-core"
+      ],
+      "relatedArticleSlugs": [
+        "tapping-laccase"
+      ]
+    },
+    {
+      "id": "tl-02-hemudu",
+      "eraId": "era-neolithic",
+      "sortOrder": 2,
+      "yearRange": {
+        "startYear": -5000,
+        "endYear": -4500,
+        "display": {
+          "zh-CN": "约公元前五千年（距今约七千年）",
+          "zh-TW": "約西元前五千年（距今約七千年）",
+          "en": "c. 5000 BCE (c. 7,000 years ago)"
+        }
+      },
+      "period": {
+        "zh-CN": "新石器时代·河姆渡文化",
+        "zh-TW": "新石器時代·河姆渡文化",
+        "en": "Neolithic Period, Hemudu Culture"
+      },
+      "title": {
+        "zh-CN": "河姆渡朱漆木碗：生漆调朱砂的审美觉醒",
+        "zh-TW": "河姆渡朱漆木碗：生漆調朱砂的審美覺醒",
+        "en": "The Hemudu Cinnabar Bowl: Birth of Colored Lacquer"
+      },
+      "breakthrough": {
+        "zh-CN": "突破纯功能性防腐，首次在木胎日用容器内外髹涂生漆调和天然朱砂而成的朱红漆膜，开启中国大漆红黑美学的源头。",
+        "zh-TW": "突破純功能性防腐，首次在木胎日用容器內外髹塗生漆調和天然朱砂而成的朱紅漆膜，開啟中國大漆紅黑美學的源頭。",
+        "en": "Moving beyond utility, artisans blended mineral cinnabar into raw lacquer to coat a carved wooden bowl inside and out, inaugurating China's enduring aesthetic of cinnabar red."
+      },
+      "representativeArtifact": {
+        "name": {
+          "zh-CN": "河姆渡文化朱漆木碗",
+          "zh-TW": "河姆渡文化朱漆木碗",
+          "en": "Hemudu Cinnabar-Lacquered Wooden Bowl"
+        },
+        "provenanceOrCollection": {
+          "zh-CN": "浙江余姚河姆渡遗址第三文化层出土，浙江省博物馆藏",
+          "zh-TW": "浙江餘姚河姆渡遺址第三文化層出土，浙江省博物館藏",
+          "en": "Excavated from Stratum Three at Hemudu, Yuyao, Zhejiang; Zhejiang Provincial Museum"
+        },
+        "description": {
+          "zh-CN": "敛口圈足、造型古朴，外壁残存鲜明朱红漆层，七千年后仍泛微光，标志着天然矿物着色与髹漆工艺的早期成熟。",
+          "zh-TW": "斂口圈足、造型古樸，外壁殘存鮮明朱紅漆層，七千年後仍泛微光，標誌著天然礦物著色與髹漆工藝的早期成熟。",
+          "en": "A ring-footed wooden bowl retaining a luminous layer of cinnabar-tinted urushi after seven millennia, marking the early union of mineral pigment and lacquering."
+        }
+      },
+      "suggestedImageSlotId": "v2-slot-17",
+      "relatedSchoolIds": [],
+      "relatedTermIds": [
+        "term-cinnabar-lacquer",
+        "term-raw-urushi",
+        "term-wood-core"
+      ],
+      "relatedArticleSlugs": [
+        "tapping-laccase",
+        "wood-core-linen"
+      ]
+    },
+    {
+      "id": "tl-03-shang-zhou",
+      "eraId": "era-shang-zhou",
+      "sortOrder": 3,
+      "yearRange": {
+        "startYear": -1400,
+        "endYear": -771,
+        "display": {
+          "zh-CN": "约公元前一千四百年至公元前七百七十一年",
+          "zh-TW": "約西元前一千四百年至西元前七百七十一年",
+          "en": "c. 1400 BCE to 771 BCE"
+        }
+      },
+      "period": {
+        "zh-CN": "商代至西周",
+        "zh-TW": "商代至西周",
+        "en": "Shang to Western Zhou Dynasties"
+      },
+      "title": {
+        "zh-CN": "商周漆木礼器与蚌泡螺钿镶嵌萌芽",
+        "zh-TW": "商周漆木禮器與蚌泡螺鈿鑲嵌萌芽",
+        "en": "Shang-Zhou Ritual Vessels and Early Shell Inlay"
+      },
+      "breakthrough": {
+        "zh-CN": "漆器由日常用器步入礼乐重器序列，出现红黑双色饕餮纹彩绘，并在河北藁城台西、北京琉璃河等遗址实证了镶嵌绿松石与螺钿蚌片的早期工艺。",
+        "zh-TW": "漆器由日常用器步入禮樂重器序列，出現紅黑雙色饕餮紋彩繪，並在河北藁城台西、北京琉璃河等遺址實證了鑲嵌綠松石與螺鈿蚌片的早期工藝。",
+        "en": "Lacquerware entered aristocratic ritual life alongside bronze, featuring red-and-black taotie motifs and China's earliest documented inlays of turquoise and carved shell pieces."
+      },
+      "representativeArtifact": {
+        "name": {
+          "zh-CN": "西周嵌螺钿漆罍与漆觚",
+          "zh-TW": "西周嵌螺鈿漆罍與漆觚",
+          "en": "Western Zhou Shell-Inlaid Lacquered Vessels"
+        },
+        "provenanceOrCollection": {
+          "zh-CN": "北京房山琉璃河西周燕国墓地出土，首都博物馆藏",
+          "zh-TW": "北京房山琉璃河西周燕國墓地出土，首都博物館藏",
+          "en": "Excavated at the Western Zhou Yan State Cemetery, Liulihe, Beijing; Capital Museum"
+        },
+        "description": {
+          "zh-CN": "在朱红漆地上以打磨成型的河蚌薄片拼嵌出规整凤鸟与兽面纹，是现存最早的螺钿漆器实证之一。",
+          "zh-TW": "在朱紅漆地上以打磨成型的河蚌薄片拼嵌出規整鳳鳥與獸面紋，是現存最早的螺鈿漆器實證之一。",
+          "en": "Ground freshwater shell plaques inlaid into cinnabar lacquer to form bird and mask motifs, providing among the earliest archaeological evidence of mother-of-pearl inlay."
+        }
+      },
+      "suggestedImageSlotId": "v2-slot-01",
+      "relatedSchoolIds": [
+        "school-chengdu"
+      ],
+      "relatedTermIds": [
+        "term-luodian-mother-of-pearl",
+        "term-painted-lacquer",
+        "term-wood-core"
+      ],
+      "relatedArticleSlugs": [
+        "thin-mother-of-pearl"
+      ]
+    },
+    {
+      "id": "tl-04-zeng-hou-yi",
+      "eraId": "era-warring-states-chu",
+      "sortOrder": 4,
+      "yearRange": {
+        "startYear": -433,
+        "endYear": -400,
+        "display": {
+          "zh-CN": "约公元前四百三十三年（战国早期）",
+          "zh-TW": "約西元前四百三十三年（戰國早期）",
+          "en": "c. 433 BCE (Early Warring States)"
+        }
+      },
+      "period": {
+        "zh-CN": "战国早期·曾楚文化圈",
+        "zh-TW": "戰國早期·曾楚文化圈",
+        "en": "Early Warring States, Zeng-Chu Cultural Sphere"
+      },
+      "title": {
+        "zh-CN": "曾侯乙墓漆木器：先秦木雕与彩绘髹漆的壮丽高峰",
+        "zh-TW": "曾侯乙墓漆木器：先秦木雕與彩繪髹漆的壯麗高峰",
+        "en": "Tomb of Marquis Yi of Zeng: Summit of Pre-Qin Lacquer"
+      },
+      "breakthrough": {
+        "zh-CN": "在大型礼乐器与丧葬重器上实现榫卯木胎、透雕木雕、皮胎与红黑黄彩绘的高度统一，形成厚重而飞动的江汉漆艺体系。",
+        "zh-TW": "在大型禮樂器與喪葬重器上實現榫卯木胎、透雕木雕、皮胎與紅黑黃彩繪的高度統一，形成厚重而飛動的江漢漆藝體系。",
+        "en": "Integrated complex joinery, openwork wood carving, molded leather armor, and vivid red-black-yellow painted lacquer across monumental musical and ritual ensembles."
+      },
+      "representativeArtifact": {
+        "name": {
+          "zh-CN": "彩绘二十八宿图漆衣箱与漆木鸳鸯盒",
+          "zh-TW": "彩繪二十八宿圖漆衣箱與漆木鴛鴦盒",
+          "en": "Lacquered Clothes Chest with Twenty-Eight Lunar Mansions"
+        },
+        "provenanceOrCollection": {
+          "zh-CN": "湖北随州曾侯乙墓出土，湖北省博物馆藏",
+          "zh-TW": "湖北隨州曾侯乙墓出土，湖北省博物館藏",
+          "en": "Excavated from the Tomb of Marquis Yi of Zeng, Suizhou; Hubei Provincial Museum"
+        },
+        "description": {
+          "zh-CN": "黑漆地上以朱红绘出青龙、白虎与二十八宿星象名称，兼具精密天文史料价值与精湛楚系漆画风貌。",
+          "zh-TW": "黑漆地上以朱紅繪出青龍、白虎與二十八宿星象名稱，兼具精密天文史料價值與精湛楚系漆畫風貌。",
+          "en": "Painted in cinnabar on a lustrous black ground with the Azure Dragon, White Tiger, and the earliest complete record of the twenty-eight lunar mansions."
+        }
+      },
+      "suggestedImageSlotId": "v2-slot-10",
+      "relatedSchoolIds": [
+        "school-chu"
+      ],
+      "relatedTermIds": [
+        "term-painted-lacquer",
+        "term-wood-core",
+        "term-leather-core",
+        "term-cinnabar-lacquer"
+      ],
+      "relatedArticleSlugs": [
+        "wood-core-linen"
+      ]
+    },
+    {
+      "id": "tl-05-baoshan-chu",
+      "eraId": "era-warring-states-chu",
+      "sortOrder": 5,
+      "yearRange": {
+        "startYear": -316,
+        "endYear": -300,
+        "display": {
+          "zh-CN": "约公元前三百一十六年（战国中期）",
+          "zh-TW": "約西元前三百一十六年（戰國中期）",
+          "en": "c. 316 BCE (Mid-Warring States)"
+        }
+      },
+      "period": {
+        "zh-CN": "战国中期·楚国",
+        "zh-TW": "戰國中期·楚國",
+        "en": "Mid-Warring States, State of Chu"
+      },
+      "title": {
+        "zh-CN": "包山楚墓彩绘漆奁：叙事性长卷漆画的诞生",
+        "zh-TW": "包山楚墓彩繪漆奩：敘事性長卷漆畫的誕生",
+        "en": "Baoshan Chu Cosmetic Box: Birth of Narrative Lacquer Painting"
+      },
+      "breakthrough": {
+        "zh-CN": "突破几何与神兽纹饰束缚，在卷木胎漆器外壁运用流畅细笔绘制连续展开的人物车马叙事长卷，展现高超的调色与构图自觉。",
+        "zh-TW": "突破幾何與神獸紋飾束縛，在捲木胎漆器外壁運用流暢細筆繪製連續展開的人物車馬敘事長卷，展現高超的調色與構圖自覺。",
+        "en": "Transcended abstract animal ornament by wrapping a bent-wood cosmetic box with a continuous, finely brushed narrative scroll of aristocratic chariot travel and greeting scenes."
+      },
+      "representativeArtifact": {
+        "name": {
+          "zh-CN": "彩绘人物车马出行图漆奁",
+          "zh-TW": "彩繪人物車馬出行圖漆奩",
+          "en": "Painted Lacquer Box with Chariot Procession Scene"
+        },
+        "provenanceOrCollection": {
+          "zh-CN": "湖北荆门包山二号楚墓出土，湖北省博物馆藏",
+          "zh-TW": "湖北荊門包山二號楚墓出土，湖北省博物館藏",
+          "en": "Excavated from Baoshan Chu Tomb Two, Jingmen; Hubei Provincial Museum"
+        },
+        "description": {
+          "zh-CN": "盖壁环绕一幅以垂柳分隔的贵族迎宾出行图，笔触细腻灵动，被誉为中国早期连环叙事漆画杰作。",
+          "zh-TW": "蓋壁環繞一幅以垂柳分隔的貴族迎賓出行圖，筆觸細膩靈動，被譽為中國早期連環敘事漆畫傑作。",
+          "en": "Its cylindrical lid carries a continuous court procession framed by weeping willows, celebrated as a landmark of early Chinese narrative painting in lacquer."
+        }
+      },
+      "suggestedImageSlotId": "v2-slot-17",
+      "relatedSchoolIds": [
+        "school-chu"
+      ],
+      "relatedTermIds": [
+        "term-painted-lacquer",
+        "term-wood-core",
+        "term-lacquer-painting"
+      ],
+      "relatedArticleSlugs": [
+        "wood-core-linen"
+      ]
+    },
+    {
+      "id": "tl-06-mawangdui",
+      "eraId": "era-qin-han",
+      "sortOrder": 6,
+      "yearRange": {
+        "startYear": -186,
+        "endYear": -168,
+        "display": {
+          "zh-CN": "约公元前一百八十六年至公元前一百六十八年（西汉早期）",
+          "zh-TW": "約西元前一百八十六年至西元前一百六十八年（西漢早期）",
+          "en": "c. 186 BCE to 168 BCE (Early Western Han)"
+        }
+      },
+      "period": {
+        "zh-CN": "西汉早期·长沙国",
+        "zh-TW": "西漢早期·長沙國",
+        "en": "Early Western Han, Kingdom of Changsha"
+      },
+      "title": {
+        "zh-CN": "长沙马王堆汉墓：夹纻胎、云气纹与针刻的集大成",
+        "zh-TW": "長沙馬王堆漢墓：夾紵胎、雲氣紋與針刻的集大成",
+        "en": "Mawangdui Han Tombs: Mastery of Dry Lacquer and Cloud Scrolls"
+      },
+      "breakthrough": {
+        "zh-CN": "官营工官分工细密，夹纻胎、木胎与竹胎并兴，云气纹彩绘、堆漆与极细针刻工艺高度成熟，标志着漆器在汉代全面取代青铜成为贵族日用礼器主流。",
+        "zh-TW": "官營工官分工細密，夾紵胎、木胎與竹胎並興，雲氣紋彩繪、堆漆與極細針刻工藝高度成熟，標誌著漆器在漢代全面取代青銅成為貴族日用禮器主流。",
+        "en": "Supported by specialized imperial workshops, Western Han lacquer perfected bodiless ramie cores, sweeping painted cloud scrolls, and hair-fine needle engraving, eclipsing bronze on aristocratic banquet tables."
+      },
+      "representativeArtifact": {
+        "name": {
+          "zh-CN": "君幸食彩绘云气纹漆耳杯与黑地彩绘漆棺",
+          "zh-TW": "君幸食彩繪雲氣紋漆耳杯與黑地彩繪漆棺",
+          "en": "Cloud-Scroll Lacquer Ear-Cups and Black-Ground Painted Coffin"
+        },
+        "provenanceOrCollection": {
+          "zh-CN": "湖南长沙马王堆一号、三号汉墓出土，湖南博物院藏",
+          "zh-TW": "湖南長沙馬王堆一號、三號漢墓出土，湖南博物院藏",
+          "en": "Excavated from Mawangdui Han Tombs One and Three, Changsha; Hunan Museum"
+        },
+        "description": {
+          "zh-CN": "出土数百件保存如新的漆鼎、漆钫、耳杯与夹纻双层九子奁，部分器物带有“轪侯家”与蜀郡工官铭文，实证汉代跨区域漆业体系。",
+          "zh-TW": "出土數百件保存如新的漆鼎、漆鈁、耳杯與夾紵雙層九子奩，部分器物帶有「軑侯家」與蜀郡工官銘文，實證漢代跨區域漆業體系。",
+          "en": "Hundreds of pristine dining vessels, nested dry-lacquer cosmetic boxes, and coffins—some inscribed with Marquis of Dai ownership marks and Shu workshop names—documenting Han industrial precision."
+        }
+      },
+      "suggestedImageSlotId": "v2-slot-06",
+      "relatedSchoolIds": [
+        "school-chu",
+        "school-chengdu"
+      ],
+      "relatedTermIds": [
+        "term-dry-lacquer-tuotai",
+        "term-painted-lacquer",
+        "term-cinnabar-lacquer",
+        "term-black-lacquer"
+      ],
+      "relatedArticleSlugs": [
+        "dry-lacquer-ramie",
+        "wood-core-linen"
+      ]
+    },
+    {
+      "id": "tl-07-weijin-dry-lacquer",
+      "eraId": "era-wei-jin-sui-tang",
+      "sortOrder": 7,
+      "yearRange": {
+        "startYear": 300,
+        "endYear": 589,
+        "display": {
+          "zh-CN": "约公元四世纪至六世纪（魏晋南北朝）",
+          "zh-TW": "約西元四世紀至六世紀（魏晉南北朝）",
+          "en": "c. 4th to 6th Century CE (Wei, Jin, Northern and Southern Dynasties)"
+        }
+      },
+      "period": {
+        "zh-CN": "魏晋南北朝",
+        "zh-TW": "魏晉南北朝",
+        "en": "Wei, Jin, Northern and Southern Dynasties"
+      },
+      "title": {
+        "zh-CN": "干漆夹纻佛像造像兴起与东亚传播",
+        "zh-TW": "乾漆夾紵佛像造像興起與東亞傳播",
+        "en": "Rise of Hollow Dry-Lacquer Buddhist Sculpture"
+      },
+      "breakthrough": {
+        "zh-CN": "东晋名家戴逵父子推动干漆夹纻造像工艺大兴，借轻便坚固的中空麻布大漆胎塑造大型行像佛像，此后随佛教东传深刻影响日本奈良干漆造像传统。",
+        "zh-TW": "東晉名家戴逵父子推動乾漆夾紵造像工藝大興，借輕便堅固的中空麻布大漆胎塑造大型行像佛像，此後隨佛教東傳深刻影響日本奈良乾漆造像傳統。",
+        "en": "Eastern Jin sculptors such as Dai Kui elevated hollow ramie-and-lacquer casting to monumental Buddhist statuary light enough for temple processions, later shaping Nara-period dry-lacquer sculpture in Japan."
+      },
+      "representativeArtifact": {
+        "name": {
+          "zh-CN": "古代干漆夹纻佛像造像体系",
+          "zh-TW": "古代乾漆夾紵佛像造像體系",
+          "en": "Early Hollow Dry-Lacquer Buddhist Sculptures"
+        },
+        "provenanceOrCollection": {
+          "zh-CN": "文献见载于南北朝佛教史籍，唐宋夹纻造像实物存世于海内外重要博物馆",
+          "zh-TW": "文獻見載於南北朝佛教史籍，唐宋夾紵造像實物存世於海內外重要博物館",
+          "en": "Documented in Six Dynasties Buddhist chronicles, with surviving Tang and Song hollow dry-lacquer statues preserved in major international museums"
+        },
+        "description": {
+          "zh-CN": "以泥塑初型、逐层裱麻髹漆后掏空内泥，成像衣纹流畅、轻盈易抬，奠定后世夹纻脱胎器物与造像的核心范式。",
+          "zh-TW": "以泥塑初型、逐層裱麻髹漆後掏空內泥，成像衣紋流暢、輕盈易抬，奠定後世夾紵脫胎器物與造像的核心範式。",
+          "en": "Formed by laminating lacquer-soaked hemp over clay armatures and removing the core, achieving flowing drapery at a fraction of bronze or stone weight."
+        }
+      },
+      "suggestedImageSlotId": "v2-slot-06",
+      "relatedSchoolIds": [
+        "school-fuzhou"
+      ],
+      "relatedTermIds": [
+        "term-dry-lacquer-tuotai",
+        "term-linen-lining",
+        "term-ash-grounding"
+      ],
+      "relatedArticleSlugs": [
+        "dry-lacquer-ramie"
+      ]
+    },
+    {
+      "id": "tl-08-tang-pingtuo",
+      "eraId": "era-wei-jin-sui-tang",
+      "sortOrder": 8,
+      "yearRange": {
+        "startYear": 618,
+        "endYear": 756,
+        "display": {
+          "zh-CN": "公元七世纪至八世纪中叶（盛唐）",
+          "zh-TW": "西元七世紀至八世紀中葉（盛唐）",
+          "en": "7th to Mid-8th Century CE (High Tang)"
+        }
+      },
+      "period": {
+        "zh-CN": "盛唐",
+        "zh-TW": "盛唐",
+        "en": "High Tang Dynasty"
+      },
+      "title": {
+        "zh-CN": "唐代金银平脱与厚螺钿：大唐宫廷的奢华器韵",
+        "zh-TW": "唐代金銀平脫與厚螺鈿：大唐宮廷的奢華器韻",
+        "en": "Tang Flush Gold-Silver Inlay and Thick Mother-of-Pearl"
+      },
+      "breakthrough": {
+        "zh-CN": "将锤揲极薄的金银花片与厚螺钿、琥珀、玳瑁嵌入漆层并反复髹磨至与漆面完全平齐，广泛应用于铜镜背漆、琵琶古琴与礼器。",
+        "zh-TW": "將錘揲極薄的金銀花片與厚螺鈿、琥珀、玳瑁嵌入漆層並反覆髹磨至與漆面完全平齊，廣泛應用於銅鏡背漆、琵琶古琴與禮器。",
+        "en": "Mastered embedding paper-thin cut gold and silver plaques alongside thick nacre, amber, and tortoiseshell flush into black lacquer across bronze mirrors, lutes, and qin zithers."
+      },
+      "representativeArtifact": {
+        "name": {
+          "zh-CN": "唐代金银平脱花鸟铜镜与螺钿紫檀五弦琵琶（同代东亚传世遗珍）",
+          "zh-TW": "唐代金銀平脫花鳥銅鏡與螺鈿紫檀五弦琵琶（同代東亞傳世遺珍）",
+          "en": "Tang Pingtuo Bird-and-Flower Mirrors and Shell-Inlaid Musical Instruments"
+        },
+        "provenanceOrCollection": {
+          "zh-CN": "陕西西安、河南洛阳等地唐墓出土铜镜藏于中国国家博物馆、故宫博物院及日本正仓院传世同代珍品",
+          "zh-TW": "陝西西安、河南洛陽等地唐墓出土銅鏡藏於中國國家博物館、故宮博物院及日本正倉院傳世同代珍品",
+          "en": "Tang tomb mirrors in the National Museum of China and Palace Museum, alongside contemporaneous Tang-style treasures preserved in the Shosoin Repository"
+        },
+        "description": {
+          "zh-CN": "漆地沉黑如夜，金银与螺钿纹样纤毫毕现，甚至细部加以毛雕，代表了唐代开放气象与奢靡宫廷审美的顶峰。",
+          "zh-TW": "漆地沉黑如夜，金銀與螺鈿紋樣纖毫畢現，甚至細部加以毛雕，代表了唐代開放氣象與奢靡宮廷審美的頂峰。",
+          "en": "Gleaming chased gold, silver, and iridescent shell motifs flush against obsidian lacquer grounds, embodying the cosmopolitan luxury of the High Tang court."
+        }
+      },
+      "suggestedImageSlotId": "v2-slot-12",
+      "relatedSchoolIds": [
+        "school-yangzhou",
+        "school-pingyao"
+      ],
+      "relatedTermIds": [
+        "term-pingtuo-metal-inlay",
+        "term-thick-luodian",
+        "term-luodian-mother-of-pearl"
+      ],
+      "relatedArticleSlugs": [
+        "pingtuo-gold-glaze",
+        "thin-mother-of-pearl"
+      ]
+    },
+    {
+      "id": "tl-09-tang-carved-origins",
+      "eraId": "era-wei-jin-sui-tang",
+      "sortOrder": 9,
+      "yearRange": {
+        "startYear": 750,
+        "endYear": 907,
+        "display": {
+          "zh-CN": "约公元八世纪中叶至十世纪初（中晚唐）",
+          "zh-TW": "約西元八世紀中葉至十世紀初（中晚唐）",
+          "en": "c. Mid-8th to Early 10th Century CE (Mid-to-Late Tang)"
+        }
+      },
+      "period": {
+        "zh-CN": "中晚唐",
+        "zh-TW": "中晚唐",
+        "en": "Mid-to-Late Tang Dynasty"
+      },
+      "title": {
+        "zh-CN": "雕漆与剔犀工艺初兴：由平面彩绘走向立体雕刻",
+        "zh-TW": "雕漆與剔犀工藝初興：由平面彩繪走向立體雕刻",
+        "en": "Origins of Carved Lacquer: From Flat Surface to Sculpted Relief"
+      },
+      "breakthrough": {
+        "zh-CN": "漆工开始突破薄层涂覆，探索在胎骨上反复叠涂数十层红、黑漆后以刀雕刻，为宋元明清雕漆大潮拉开了序幕。",
+        "zh-TW": "漆工開始突破薄層塗覆，探索在胎骨上反覆疊塗數十層紅、黑漆後以刀雕刻，為宋元明清雕漆大潮拉開了序幕。",
+        "en": "Artisans moved beyond thin protective coats to build multi-layered lacquer strata thick enough to carve, opening the path toward Song, Yuan, Ming, and Qing carved lacquer."
+      },
+      "representativeArtifact": {
+        "name": {
+          "zh-CN": "唐代皮胎红黑层叠雕漆甲片（早期雕漆考古线索）",
+          "zh-TW": "唐代皮胎紅黑層疊雕漆甲片（早期雕漆考古線索）",
+          "en": "Tang Layered Red-and-Black Carved Lacquer Armor Scales"
+        },
+        "provenanceOrCollection": {
+          "zh-CN": "新疆巴楚脱库孜萨来遗址出土（考古发现于二十世纪初，大英博物馆藏）",
+          "zh-TW": "新疆巴楚脫庫孜薩來遺址出土（考古發現於二十世紀初，大英博物館藏）",
+          "en": "Excavated at Tokuz-Sarai, Bachu, Xinjiang; preserved in the British Museum"
+        },
+        "description": {
+          "zh-CN": "在皮胎上以红、黑、黄漆层层叠涂并剔刻出卷云与连弧纹，为学界探讨唐代雕漆与早期剔犀起源的重要实物坐标。",
+          "zh-TW": "在皮胎上以紅、黑、黃漆層層疊塗並剔刻出捲雲與連弧紋，為學界探討唐代雕漆與早期剔犀起源的重要實物座標。",
+          "en": "Leather armor plates built with alternating red, black, and yellow lacquer bands carved in cloud curves, offering crucial material evidence for early carved lacquer."
+        }
+      },
+      "suggestedImageSlotId": "v2-slot-13",
+      "relatedSchoolIds": [
+        "school-beijing"
+      ],
+      "relatedTermIds": [
+        "term-tixi-guri",
+        "term-tihong-cinnabar",
+        "term-leather-core"
+      ],
+      "relatedArticleSlugs": [
+        "tixi-cloud-strata",
+        "cinnabar-hundred-coats"
+      ]
+    },
+    {
+      "id": "tl-10-song-monochrome",
+      "eraId": "era-song",
+      "sortOrder": 10,
+      "yearRange": {
+        "startYear": 960,
+        "endYear": 1279,
+        "display": {
+          "zh-CN": "公元九百六十年至一千二百七十九年（两宋）",
+          "zh-TW": "西元九百六十年至一千二百七十九年（兩宋）",
+          "en": "960 CE to 1279 CE (Northern and Southern Song)"
+        }
+      },
+      "period": {
+        "zh-CN": "北宋至南宋",
+        "zh-TW": "北宋至南宋",
+        "en": "Northern and Southern Song Dynasties"
+      },
+      "title": {
+        "zh-CN": "宋代一色漆：素髹极简与花口器型的东方高峰",
+        "zh-TW": "宋代一色漆：素髹極簡與花口器型的東方高峰",
+        "en": "Song Monochrome Lacquer: Minimalist Form and Lobed Rims"
+      },
+      "breakthrough": {
+        "zh-CN": "摒弃唐代繁华金银，崇尚纯粹无纹的一色漆素髹，以极薄木胎或夹纻胎塑出葵口、荷叶、菊瓣与折沿曲线，将漆器审美升华为纯粹造型与幽光的艺术。",
+        "zh-TW": "摒棄唐代繁華金銀，崇尚純粹無紋的一色漆素髹，以極薄木胎或夾紵胎塑出葵口、荷葉、菊瓣與折沿曲線，將漆器審美昇華為純粹造型與幽光的藝術。",
+        "en": "Setting aside Tang ornament, Song workshops championed unadorned monochrome black, cinnabar, and chestnut vessels with razor-thin lobed mallow and lotus rims, distilling lacquer to pure silhouette and quiet sheen."
+      },
+      "representativeArtifact": {
+        "name": {
+          "zh-CN": "南宋朱漆菊瓣盘与黑漆葵口碗",
+          "zh-TW": "南宋朱漆菊瓣盤與黑漆葵口碗",
+          "en": "Southern Song Chrysanthemum-Petal Dish and Lobed Black Bowl"
+        },
+        "provenanceOrCollection": {
+          "zh-CN": "江苏武进、福建福州茶园山等宋墓出土，常州博物馆、福建省博物院及故宫博物院藏",
+          "zh-TW": "江蘇武進、福建福州茶園山等宋墓出土，常州博物館、福建省博物院及故宮博物院藏",
+          "en": "Excavated from Song tombs in Wujin, Jiangsu and Fuzhou, Fujian; Changzhou Museum, Fujian Museum, and Palace Museum"
+        },
+        "description": {
+          "zh-CN": "胎骨轻薄挺秀，口沿线条利落如花瓣舒展，漆色温润含蓄，与宋代单色釉瓷器共同构成中国极简器物美学的高峰。",
+          "zh-TW": "胎骨輕薄挺秀，口沿線條俐落如花瓣舒展，漆色溫潤含蓄，與宋代單色釉瓷器共同構成中國極簡器物美學的高峰。",
+          "en": "Featherweight bodies with crisp petaled rims and mellow monochrome sheen, standing alongside Song celadons at the apex of Chinese minimalist vessel design."
+        }
+      },
+      "suggestedImageSlotId": "v2-slot-15",
+      "relatedSchoolIds": [
+        "school-fuzhou",
+        "school-huizhou"
+      ],
+      "relatedTermIds": [
+        "term-monochrome-lacquer",
+        "term-raking-luster",
+        "term-warm-tactility"
+      ],
+      "relatedArticleSlugs": [
+        "song-monochrome-rim",
+        "tuiguang-luster"
+      ]
+    },
+    {
+      "id": "tl-11-song-tixi-qiangjin",
+      "eraId": "era-song",
+      "sortOrder": 11,
+      "yearRange": {
+        "startYear": 1127,
+        "endYear": 1279,
+        "display": {
+          "zh-CN": "公元一千一百二十七年至一千二百七十九年（南宋）",
+          "zh-TW": "西元一千一百二十七年至一千二百七十九年（南宋）",
+          "en": "1127 CE to 1279 CE (Southern Song)"
+        }
+      },
+      "period": {
+        "zh-CN": "南宋",
+        "zh-TW": "南宋",
+        "en": "Southern Song Dynasty"
+      },
+      "title": {
+        "zh-CN": "剔犀云纹成熟与戗金工艺定型",
+        "zh-TW": "剔犀雲紋成熟與戧金工藝定型",
+        "en": "Maturation of Tixi Cloud Strata and Qiangjin Incised Gold"
+      },
+      "breakthrough": {
+        "zh-CN": "江南作坊熟练掌握乌间朱线的剔犀斜刀雕法，同时在素髹黑漆、朱漆面上刻划游丝细线并填贴金箔的戗金技法趋于成熟，开后世雕填与东亚沈金之先声。",
+        "zh-TW": "江南作坊熟練掌握烏間朱線的剔犀斜刀雕法，同時在素髹黑漆、朱漆面上刻劃游絲細線並填貼金箔的戧金技法趨於成熟，開後世雕填與東亞沈金之先聲。",
+        "en": "Jiangnan workshops codified beveled tixi carving through alternating black and red strata while perfecting qiangjin gold-filled needle engraving on monochrome grounds."
+      },
+      "representativeArtifact": {
+        "name": {
+          "zh-CN": "南宋朱漆戗金莲瓣式人物花卉奁与剔犀如意云纹盒",
+          "zh-TW": "南宋朱漆戧金蓮瓣式人物花卉奩與剔犀如意雲紋盒",
+          "en": "Southern Song Qiangjin Cosmetic Box and Tixi Cloud-Scroll Box"
+        },
+        "provenanceOrCollection": {
+          "zh-CN": "江苏武进村前南宋墓出土，常州博物馆藏；剔犀精品藏于中国国家博物馆及故宫博物院",
+          "zh-TW": "江蘇武進村前南宋墓出土，常州博物館藏；剔犀精品藏於中國國家博物館及故宮博物院",
+          "en": "Excavated at Wujin, Jiangsu (Changzhou Museum); Southern Song tixi examples in the National Museum of China and Palace Museum"
+        },
+        "description": {
+          "zh-CN": "戗金线描纤细如发，庭院仕女栩栩如生；剔犀刀口圆润饱满、朱黑层线秩序井然，尽显南宋漆工精严法度。",
+          "zh-TW": "戧金線描纖細如髮，庭院仕女栩栩如生；剔犀刀口圓潤飽滿、朱黑層線秩序井然，盡顯南宋漆工精嚴法度。",
+          "en": "Hair-fine incised gold garden figures alongside deep, lustrous tixi cloud channels with rhythmic red-and-black pinstripes."
+        }
+      },
+      "suggestedImageSlotId": "v2-slot-13",
+      "relatedSchoolIds": [
+        "school-huizhou",
+        "school-chengdu"
+      ],
+      "relatedTermIds": [
+        "term-tixi-guri",
+        "term-qiangjin-incised-gold",
+        "term-cinnabar-lacquer"
+      ],
+      "relatedArticleSlugs": [
+        "tixi-cloud-strata",
+        "qiangjin-incised-gold"
+      ]
+    },
+    {
+      "id": "tl-12-yuan-zhang-yang",
+      "eraId": "era-yuan-ming",
+      "sortOrder": 12,
+      "yearRange": {
+        "startYear": 1300,
+        "endYear": 1368,
+        "display": {
+          "zh-CN": "公元十四世纪（元代中晚期）",
+          "zh-TW": "西元十四世紀（元代中晚期）",
+          "en": "14th Century CE (Mid-to-Late Yuan Dynasty)"
+        }
+      },
+      "period": {
+        "zh-CN": "元代",
+        "zh-TW": "元代",
+        "en": "Yuan Dynasty"
+      },
+      "title": {
+        "zh-CN": "元代雕漆宗师张成与杨茂：藏锋圆润的剔红丰碑",
+        "zh-TW": "元代雕漆宗師張成與楊茂：藏鋒圓潤的剔紅豐碑",
+        "en": "Yuan Masters Zhang Cheng and Yang Mao: Classic Carved Lacquer"
+      },
+      "breakthrough": {
+        "zh-CN": "浙江嘉兴西塘名家张成、杨茂将剔红与剔犀推向艺术巅峰，形成堆朱肥厚、刀法藏锋磨圆、花卉与山水层次丰满的“元代雕漆风范”，并开启漆器署款传统。",
+        "zh-TW": "浙江嘉興西塘名家張成、楊茂將剔紅與剔犀推向藝術巔峰，形成堆朱肥厚、刀法藏鋒磨圓、花卉與山水層次豐滿的「元代雕漆風範」，並開啟漆器署款傳統。",
+        "en": "Jiaxing masters Zhang Cheng and Yang Mao elevated carved red and tixi lacquer with deeply built cinnabar layers, plush rounded relief edges, and needle-incised artisan signatures."
+      },
+      "representativeArtifact": {
+        "name": {
+          "zh-CN": "元代张成造剔红栀子花圆盘与杨茂造剔红花卉尊",
+          "zh-TW": "元代張成造剔紅梔子花圓盤與楊茂造剔紅花卉尊",
+          "en": "Carved Red Lacquer Gardenia Dish by Zhang Cheng"
+        },
+        "provenanceOrCollection": {
+          "zh-CN": "故宫博物院、安徽省博物院及海内外重要博物馆藏",
+          "zh-TW": "故宮博物院、安徽省博物院及海內外重要博物館藏",
+          "en": "Palace Museum, Beijing, Anhui Museum, and major international collections"
+        },
+        "description": {
+          "zh-CN": "漆层厚达数毫米，花瓣翻转饱满、叶脉柔韧自然，底部以针划“张成造”“杨茂造”细款，为明代官造雕漆确立了直接典范。",
+          "zh-TW": "漆層厚達數毫米，花瓣翻轉飽滿、葉脈柔韌自然，底部以針劃「張成造」「楊茂造」細款，為明代官造雕漆確立了直接典範。",
+          "en": "Carved in plush multi-millimeter cinnabar with swelling gardenia petals and subtle needle-engraved signatures on the base, setting the benchmark for Ming imperial lacquer."
+        }
+      },
+      "suggestedImageSlotId": "v2-slot-14",
+      "relatedSchoolIds": [
+        "school-beijing"
+      ],
+      "relatedTermIds": [
+        "term-tihong-cinnabar",
+        "term-tixi-guri",
+        "term-tihei-black"
+      ],
+      "relatedArticleSlugs": [
+        "cinnabar-hundred-coats",
+        "tixi-cloud-strata"
+      ]
+    },
+    {
+      "id": "tl-13-ming-guoyuanchang",
+      "eraId": "era-yuan-ming",
+      "sortOrder": 13,
+      "yearRange": {
+        "startYear": 1403,
+        "endYear": 1435,
+        "display": {
+          "zh-CN": "公元一千四百零三年至一千四百三十五年（明永乐、宣德年间）",
+          "zh-TW": "西元一千四百零三年至一千四百三十五年（明永樂、宣德年間）",
+          "en": "1403 CE to 1435 CE (Ming Yongle and Xuande Reigns)"
+        }
+      },
+      "period": {
+        "zh-CN": "明代早期·永宣时期",
+        "zh-TW": "明代早期·永宣時期",
+        "en": "Early Ming, Yongle and Xuande Periods"
+      },
+      "title": {
+        "zh-CN": "明代果园厂官造剔红：永宣宫廷雕漆的黄金时代",
+        "zh-TW": "明代果園廠官造剔紅：永宣宮廷雕漆的黃金時代",
+        "en": "Ming Orchard Factory: Golden Age of Imperial Carved Red Lacquer"
+      },
+      "breakthrough": {
+        "zh-CN": "明宫廷在京师设立御用果园厂，汇集江南名工（含张成之子张德刚），以不计工本的百层朱漆、严整锦地与圆浑沉厚的刀法，铸就中国官造剔红史上公认的最高峰。",
+        "zh-TW": "明宮廷在京師設立御用果園廠，匯集江南名工（含張成之子張德剛），以不計工本的百層朱漆、嚴整錦地與圓渾沉厚的刀法，鑄就中國官造剔紅史上公認的最高峰。",
+        "en": "The Ming court established the imperial Orchard Factory in Beijing, summoning Jiangnan masters including Zhang Cheng's son Zhang Degang to produce thickly coated, richly sculpted cinnabar wares of unsurpassed poise."
+      },
+      "representativeArtifact": {
+        "name": {
+          "zh-CN": "明永乐剔红牡丹纹圆盒与双凤莲花盘",
+          "zh-TW": "明永樂剔紅牡丹紋圓盒與雙鳳蓮花盤",
+          "en": "Ming Yongle Carved Cinnabar Peony Box and Phoenix Dish"
+        },
+        "provenanceOrCollection": {
+          "zh-CN": "故宫博物院、中国国家博物馆藏",
+          "zh-TW": "故宮博物院、中國國家博物館藏",
+          "en": "Palace Museum, Beijing and National Museum of China"
+        },
+        "description": {
+          "zh-CN": "朱漆色泽沉着醇正，底髹赭黑漆，并刻有工整的“大明永乐年制”针刻款或“大明宣德年制”填金款，气度雍容博大。",
+          "zh-TW": "朱漆色澤沉著醇正，底髹赭黑漆，並刻有工整的「大明永樂年製」針刻款或「大明宣德年製」填金款，氣度雍容博大。",
+          "en": "Deep, mellow cinnabar relief paired with dark brownish-black bases bearing finely needle-incised Yongle or gold-filled Xuande imperial reign marks."
+        }
+      },
+      "suggestedImageSlotId": "v2-slot-14",
+      "relatedSchoolIds": [
+        "school-beijing"
+      ],
+      "relatedTermIds": [
+        "term-tihong-cinnabar",
+        "term-cinnabar-lacquer",
+        "term-ticai-polychrome"
+      ],
+      "relatedArticleSlugs": [
+        "cinnabar-hundred-coats"
+      ]
+    },
+    {
+      "id": "tl-14-ming-xiushilu",
+      "eraId": "era-yuan-ming",
+      "sortOrder": 14,
+      "yearRange": {
+        "startYear": 1567,
+        "endYear": 1625,
+        "display": {
+          "zh-CN": "公元十六世纪后期至十七世纪初（明隆庆著书、天启作注）",
+          "zh-TW": "西元十六世紀後期至十七世紀初（明隆慶著書、天啟作注）",
+          "en": "Late 16th to Early 17th Century CE (Ming Longqing to Tianqi)"
+        }
+      },
+      "period": {
+        "zh-CN": "明代中晚期",
+        "zh-TW": "明代中晚期",
+        "en": "Mid-to-Late Ming Dynasty"
+      },
+      "title": {
+        "zh-CN": "黄成著《髹饰录》与杨明作注：中国古代漆艺的百科总纲",
+        "zh-TW": "黃成著《髹飾錄》與楊明作注：中國古代漆藝的百科總綱",
+        "en": "Xiushilu by Huang Cheng and Yang Ming: The Canon of Lacquer Craft"
+      },
+      "breakthrough": {
+        "zh-CN": "明代隆庆年间新安名工黄成系统总结历代漆艺原料、胎骨、工具与十四大类髹饰技法，著成《髹饰录》；明末天启五年西塘杨明为其详加注文，成为中国现存唯一一部古代漆工理论专著。",
+        "zh-TW": "明代隆慶年間新安名工黃成系統總結歷代漆藝原料、胎骨、工具與十四大類髹飾技法，著成《髹飾錄》；明末天啟五年西塘楊明為其詳加注文，成為中國現存唯一一部古代漆工理論專著。",
+        "en": "Xin'an master Huang Cheng codified lacquer materials, tools, and fourteen decorative categories in the treatise Xiushilu during the Longqing reign, later annotated in 1625 by Yang Ming—China's sole surviving classical manual of lacquer craft."
+      },
+      "representativeArtifact": {
+        "name": {
+          "zh-CN": "《髹饰录》传世抄本与校注文献",
+          "zh-TW": "《髹飾錄》傳世抄本與校注文獻",
+          "en": "Manuscripts and Annotated Editions of Xiushilu"
+        },
+        "provenanceOrCollection": {
+          "zh-CN": "明抄本东传日本留存（日本东京国立博物馆藏兼葭堂本等），二十世纪初经朱启钤校刊回归国内学界",
+          "zh-TW": "明抄本東傳日本留存（日本東京國立博物館藏兼葭堂本等），二十世紀初經朱啟鈐校刊回歸國內學界",
+          "en": "Preserved via manuscripts in Japan (including the Kenkado copy at the Tokyo National Museum) and restored to Chinese scholarship through Zhu Qiqian's twentieth-century edition"
+        },
+        "description": {
+          "zh-CN": "全书分乾、坤二集，涵盖质色、纹间、罩明、描饰、填嵌、阳识、堆起、雕镂等全谱系术语，是今日研究与命名中国传统大漆工艺的根本依据。",
+          "zh-TW": "全書分乾、坤二集，涵蓋質色、紋間、罩明、描飾、填嵌、陽識、堆起、雕鏤等全譜系術語，是今日研究與命名中國傳統大漆工藝的根本依據。",
+          "en": "Divided into two volumes cataloging grounds, pigments, glazes, gilding, inlay, and carving, it remains the foundational lexicon for all Chinese lacquer scholarship."
+        }
+      },
+      "suggestedImageSlotId": "v2-slot-09",
+      "relatedSchoolIds": [
+        "school-huizhou",
+        "school-yangzhou",
+        "school-beijing"
+      ],
+      "relatedTermIds": [
+        "term-xipi-marbled",
+        "term-tihong-cinnabar",
+        "term-tianqi-filled-in",
+        "term-luodian-mother-of-pearl"
+      ],
+      "relatedArticleSlugs": [
+        "tile-ash-antler",
+        "xipi-marbled-lacquer"
+      ]
+    },
+    {
+      "id": "tl-15-ming-tianqi-baibaoqian",
+      "eraId": "era-yuan-ming",
+      "sortOrder": 15,
+      "yearRange": {
+        "startYear": 1522,
+        "endYear": 1620,
+        "display": {
+          "zh-CN": "公元十六世纪中叶至十七世纪初（明嘉靖、万历年间）",
+          "zh-TW": "西元十六世紀中葉至十七世紀初（明嘉靖、萬曆年間）",
+          "en": "Mid-16th to Early 17th Century CE (Ming Jiajing and Wanli)"
+        }
+      },
+      "period": {
+        "zh-CN": "明代中晚期·嘉靖万历时期",
+        "zh-TW": "明代中晚期·嘉靖萬曆時期",
+        "en": "Mid-to-Late Ming, Jiajing and Wanli Periods"
+      },
+      "title": {
+        "zh-CN": "嘉万填漆戗金、剔彩与扬州周翥百宝嵌",
+        "zh-TW": "嘉萬填漆戧金、剔彩與揚州周翥百寶嵌",
+        "en": "Ming Filled-In Lacquer, Polychrome Carving, and Hundred-Treasures Inlay"
+      },
+      "breakthrough": {
+        "zh-CN": "漆艺全面迈向多彩与多材质复合：官造填漆戗金与剔彩大放异彩；扬州名匠周翥创兴以玉石、玛瑙、珊瑚、象牙入漆的百宝嵌，开清代珍宝镶嵌风尚。",
+        "zh-TW": "漆藝全面邁向多彩與多材質複合：官造填漆戧金與剔彩大放異彩；揚州名匠周翥創興以玉石、瑪瑙、珊瑚、象牙入漆的百寶嵌，開清代珍寶鑲嵌風尚。",
+        "en": "Lacquer embraced polychrome richness and mixed-media opulence: court workshops mastered filled-in gold-outlined and polychrome carved wares, while Yangzhou artisan Zhou Zhu pioneered hundred-treasures inlay."
+      },
+      "representativeArtifact": {
+        "name": {
+          "zh-CN": "明嘉靖万历填漆戗金龙纹盘与百宝嵌漆盒",
+          "zh-TW": "明嘉靖萬曆填漆戧金龍紋盤與百寶嵌漆盒",
+          "en": "Ming Jiajing-Wanli Filled-In Dragon Dish and Hundred-Treasures Box"
+        },
+        "provenanceOrCollection": {
+          "zh-CN": "故宫博物院、上海博物馆藏",
+          "zh-TW": "故宮博物院、上海博物館藏",
+          "en": "Palace Museum, Beijing and Shanghai Museum"
+        },
+        "description": {
+          "zh-CN": "填漆彩纹与漆面平齐、金线游走勾勒；百宝嵌则凹凸错落、宝气盈然，标志着明代中晚期工艺门类的跨界交融。",
+          "zh-TW": "填漆彩紋與漆面平齊、金線游走勾勒；百寶嵌則凹凸錯落、寶氣盈然，標誌著明代中晚期工藝門類的跨界交融。",
+          "en": "Flush polychrome motifs edged in crisp gold lines alongside sculptural hardstone mosaics, signaling a new era of cross-craft synthesis."
+        }
+      },
+      "suggestedImageSlotId": "v2-slot-05",
+      "relatedSchoolIds": [
+        "school-yangzhou",
+        "school-beijing",
+        "school-tianshui"
+      ],
+      "relatedTermIds": [
+        "term-tianqi-filled-in",
+        "term-ticai-polychrome",
+        "term-baibaoqian-hundred-treasures",
+        "term-qiangjin-incised-gold"
+      ],
+      "relatedArticleSlugs": [
+        "qiangjin-incised-gold",
+        "cinnabar-hundred-coats"
+      ]
+    },
+    {
+      "id": "tl-16-jiang-qianli-dianluo",
+      "eraId": "era-qing-to-contemporary",
+      "sortOrder": 16,
+      "yearRange": {
+        "startYear": 1620,
+        "endYear": 1700,
+        "display": {
+          "zh-CN": "公元十七世纪（明末清初）",
+          "zh-TW": "西元十七世紀（明末清初）",
+          "en": "17th Century CE (Late Ming to Early Qing)"
+        }
+      },
+      "period": {
+        "zh-CN": "明末清初",
+        "zh-TW": "明末清初",
+        "en": "Late Ming to Early Qing Dynasty"
+      },
+      "title": {
+        "zh-CN": "江千里与扬州薄螺钿点螺：如入画境的虹彩微光",
+        "zh-TW": "江千里與揚州薄螺鈿點螺：如入畫境的虹彩微光",
+        "en": "Jiang Qianli and Yangzhou Ultra-Thin Mother-of-Pearl"
+      },
+      "breakthrough": {
+        "zh-CN": "扬州宗师江千里将薄螺钿推至精微绝境，以细如针芒、薄若蝉翼的青贝分色拼贴山水楼阁与文人诗意，世称“杯盘处处江秋水”，使点螺成为清代江南文房雅玩的最高标杆。",
+        "zh-TW": "揚州宗師江千里將薄螺鈿推至精微絕境，以細如針芒、薄若蟬翼的青貝分色拼貼山水樓閣與文人詩意，世稱「杯盤處處江秋水」，使點螺成為清代江南文房雅玩的最高標竿。",
+        "en": "Yangzhou master Jiang Qianli refined thin-shell inlay to microscopic delicacy, composing poetic landscapes from gossamer-thin iridescent shell flakes flush in black lacquer."
+      },
+      "representativeArtifact": {
+        "name": {
+          "zh-CN": "黑漆嵌螺钿山水人物方盘与赏盒（千里款及同时期扬州点螺器）",
+          "zh-TW": "黑漆嵌螺鈿山水人物方盤與賞盒（千里款及同時期揚州點螺器）",
+          "en": "Black Lacquer Trays and Boxes with Thin-Shell Landscapes"
+        },
+        "provenanceOrCollection": {
+          "zh-CN": "故宫博物院、南京博物院、扬州博物馆藏",
+          "zh-TW": "故宮博物院、南京博物院、揚州博物館藏",
+          "en": "Palace Museum, Nanjing Museum, and Yangzhou Museum"
+        },
+        "description": {
+          "zh-CN": "常结合极细金银片与点螺共构画意，在不同侧光角度下幻化出青、紫、粉、翠的冷暖珠光。",
+          "zh-TW": "常結合極細金銀片與點螺共構畫意，在不同側光角度下幻化出青、紫、粉、翠的冷暖珠光。",
+          "en": "Often pairing hair-fine gold wire with micro-cut shell, shifting between cool cyan, violet, and emerald sheen as the viewer turns the vessel."
+        }
+      },
+      "suggestedImageSlotId": "v2-slot-01",
+      "relatedSchoolIds": [
+        "school-yangzhou"
+      ],
+      "relatedTermIds": [
+        "term-dianluo-thin-shell",
+        "term-luodian-mother-of-pearl",
+        "term-raking-luster"
+      ],
+      "relatedArticleSlugs": [
+        "thin-mother-of-pearl"
+      ]
+    },
+    {
+      "id": "tl-17-qing-zaobanchu-yangzhou",
+      "eraId": "era-qing-to-contemporary",
+      "sortOrder": 17,
+      "yearRange": {
+        "startYear": 1736,
+        "endYear": 1795,
+        "display": {
+          "zh-CN": "公元一千七百三十六年至一千七百九十五年（清乾隆年间）",
+          "zh-TW": "西元一千七百三十六年至一千七百九十五年（清乾隆年間）",
+          "en": "1736 CE to 1795 CE (Qing Qianlong Reign)"
+        }
+      },
+      "period": {
+        "zh-CN": "清代盛期·乾隆朝",
+        "zh-TW": "清代盛期·乾隆朝",
+        "en": "High Qing, Qianlong Period"
+      },
+      "title": {
+        "zh-CN": "北京造办处雕漆与扬州雕漆嵌玉：清宫盛世的繁缛奇观",
+        "zh-TW": "北京造辦處雕漆與揚州雕漆嵌玉：清宮盛世的繁縟奇觀",
+        "en": "Beijing Imperial Workshops and Yangzhou Jade-Inlaid Carved Lacquer"
+      },
+      "breakthrough": {
+        "zh-CN": "清宫内务府造办处与江南苏州、扬州贡作紧密联动，一方面将北京剔红、剔彩的锦地与刀工推向极致繁密锋利，另一方面在扬州发展出大型雕漆嵌玉围屏与宫廷陈设重器。",
+        "zh-TW": "清宮內務府造辦處與江南蘇州、揚州貢作緊密聯動，一方面將北京剔紅、剔彩的錦地與刀工推向極致繁密鋒利，另一方面在揚州發展出大型雕漆嵌玉圍屏與宮廷陳設重器。",
+        "en": "Coordinating Beijing's Imperial Household Workshops with Suzhou and Yangzhou tribute artisans, the Qianlong court pushed carved diaper grounds to razor-sharp intricacy while commissioning monumental jade-inlaid lacquer screens."
+      },
+      "representativeArtifact": {
+        "name": {
+          "zh-CN": "清乾隆剔红云龙纹宝座、屏风与扬州雕漆嵌玉挂屏",
+          "zh-TW": "清乾隆剔紅雲龍紋寶座、屏風與揚州雕漆嵌玉掛屏",
+          "en": "Qing Qianlong Carved Cinnabar Dragon Throne and Jade-Inlaid Screens"
+        },
+        "provenanceOrCollection": {
+          "zh-CN": "故宫博物院藏",
+          "zh-TW": "故宮博物院藏",
+          "en": "Palace Museum, Beijing"
+        },
+        "description": {
+          "zh-CN": "器型宏大、锦地层叠繁密，融雕漆、描金、百宝嵌与玉雕于一器，代表清代宫廷漆器集大成的恢弘格局。",
+          "zh-TW": "器型宏大、錦地層疊繁密，融雕漆、描金、百寶嵌與玉雕於一器，代表清代宮廷漆器集大成的恢弘格局。",
+          "en": "Monumental in scale and densely carved, uniting deep cinnabar relief, gilding, and carved jade panels into grand imperial ensembles."
+        }
+      },
+      "suggestedImageSlotId": "v2-slot-05",
+      "relatedSchoolIds": [
+        "school-beijing",
+        "school-yangzhou"
+      ],
+      "relatedTermIds": [
+        "term-tihong-cinnabar",
+        "term-ticai-polychrome",
+        "term-baibaoqian-hundred-treasures"
+      ],
+      "relatedArticleSlugs": [
+        "cinnabar-hundred-coats"
+      ]
+    },
+    {
+      "id": "tl-18-qing-fuzhou-tuotai",
+      "eraId": "era-qing-to-contemporary",
+      "sortOrder": 18,
+      "yearRange": {
+        "startYear": 1750,
+        "endYear": 1915,
+        "display": {
+          "zh-CN": "公元十八世纪中叶至二十世纪初（清乾隆至民国初年）",
+          "zh-TW": "西元十八世紀中葉至二十世紀初（清乾隆至民國初年）",
+          "en": "Mid-18th to Early 20th Century CE (Qing Qianlong to Early Republic)"
+        }
+      },
+      "period": {
+        "zh-CN": "清代中晚期至民初",
+        "zh-TW": "清代中晚期至民初",
+        "en": "Mid-to-Late Qing and Early Republican Period"
+      },
+      "title": {
+        "zh-CN": "福州沈绍安脱胎漆器：复原夹纻绝艺并扬名国际博览会",
+        "zh-TW": "福州沈紹安脫胎漆器：復原夾紵絕藝並揚名國際博覽會",
+        "en": "Shen Shao'an's Fuzhou Bodiless Lacquerware on the World Stage"
+      },
+      "breakthrough": {
+        "zh-CN": "清乾隆年间福州漆工沈绍安受古匾启发复原失传的干漆夹纻脱胎法，并创制薄料推光与赤宝砂等绚丽髹饰，其后人作品在十九世纪末至二十世纪初巴黎、巴拿马等国际博览会屡获金奖。",
+        "zh-TW": "清乾隆年間福州漆工沈紹安受古匾啟發復原失傳的乾漆夾紵脫胎法，並創製薄料推光與赤寶砂等絢麗髹飾，其後人作品在十九世紀末至二十世紀初巴黎、巴拿馬等國際博覽會屢獲金獎。",
+        "en": "Inspired by an ancient temple plaque in the Qianlong era, Fuzhou artisan Shen Shao'an revived hollow ramie dry-lacquer and developed radiant metallic finishes, earning international gold medals in Paris and San Francisco by the turn of the twentieth century."
+      },
+      "representativeArtifact": {
+        "name": {
+          "zh-CN": "沈绍安款赤宝砂与晕金脱胎漆花瓶及文房器",
+          "zh-TW": "沈紹安款赤寶砂與暈金脫胎漆花瓶及文房器",
+          "en": "Shen Shao'an Crimson Glitter and Gilded Bodiless Vases"
+        },
+        "provenanceOrCollection": {
+          "zh-CN": "福建博物院、福州市博物馆及中国工艺美术馆藏",
+          "zh-TW": "福建博物院、福州市博物館及中國工藝美術館藏",
+          "en": "Fujian Museum, Fuzhou Municipal Museum, and China National Arts and Crafts Museum"
+        },
+        "description": {
+          "zh-CN": "体态轻若浮羽却坚实耐温，色泽如暗红宝石闪耀流光，成为近代世界认识中国漆器的重要名片。",
+          "zh-TW": "體態輕若浮羽卻堅實耐溫，色澤如暗紅寶石閃耀流光，成為近代世界認識中國漆器的重要名片。",
+          "en": "Featherlight yet heat-proof vessels glowing with suspended metallic particles beneath ruby-red lacquer, becoming China's global ambassador of lacquer craft."
+        }
+      },
+      "suggestedImageSlotId": "v2-slot-06",
+      "relatedSchoolIds": [
+        "school-fuzhou"
+      ],
+      "relatedTermIds": [
+        "term-dry-lacquer-tuotai",
+        "term-chibaosha-red-glitter",
+        "term-zhaoming-glazing"
+      ],
+      "relatedArticleSlugs": [
+        "dry-lacquer-ramie"
+      ]
+    },
+    {
+      "id": "tl-19-qing-pingyao-tianshui",
+      "eraId": "era-qing-to-contemporary",
+      "sortOrder": 19,
+      "yearRange": {
+        "startYear": 1700,
+        "endYear": 1911,
+        "display": {
+          "zh-CN": "公元十八世纪至二十世纪初（清代中晚期）",
+          "zh-TW": "西元十八世紀至二十世紀初（清代中晚期）",
+          "en": "18th to Early 20th Century CE (Mid-to-Late Qing)"
+        }
+      },
+      "period": {
+        "zh-CN": "清代中晚期",
+        "zh-TW": "清代中晚期",
+        "en": "Mid-to-Late Qing Dynasty"
+      },
+      "title": {
+        "zh-CN": "平遥推光漆器与天水雕填漆器：北方与西北流派的成熟兴盛",
+        "zh-TW": "平遙推光漆器與天水雕填漆器：北方與西北流派的成熟興盛",
+        "en": "Rise of Northern Pingyao Hand-Polished and Northwestern Tianshui Lacquer"
+      },
+      "breakthrough": {
+        "zh-CN": "平遥依托晋商票号与商路网络，将掌心推光与描金彩绘推向北方漆木家具与箱匣高峰；清同治、光绪年间甘肃天水则成熟定型黑漆雕填与镶嵌骨石技法，使中国大漆形成南北交辉的流派格局。",
+        "zh-TW": "平遙依託晉商票號與商路網絡，將掌心推光與描金彩繪推向北方漆木家具與箱匣高峰；清同治、光緒年間甘肅天水則成熟定型黑漆雕填與鑲嵌骨石技法，使中國大漆形成南北交輝的流派格局。",
+        "en": "Backed by Shanxi merchant banks, Pingyao perfected palm-burnished black-and-gold cabinetry across northern China, while late Qing Tianshui workshops codified northwestern carved-and-filled screens and bone-inlaid furniture."
+      },
+      "representativeArtifact": {
+        "name": {
+          "zh-CN": "清代平遥推光描金立柜首饰匣与天水雕填漆屏风",
+          "zh-TW": "清代平遙推光描金立櫃首飾匣與天水雕填漆屏風",
+          "en": "Qing Pingyao Gilded Cabinets and Tianshui Carved-and-Filled Screens"
+        },
+        "provenanceOrCollection": {
+          "zh-CN": "山西博物院、平遥县博物馆及天水市博物馆藏",
+          "zh-TW": "山西博物院、平遙縣博物館及天水市博物館藏",
+          "en": "Shanxi Museum, Pingyao County Museum, and Tianshui Municipal Museum"
+        },
+        "description": {
+          "zh-CN": "北方松桐木胎披麻挂灰厚重耐久，适配干燥气候，镜黑推光与金彩雕填展现出沉静大气的地域风骨。",
+          "zh-TW": "北方松桐木胎披麻掛灰厚重耐久，適配乾燥氣候，鏡黑推光與金彩雕填展現出沉靜大氣的地域風骨。",
+          "en": "Heavily linen-wrapped pine and paulownia bodies engineered for dry northern winters, finished in mirror-black palm polish and bold gilded carving."
+        }
+      },
+      "suggestedImageSlotId": "v2-slot-16",
+      "relatedSchoolIds": [
+        "school-pingyao",
+        "school-tianshui"
+      ],
+      "relatedTermIds": [
+        "term-tuiguang-polishing",
+        "term-miaojin-gold-painting",
+        "term-tianqi-filled-in",
+        "term-kuancai-coromandel"
+      ],
+      "relatedArticleSlugs": [
+        "tuiguang-luster",
+        "wood-core-linen"
+      ]
+    },
+    {
+      "id": "tl-20-contemporary-revival",
+      "eraId": "era-qing-to-contemporary",
+      "sortOrder": 20,
+      "yearRange": {
+        "startYear": 1956,
+        "endYear": 2026,
+        "display": {
+          "zh-CN": "公元二十世纪中叶至今（现当代）",
+          "zh-TW": "西元二十世紀中葉至今（現當代）",
+          "en": "Mid-20th Century to Present (Modern and Contemporary)"
+        }
+      },
+      "period": {
+        "zh-CN": "近现代至当代",
+        "zh-TW": "近現代至當代",
+        "en": "Modern to Contemporary Era"
+      },
+      "title": {
+        "zh-CN": "现代漆画独立、学院教育转型与当代非遗大漆复兴",
+        "zh-TW": "現代漆畫獨立、學院教育轉型與當代非遺大漆復興",
+        "en": "Modern Lacquer Painting, Academy Education, and Contemporary Revival"
+      },
+      "breakthrough": {
+        "zh-CN": "雷圭元等工艺美术教育家奠基现代漆艺教学，乔十光等人自二十世纪六十年代起开创蛋壳镶嵌与铝箔罩漆研磨法，推动中国现代漆画成为独立画种；二零零六年以来各大地域漆艺陆续入选国家级非遗名录，当代器物与观念漆艺蔚然复兴。",
+        "zh-TW": "雷圭元等工藝美術教育家奠基現代漆藝教學，喬十光等人自二十世紀六十年代起開創蛋殼鑲嵌與鋁箔罩漆研磨法，推動中國現代漆畫成為獨立畫種；二零零六年以來各大地域漆藝陸續入選國家級非遺名錄，當代器物與觀念漆藝蔚然復興。",
+        "en": "Educators such as Lei Guiyuan brought lacquer into modern art academies while pioneers like Qiao Shiguang established independent modern lacquer painting from the 1960s onward; since 2006 national intangible heritage recognition has fueled a vibrant revival across vessels, sculpture, and contemporary art."
+      },
+      "representativeArtifact": {
+        "name": {
+          "zh-CN": "现代漆画开拓代表作《泼水节》及当代非遗名家器物与漆立体",
+          "zh-TW": "現代漆畫開拓代表作《潑水節》及當代非遺名家器物與漆立體",
+          "en": "Qiao Shiguang's Water-Splashing Festival and Contemporary Heritage Works"
+        },
+        "provenanceOrCollection": {
+          "zh-CN": "中国美术馆、中国工艺美术馆、中国国家博物馆及清华大学美术学院等机构收藏",
+          "zh-TW": "中國美術館、中國工藝美術館、中國國家博物館及清華大學美術學院等機構收藏",
+          "en": "National Art Museum of China, China National Arts and Crafts Museum, National Museum of China, and Academy of Arts and Design, Tsinghua University"
+        },
+        "description": {
+          "zh-CN": "从乔十光、宋西平、甘而可到唐明修、沈克龙、尹呈忠、钟声、汤志义，当代漆艺打通千年古法、日常器用与当代抽象语言，令八千年大漆焕发新生。",
+          "zh-TW": "從喬十光、宋西平、甘而可到唐明修、沈克龍、尹呈忠、鐘聲、湯志義，當代漆藝打通千年古法、日常器用與當代抽象語言，令八千年大漆煥發新生。",
+          "en": "Spanning masters from Qiao Shiguang, Song Xiping, and Gan Erke to Tang Mingxiu, Shen Kelong, Yin Chengzhong, Zhong Sheng, and Tang Zhiyi, contemporary creators bridge ancient techniques, daily vessels, and modern visual language."
+        }
+      },
+      "suggestedImageSlotId": "v2-slot-19",
+      "relatedSchoolIds": [
+        "school-fuzhou",
+        "school-beijing",
+        "school-huizhou",
+        "school-chengdu",
+        "school-yangzhou",
+        "school-pingyao",
+        "school-chu",
+        "school-tianshui"
+      ],
+      "relatedTermIds": [
+        "term-lacquer-painting",
+        "term-patina-baojiang",
+        "term-warm-tactility",
+        "term-craquelure-duanwen"
+      ],
+      "relatedArticleSlugs": [
+        "urushi-daily-vessel",
+        "craquelure-time-scale"
+      ]
+    }
+  ]
+}

@@ -9,7 +9,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
   const posts = getAllPosts();
 
   const routeDefs: { path: string; lastModified: Date }[] = [
-    ...["", "/columns", "/topics", "/masters", "/archive", "/search", "/studio", "/about"].map((path) => ({
+    ...["", "/columns", "/topics", "/timeline", "/schools", "/glossary", "/gallery", "/masters", "/archive", "/search", "/studio", "/about"].map((path) => ({
       path,
       lastModified: new Date("2026-12-20"),
     })),

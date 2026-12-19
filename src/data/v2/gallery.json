@@ -1,0 +1,2438 @@
+{
+  "schemaVersion": "2.0.0",
+  "dataset": "urushi-life-gallery",
+  "inventorySummary": {
+    "existingLacquerPackCount": 27,
+    "existingBasePlatesCount": 6,
+    "existingTotalCount": 33,
+    "plannedV2SlotCount": 20,
+    "totalItems": 53
+  },
+  "themes": [
+    {
+      "id": "theme-raw-urushi-curing",
+      "order": 1,
+      "title": {
+        "zh-CN": "原漆与荫房光影",
+        "zh-TW": "原漆與蔭房光影",
+        "en": "Raw Urushi and Curing Shadow"
+      },
+      "description": {
+        "zh-CN": "从清晨山林割漆、温湿荫房聚合到斜射侧光下黑漆的深邃幽光，呈现天然大漆的生命起点。",
+        "zh-TW": "從清晨山林割漆、溫濕蔭房聚合到斜射側光下黑漆的深邃幽光，呈現天然大漆的生命起點。",
+        "en": "From dawn sap tapping and humid dark curing chambers to the quiet grazing sheen of hand-polished black urushi."
+      }
+    },
+    {
+      "id": "theme-substrate-strata",
+      "order": 2,
+      "title": {
+        "zh-CN": "胎骨与工艺剖面",
+        "zh-TW": "胎骨與工藝剖面",
+        "en": "Substrates and Lacquer Strata"
+      },
+      "description": {
+        "zh-CN": "剖开表层光泽，凝视旋木、麻布、脱胎夹纻、瓦灰鹿角霜与多层髹涂构筑的器物筋骨。",
+        "zh-TW": "剖開表層光澤，凝視旋木、麻布、脫胎夾紵、瓦灰鹿角霜與多層髹塗構築的器物筋骨。",
+        "en": "Looking beneath the final luster to examine turned wood, ramie cloth, bodiless dry lacquer, mineral ash grounds, and layered cross-sections."
+      }
+    },
+    {
+      "id": "theme-carving-marbled",
+      "order": 3,
+      "title": {
+        "zh-CN": "雕漆与剔犀层叠",
+        "zh-TW": "雕漆與剔犀層疊",
+        "en": "Carved Lacquer and Marbled Strata"
+      },
+      "description": {
+        "zh-CN": "百层朱漆的浮雕刀锋、剔犀斜壁的乌间朱线，以及犀皮漆反复磨显出的天然云涡斑纹。",
+        "zh-TW": "百層朱漆的浮雕刀鋒、剔犀斜壁的烏間朱線，以及犀皮漆反覆磨顯出的天然雲渦斑紋。",
+        "en": "Deeply sculpted cinnabar relief, beveled black-and-red tixi cloud channels, and organically marbled xipi surfaces."
+      }
+    },
+    {
+      "id": "theme-inlay-gold",
+      "order": 4,
+      "title": {
+        "zh-CN": "螺钿平脱与金彩",
+        "zh-TW": "螺鈿平脫與金彩",
+        "en": "Mother-of-Pearl, Pingtuo, and Gold"
+      },
+      "description": {
+        "zh-CN": "薄螺钿的虹彩珠光、金银平脱的盛唐华彩与戗金游丝刻线，在黑漆夜色中折射微光。",
+        "zh-TW": "薄螺鈿的虹彩珠光、金銀平脫的盛唐華彩與戧金游絲刻線，在黑漆夜色中折射微光。",
+        "en": "Iridescent thin-shell nacre, flush Tang gold-and-silver sheets, and hair-fine incised gold lines glowing against obsidian grounds."
+      }
+    },
+    {
+      "id": "theme-schools-patina",
+      "order": 5,
+      "title": {
+        "zh-CN": "素髹器韵与岁时包浆",
+        "zh-TW": "素髹器韻與歲時包漿",
+        "en": "Monochrome Poise and Aged Patina"
+      },
+      "description": {
+        "zh-CN": "宋式花口素漆的极简轮廓、百年老漆的蛇腹冰裂断纹，以及手掌推光赋予器物的温润时间感。",
+        "zh-TW": "宋式花口素漆的極簡輪廓、百年老漆的蛇腹冰裂斷紋，以及手掌推光賦予器物的溫潤時間感。",
+        "en": "Song dynasty lobed monochrome rims, centuries-old craquelure networks, and the mellow patina born of time and touch."
+      }
+    },
+    {
+      "id": "theme-masters-living",
+      "order": 6,
+      "title": {
+        "zh-CN": "工坊工具与当代器用",
+        "zh-TW": "工坊工具與當代器用",
+        "en": "Workshop Tools and Living Craft"
+      },
+      "description": {
+        "zh-CN": "漆刷刮刀、水磨炭块、匠人手作意象与回归当代餐桌茶席的大漆日常器物。",
+        "zh-TW": "漆刷刮刀、水磨炭塊、匠人手作意象與回歸當代餐桌茶席的大漆日常器物。",
+        "en": "Traditional brushes, horn spatulas, polishing charcoal, artisan hands, and contemporary vessels returning urushi to daily life."
+      }
+    }
+  ],
+  "items": [
+    {
+      "id": "gal-pack-01",
+      "status": "existing",
+      "assetGroup": "lacquer-pack",
+      "themeId": "theme-raw-urushi-curing",
+      "src": "/images/lacquer-pack/post-tapping-laccase.webp",
+      "slotId": null,
+      "title": {
+        "zh-CN": "清晨割漆：漆树刀口渗出乳白生漆",
+        "zh-TW": "清晨割漆：漆樹刀口滲出乳白生漆",
+        "en": "Dawn Tapping: Milky Raw Sap on Lacquer Bark"
+      },
+      "caption": {
+        "zh-CN": "清晨漆树树皮上新割的月牙形刀口渗出乳白色天然生漆，是所有大漆工艺的起点。",
+        "zh-TW": "清晨漆樹樹皮上新割的月牙形刀口滲出乳白色天然生漆，是所有大漆工藝的起點。",
+        "en": "Fresh crescent tapping cuts on lacquer-tree bark releasing milky raw urushi in the early morning."
+      },
+      "aspectRatio": "16:9",
+      "visualType": {
+        "zh-CN": "工艺生态实景图版",
+        "zh-TW": "工藝生態實景圖版",
+        "en": "Craft Origin Plate"
+      },
+      "relatedTimelineIds": [
+        "tl-01-kuahuqiao",
+        "tl-02-hemudu"
+      ],
+      "relatedSchoolIds": [
+        "school-chengdu",
+        "school-huizhou"
+      ],
+      "relatedTermIds": [
+        "term-raw-urushi",
+        "term-urushiol-laccase"
+      ],
+      "relatedArticleSlugs": [
+        "tapping-laccase"
+      ],
+      "credit": {
+        "zh-CN": "本站原有大漆图库收录图版",
+        "zh-TW": "本站原有大漆圖庫收錄圖版",
+        "en": "Existing site lacquer image pack plate"
+      }
+    },
+    {
+      "id": "gal-pack-02",
+      "status": "existing",
+      "assetGroup": "lacquer-pack",
+      "themeId": "theme-raw-urushi-curing",
+      "src": "/images/lacquer-pack/post-shadow-room-humidity.webp",
+      "slotId": null,
+      "title": {
+        "zh-CN": "荫房暗室：微湿木架上的朱黑漆碗",
+        "zh-TW": "蔭房暗室：微濕木架上的朱黑漆碗",
+        "en": "Inside the Curing Chamber: Lacquer Bowls on Damp Shelves"
+      },
+      "caption": {
+        "zh-CN": "昏暗荫房中，黑漆与朱漆碗静置于潮湿木架上，等待漆酶借温湿空气缓缓聚合固化。",
+        "zh-TW": "昏暗蔭房中，黑漆與朱漆碗靜置於潮濕木架上，等待漆酵素借溫濕空氣緩緩聚合固化。",
+        "en": "Black and cinnabar lacquer bowls resting on damp wooden shelves inside a dim humidity curing room."
+      },
+      "aspectRatio": "16:9",
+      "visualType": {
+        "zh-CN": "工坊暗室场景图版",
+        "zh-TW": "工坊暗室場景圖版",
+        "en": "Workshop Atmosphere Plate"
+      },
+      "relatedTimelineIds": [
+        "tl-02-hemudu"
+      ],
+      "relatedSchoolIds": [
+        "school-fuzhou",
+        "school-pingyao"
+      ],
+      "relatedTermIds": [
+        "term-curing-chamber",
+        "term-urushiol-laccase"
+      ],
+      "relatedArticleSlugs": [
+        "shadow-room-humidity"
+      ],
+      "credit": {
+        "zh-CN": "本站原有大漆图库收录图版",
+        "zh-TW": "本站原有大漆圖庫收錄圖版",
+        "en": "Existing site lacquer image pack plate"
+      }
+    },
+    {
+      "id": "gal-pack-03",
+      "status": "existing",
+      "assetGroup": "lacquer-pack",
+      "themeId": "theme-raw-urushi-curing",
+      "src": "/images/lacquer-pack/topic-curing.webp",
+      "slotId": null,
+      "title": {
+        "zh-CN": "荫房与时间：薄雾木架上的静候",
+        "zh-TW": "蔭房與時間：薄霧木架上的靜候",
+        "en": "Shadow Room and Time: Misty Curing Racks"
+      },
+      "caption": {
+        "zh-CN": "雾气弥漫的多层荫房木架上，带盖罐碗列队静待每一道漆膜在幽暗中凝结成熟。",
+        "zh-TW": "霧氣瀰漫的多層蔭房木架上，帶蓋罐碗列隊靜待每一道漆膜在幽暗中凝結成熟。",
+        "en": "Tiered wooden shelves veiled in mist holding covered lacquer jars and bowls as each coat slowly cures."
+      },
+      "aspectRatio": "16:9",
+      "visualType": {
+        "zh-CN": "专题策展头图",
+        "zh-TW": "專題策展頭圖",
+        "en": "Topic Lead Plate"
+      },
+      "relatedTimelineIds": [
+        "tl-10-song-monochrome"
+      ],
+      "relatedSchoolIds": [
+        "school-fuzhou",
+        "school-yangzhou"
+      ],
+      "relatedTermIds": [
+        "term-curing-chamber",
+        "term-urushiol-laccase"
+      ],
+      "relatedArticleSlugs": [
+        "shadow-room-humidity"
+      ],
+      "credit": {
+        "zh-CN": "本站原有大漆图库收录图版",
+        "zh-TW": "本站原有大漆圖庫收錄圖版",
+        "en": "Existing site lacquer image pack plate"
+      }
+    },
+    {
+      "id": "gal-pack-04",
+      "status": "existing",
+      "assetGroup": "lacquer-pack",
+      "themeId": "theme-raw-urushi-curing",
+      "src": "/images/lacquer-pack/post-tuiguang-luster.webp",
+      "slotId": null,
+      "title": {
+        "zh-CN": "推光镜面：侧光掠过黑漆的温润暗光",
+        "zh-TW": "推光鏡面：側光掠過黑漆的溫潤暗光",
+        "en": "Tuiguang Luster: Grazing Light Across Mirror Black"
+      },
+      "caption": {
+        "zh-CN": "侧光轻轻掠过刚完成推光的黑漆器腹，香槟色柔和光带之下藏着深邃内敛的幽光。",
+        "zh-TW": "側光輕輕掠過剛完成推光的黑漆器腹，香檳色柔和光帶之下藏著深邃內斂的幽光。",
+        "en": "Raking side light skimming a freshly hand-polished black tuiguang curve, revealing warm hidden luster beneath the mirror film."
+      },
+      "aspectRatio": "16:9",
+      "visualType": {
+        "zh-CN": "器物光影特写",
+        "zh-TW": "器物光影特寫",
+        "en": "Optical Surface Study"
+      },
+      "relatedTimelineIds": [
+        "tl-19-qing-pingyao-tianshui"
+      ],
+      "relatedSchoolIds": [
+        "school-pingyao",
+        "school-fuzhou"
+      ],
+      "relatedTermIds": [
+        "term-tuiguang-polishing",
+        "term-tuiguang-lacquer",
+        "term-raking-luster"
+      ],
+      "relatedArticleSlugs": [
+        "tuiguang-luster"
+      ],
+      "credit": {
+        "zh-CN": "本站原有大漆图库收录图版",
+        "zh-TW": "本站原有大漆圖庫收錄圖版",
+        "en": "Existing site lacquer image pack plate"
+      }
+    },
+    {
+      "id": "gal-pack-05",
+      "status": "existing",
+      "assetGroup": "lacquer-pack",
+      "themeId": "theme-raw-urushi-curing",
+      "src": "/images/lacquer-pack/topic-luster.webp",
+      "slotId": null,
+      "title": {
+        "zh-CN": "侧光与幽光：黑漆弧线的细窄光束",
+        "zh-TW": "側光與幽光：黑漆弧線的細窄光束",
+        "en": "Raking Light and Hidden Luster: Narrow Beam on Black Curve"
+      },
+      "caption": {
+        "zh-CN": "一道细窄光束掠过镜黑漆面的弧线轮廓，后续计划由第二版实拍光影槽位替换升级。",
+        "zh-TW": "一道細窄光束掠過鏡黑漆面的弧線輪廓，後續計畫由第二版實拍光影槽位替換升級。",
+        "en": "A narrow light beam skimming a black lacquer silhouette, scheduled for visual upgrade in the second-edition expansion."
+      },
+      "aspectRatio": "16:9",
+      "visualType": {
+        "zh-CN": "专题策展头图",
+        "zh-TW": "專題策展頭圖",
+        "en": "Topic Lead Plate"
+      },
+      "relatedTimelineIds": [
+        "tl-10-song-monochrome"
+      ],
+      "relatedSchoolIds": [
+        "school-pingyao"
+      ],
+      "relatedTermIds": [
+        "term-raking-luster",
+        "term-black-lacquer"
+      ],
+      "relatedArticleSlugs": [
+        "tuiguang-luster"
+      ],
+      "credit": {
+        "zh-CN": "本站原有大漆图库收录图版",
+        "zh-TW": "本站原有大漆圖庫收錄圖版",
+        "en": "Existing site lacquer image pack plate"
+      }
+    },
+    {
+      "id": "gal-pack-06",
+      "status": "existing",
+      "assetGroup": "lacquer-pack",
+      "themeId": "theme-substrate-strata",
+      "src": "/images/lacquer-pack/post-wood-core-linen.webp",
+      "slotId": null,
+      "title": {
+        "zh-CN": "旋制木胎与麻布：裱布披灰前的准备",
+        "zh-TW": "旋製木胎與麻布：裱布披灰前的準備",
+        "en": "Turned Wood Core, Ramie Cloth, and Bamboo Spatula"
+      },
+      "caption": {
+        "zh-CN": "浅色旋制木胎碗旁摆着折叠夏布与竹刮刀，展现木胎迈向裱布与批灰工序前的素朴状态。",
+        "zh-TW": "淺色旋製木胎碗旁擺著折疊夏布與竹刮刀，展現木胎邁向裱布與批灰工序前的素樸狀態。",
+        "en": "A lathe-turned wooden bowl beside folded hemp cloth and a bamboo spatula before linen lining and ash grounding."
+      },
+      "aspectRatio": "16:9",
+      "visualType": {
+        "zh-CN": "胎骨工序图版",
+        "zh-TW": "胎骨工序圖版",
+        "en": "Substrate Process Plate"
+      },
+      "relatedTimelineIds": [
+        "tl-04-zeng-hou-yi"
+      ],
+      "relatedSchoolIds": [
+        "school-chu",
+        "school-pingyao"
+      ],
+      "relatedTermIds": [
+        "term-wood-core",
+        "term-linen-lining"
+      ],
+      "relatedArticleSlugs": [
+        "wood-core-linen"
+      ],
+      "credit": {
+        "zh-CN": "本站原有大漆图库收录图版",
+        "zh-TW": "本站原有大漆圖庫收錄圖版",
+        "en": "Existing site lacquer image pack plate"
+      }
+    },
+    {
+      "id": "gal-pack-07",
+      "status": "existing",
+      "assetGroup": "lacquer-pack",
+      "themeId": "theme-substrate-strata",
+      "src": "/images/lacquer-pack/post-dry-lacquer-ramie.webp",
+      "slotId": null,
+      "title": {
+        "zh-CN": "脱胎夹纻断面：麻布与大漆的层叠粘结",
+        "zh-TW": "脫胎夾紵斷面：麻布與大漆的層疊黏結",
+        "en": "Dry-Lacquer Cross-Section: Laminated Ramie and Urushi"
+      },
+      "caption": {
+        "zh-CN": "脱胎夹纻器壁残片断面清晰可见层层苎麻织物与深褐大漆交替凝结而成的轻韧骨架。",
+        "zh-TW": "脫胎夾紵器壁殘片斷面清晰可見層層苧麻織物與深褐大漆交替凝結而成的輕韌骨架。",
+        "en": "A curved dry-lacquer wall cross-section revealing alternating layers of ramie weave bonded solidly with dark urushi."
+      },
+      "aspectRatio": "16:9",
+      "visualType": {
+        "zh-CN": "微距结构实拍",
+        "zh-TW": "微距結構實拍",
+        "en": "Macro Structural Study"
+      },
+      "relatedTimelineIds": [
+        "tl-06-mawangdui",
+        "tl-07-weijin-dry-lacquer",
+        "tl-18-qing-fuzhou-tuotai"
+      ],
+      "relatedSchoolIds": [
+        "school-fuzhou",
+        "school-chu"
+      ],
+      "relatedTermIds": [
+        "term-dry-lacquer-tuotai",
+        "term-linen-lining"
+      ],
+      "relatedArticleSlugs": [
+        "dry-lacquer-ramie"
+      ],
+      "credit": {
+        "zh-CN": "本站原有大漆图库收录图版",
+        "zh-TW": "本站原有大漆圖庫收錄圖版",
+        "en": "Existing site lacquer image pack plate"
+      }
+    },
+    {
+      "id": "gal-pack-08",
+      "status": "existing",
+      "assetGroup": "lacquer-pack",
+      "themeId": "theme-substrate-strata",
+      "src": "/images/lacquer-pack/post-tile-ash-antler.webp",
+      "slotId": null,
+      "title": {
+        "zh-CN": "三碟瓦灰与鹿角霜：由粗到细的灰地阶梯",
+        "zh-TW": "三碟瓦灰與鹿角霜：由粗到細的灰地階梯",
+        "en": "Graded Tile Ash and White Antler Powder"
+      },
+      "caption": {
+        "zh-CN": "三碟由粗到细过筛的瓦灰与洁白鹿角霜并列，前方置漆刮刀，直观呈现传统灰地骨料级配。",
+        "zh-TW": "三碟由粗到細過篩的瓦灰與潔白鹿角霜並列，前方置漆刮刀，直觀呈現傳統灰地骨料級配。",
+        "en": "Three dishes graded from coarse grey tile ash to fine white antler powder beside a grounding spatula."
+      },
+      "aspectRatio": "16:9",
+      "visualType": {
+        "zh-CN": "原料静物图版",
+        "zh-TW": "原料靜物圖版",
+        "en": "Material Still-Life Plate"
+      },
+      "relatedTimelineIds": [
+        "tl-14-ming-xiushilu"
+      ],
+      "relatedSchoolIds": [
+        "school-huizhou",
+        "school-beijing"
+      ],
+      "relatedTermIds": [
+        "term-tile-ash",
+        "term-antler-powder",
+        "term-ash-grounding"
+      ],
+      "relatedArticleSlugs": [
+        "tile-ash-antler"
+      ],
+      "credit": {
+        "zh-CN": "本站原有大漆图库收录图版",
+        "zh-TW": "本站原有大漆圖庫收錄圖版",
+        "en": "Existing site lacquer image pack plate"
+      }
+    },
+    {
+      "id": "gal-pack-09",
+      "status": "existing",
+      "assetGroup": "lacquer-pack",
+      "themeId": "theme-substrate-strata",
+      "src": "/images/lacquer-pack/illus-strata-anatomy.webp",
+      "slotId": null,
+      "title": {
+        "zh-CN": "漆层剖面概念示意：从木胎到推光面漆",
+        "zh-TW": "漆層剖面概念示意：從木胎到推光面漆",
+        "en": "Lacquer Strata Schematic: From Wood Core to Mirror Finish"
+      },
+      "caption": {
+        "zh-CN": "阶梯状剖面概念示意图，自下而上分解木胎、麻布、灰地、底漆、朱漆与镜黑面层的层级逻辑。",
+        "zh-TW": "階梯狀剖面概念示意圖，自下而上分解木胎、麻布、灰地、底漆、朱漆與鏡黑面層的層級邏輯。",
+        "en": "Conceptual stepped cross-section illustrating wood core, ramie cloth, ash ground, primer, cinnabar, and polished black topcoat."
+      },
+      "aspectRatio": "16:9",
+      "visualType": {
+        "zh-CN": "工艺剖面示意插图",
+        "zh-TW": "工藝剖面示意插圖",
+        "en": "Process Schematic Illustration"
+      },
+      "relatedTimelineIds": [
+        "tl-14-ming-xiushilu"
+      ],
+      "relatedSchoolIds": [
+        "school-fuzhou",
+        "school-pingyao"
+      ],
+      "relatedTermIds": [
+        "term-wood-core",
+        "term-linen-lining",
+        "term-ash-grounding",
+        "term-lacquer-primer"
+      ],
+      "relatedArticleSlugs": [
+        "tile-ash-antler",
+        "wood-core-linen"
+      ],
+      "credit": {
+        "zh-CN": "本站原有大漆图库收录插图",
+        "zh-TW": "本站原有大漆圖庫收錄插圖",
+        "en": "Existing site lacquer image pack illustration"
+      }
+    },
+    {
+      "id": "gal-pack-10",
+      "status": "existing",
+      "assetGroup": "lacquer-pack",
+      "themeId": "theme-substrate-strata",
+      "src": "/images/lacquer-pack/topic-layers.webp",
+      "slotId": null,
+      "title": {
+        "zh-CN": "层叠与显影：六段工序样板",
+        "zh-TW": "層疊與顯影：六段工序樣板",
+        "en": "Layers and Emergence: Six-Stage Process Sample Board"
+      },
+      "caption": {
+        "zh-CN": "长条样板依次呈现素木、裱布、瓦灰、黑糙漆、朱漆与推光黑漆六道阶段性工序面貌。",
+        "zh-TW": "長條樣板依次呈現素木、裱布、瓦灰、黑糙漆、朱漆與推光黑漆六道階段性工序面貌。",
+        "en": "A graduated workshop sample board displaying raw wood, linen, ash ground, primer, cinnabar, and hand-polished black."
+      },
+      "aspectRatio": "16:9",
+      "visualType": {
+        "zh-CN": "专题策展头图",
+        "zh-TW": "專題策展頭圖",
+        "en": "Topic Lead Plate"
+      },
+      "relatedTimelineIds": [
+        "tl-14-ming-xiushilu"
+      ],
+      "relatedSchoolIds": [
+        "school-fuzhou",
+        "school-chengdu"
+      ],
+      "relatedTermIds": [
+        "term-ash-grounding",
+        "term-lacquer-primer",
+        "term-tuiguang-polishing"
+      ],
+      "relatedArticleSlugs": [
+        "tile-ash-antler"
+      ],
+      "credit": {
+        "zh-CN": "本站原有大漆图库收录图版",
+        "zh-TW": "本站原有大漆圖庫收錄圖版",
+        "en": "Existing site lacquer image pack plate"
+      }
+    },
+    {
+      "id": "gal-pack-11",
+      "status": "existing",
+      "assetGroup": "lacquer-pack",
+      "themeId": "theme-carving-marbled",
+      "src": "/images/lacquer-pack/post-cinnabar-hundred-coats.webp",
+      "slotId": null,
+      "title": {
+        "zh-CN": "剔红牡丹圆盒：百层朱漆的浮雕层次",
+        "zh-TW": "剔紅牡丹圓盒：百層朱漆的浮雕層次",
+        "en": "Carved Cinnabar Peony Box: Relief in a Hundred Coats"
+      },
+      "caption": {
+        "zh-CN": "剔红牡丹圆盒局部特写，厚重朱漆层经精细雕琢后呈现出丰润立体的花瓣与卷草转折。",
+        "zh-TW": "剔紅牡丹圓盒局部特寫，厚重朱漆層經精細雕琢後呈現出豐潤立體的花瓣與捲草轉折。",
+        "en": "Close view of a carved cinnabar peony box showing lush sculpted petals and scrollwork cut into deep red lacquer."
+      },
+      "aspectRatio": "16:9",
+      "visualType": {
+        "zh-CN": "器物局部微距",
+        "zh-TW": "器物局部微距",
+        "en": "Vessel Macro Detail"
+      },
+      "relatedTimelineIds": [
+        "tl-12-yuan-zhang-yang",
+        "tl-13-ming-guoyuanchang",
+        "tl-17-qing-zaobanchu-yangzhou"
+      ],
+      "relatedSchoolIds": [
+        "school-beijing",
+        "school-yangzhou"
+      ],
+      "relatedTermIds": [
+        "term-tihong-cinnabar",
+        "term-cinnabar-lacquer"
+      ],
+      "relatedArticleSlugs": [
+        "cinnabar-hundred-coats"
+      ],
+      "credit": {
+        "zh-CN": "本站原有大漆图库收录图版",
+        "zh-TW": "本站原有大漆圖庫收錄圖版",
+        "en": "Existing site lacquer image pack plate"
+      }
+    },
+    {
+      "id": "gal-pack-12",
+      "status": "existing",
+      "assetGroup": "lacquer-pack",
+      "themeId": "theme-carving-marbled",
+      "src": "/images/lacquer-pack/illus-carving-blade.webp",
+      "slotId": null,
+      "title": {
+        "zh-CN": "雕漆弯刃刀与朱漆卷屑",
+        "zh-TW": "雕漆彎刃刀與朱漆捲屑",
+        "en": "Curved Carving Blade and Cinnabar Shavings"
+      },
+      "caption": {
+        "zh-CN": "木柄弯刃雕刀静置于朱漆卷屑与雕花漆块之旁，定格以刀代笔剔刻浮雕的工坊瞬间。",
+        "zh-TW": "木柄彎刃雕刀靜置於朱漆捲屑與雕花漆塊之旁，定格以刀代筆剔刻浮雕的工坊瞬間。",
+        "en": "A wooden-handled curved carving knife resting beside curled cinnabar shavings and a sculpted red lacquer block."
+      },
+      "aspectRatio": "16:9",
+      "visualType": {
+        "zh-CN": "工具与工艺插图",
+        "zh-TW": "工具與工藝插圖",
+        "en": "Tool and Craft Illustration"
+      },
+      "relatedTimelineIds": [
+        "tl-13-ming-guoyuanchang"
+      ],
+      "relatedSchoolIds": [
+        "school-beijing"
+      ],
+      "relatedTermIds": [
+        "term-tihong-cinnabar",
+        "term-tihei-black",
+        "term-ticai-polychrome"
+      ],
+      "relatedArticleSlugs": [
+        "cinnabar-hundred-coats"
+      ],
+      "credit": {
+        "zh-CN": "本站原有大漆图库收录插图",
+        "zh-TW": "本站原有大漆圖庫收錄插圖",
+        "en": "Existing site lacquer image pack illustration"
+      }
+    },
+    {
+      "id": "gal-pack-13",
+      "status": "existing",
+      "assetGroup": "lacquer-pack",
+      "themeId": "theme-carving-marbled",
+      "src": "/images/lacquer-pack/post-tixi-cloud-strata.webp",
+      "slotId": null,
+      "title": {
+        "zh-CN": "剔犀云纹局部：斜切面中的乌间朱线",
+        "zh-TW": "剔犀雲紋局部：斜切面中的烏間朱線",
+        "en": "Tixi Cloud Strata: Alternating Black and Cinnabar Bevels"
+      },
+      "caption": {
+        "zh-CN": "剔犀如意云纹近景，斜刃深剔后的坡面上清晰排布着红黑交替的平行色层线条。",
+        "zh-TW": "剔犀如意雲紋近景，斜刃深剔後的坡面上清晰排布著紅黑交替的平行色層線條。",
+        "en": "Macro view of tixi cloud scrolls showing crisp red and black strata aligned along deeply beveled cuts."
+      },
+      "aspectRatio": "16:9",
+      "visualType": {
+        "zh-CN": "器物局部微距",
+        "zh-TW": "器物局部微距",
+        "en": "Vessel Macro Detail"
+      },
+      "relatedTimelineIds": [
+        "tl-09-tang-carved-origins",
+        "tl-11-song-tixi-qiangjin",
+        "tl-12-yuan-zhang-yang"
+      ],
+      "relatedSchoolIds": [
+        "school-beijing",
+        "school-huizhou"
+      ],
+      "relatedTermIds": [
+        "term-tixi-guri",
+        "term-tihei-black"
+      ],
+      "relatedArticleSlugs": [
+        "tixi-cloud-strata"
+      ],
+      "credit": {
+        "zh-CN": "本站原有大漆图库收录图版",
+        "zh-TW": "本站原有大漆圖庫收錄圖版",
+        "en": "Existing site lacquer image pack plate"
+      }
+    },
+    {
+      "id": "gal-pack-14",
+      "status": "existing",
+      "assetGroup": "lacquer-pack",
+      "themeId": "theme-carving-marbled",
+      "src": "/images/lacquer-pack/post-xipi-marbled-lacquer.webp",
+      "slotId": null,
+      "title": {
+        "zh-CN": "变涂斑纹漆罐：红黄黑交融的流动色彩",
+        "zh-TW": "變塗斑紋漆罐：紅黃黑交融的流動色彩",
+        "en": "Marbled Lacquer Jar: Flowing Red, Ochre, and Black"
+      },
+      "caption": {
+        "zh-CN": "呈现红、黄、黑多色流动变涂氛围的漆罐图版，后续将结合第二版真实犀皮微距槽位互补展示。",
+        "zh-TW": "呈現紅、黃、黑多色流動變塗氛圍的漆罐圖版，後續將結合第二版真實犀皮微距槽位互補展示。",
+        "en": "Atmosphere plate showing swirling red, yellow, and black mottled lacquer, paired with a planned macro xipi study."
+      },
+      "aspectRatio": "16:9",
+      "visualType": {
+        "zh-CN": "氛围展示图版",
+        "zh-TW": "氛圍展示圖版",
+        "en": "Atmospheric Study Plate"
+      },
+      "relatedTimelineIds": [
+        "tl-14-ming-xiushilu"
+      ],
+      "relatedSchoolIds": [
+        "school-huizhou"
+      ],
+      "relatedTermIds": [
+        "term-xipi-marbled"
+      ],
+      "relatedArticleSlugs": [
+        "xipi-marbled-lacquer"
+      ],
+      "credit": {
+        "zh-CN": "本站原有大漆图库收录图版",
+        "zh-TW": "本站原有大漆圖庫收錄圖版",
+        "en": "Existing site lacquer image pack plate"
+      }
+    },
+    {
+      "id": "gal-pack-15",
+      "status": "existing",
+      "assetGroup": "lacquer-pack",
+      "themeId": "theme-carving-marbled",
+      "src": "/images/lacquer-pack/illus-xipi-bumps.webp",
+      "slotId": null,
+      "title": {
+        "zh-CN": "多色漆层打捻肌理局部",
+        "zh-TW": "多色漆層打捻肌理局部",
+        "en": "Textured Polychrome Lacquer Surface Detail"
+      },
+      "caption": {
+        "zh-CN": "黑、朱红与土黄斑块起伏交错的局部肌理示意，待第二版真实犀皮磨显微距图增补后作辅助对照。",
+        "zh-TW": "黑、朱紅與土黃斑塊起伏交錯的局部肌理示意，待第二版真實犀皮磨顯微距圖增補後作輔助對照。",
+        "en": "Textured study of uneven black, red, and ochre lacquer relief, serving as secondary reference alongside the planned xipi macro."
+      },
+      "aspectRatio": "16:9",
+      "visualType": {
+        "zh-CN": "局部肌理插图",
+        "zh-TW": "局部肌理插圖",
+        "en": "Surface Texture Illustration"
+      },
+      "relatedTimelineIds": [
+        "tl-14-ming-xiushilu"
+      ],
+      "relatedSchoolIds": [
+        "school-huizhou"
+      ],
+      "relatedTermIds": [
+        "term-xipi-marbled"
+      ],
+      "relatedArticleSlugs": [
+        "xipi-marbled-lacquer"
+      ],
+      "credit": {
+        "zh-CN": "本站原有大漆图库收录插图",
+        "zh-TW": "本站原有大漆圖庫收錄插圖",
+        "en": "Existing site lacquer image pack illustration"
+      }
+    },
+    {
+      "id": "gal-pack-16",
+      "status": "existing",
+      "assetGroup": "lacquer-pack",
+      "themeId": "theme-inlay-gold",
+      "src": "/images/lacquer-pack/post-pingtuo-gold-glaze.webp",
+      "slotId": null,
+      "title": {
+        "zh-CN": "金银平脱团花盘：琥珀漆地上的平贴金华",
+        "zh-TW": "金銀平脫團花盤：琥珀漆地上的平貼金華",
+        "en": "Gold Pingtuo Dish: Flush Floral Foils in Amber Lacquer"
+      },
+      "caption": {
+        "zh-CN": "温润琥珀色漆盘局部，剪刻精细的金箔花团与卷草平嵌其上，呼应盛唐平脱工艺神韵。",
+        "zh-TW": "溫潤琥珀色漆盤局部，剪刻精細的金箔花團與捲草平嵌其上，呼應盛唐平脫工藝神韻。",
+        "en": "Close crop of a warm amber lacquer plate inlaid flush with cut gold floral medallions and scrolls."
+      },
+      "aspectRatio": "16:9",
+      "visualType": {
+        "zh-CN": "器物局部微距",
+        "zh-TW": "器物局部微距",
+        "en": "Vessel Macro Detail"
+      },
+      "relatedTimelineIds": [
+        "tl-08-tang-pingtuo"
+      ],
+      "relatedSchoolIds": [
+        "school-yangzhou",
+        "school-chengdu"
+      ],
+      "relatedTermIds": [
+        "term-pingtuo-metal-inlay",
+        "term-zhaoming-glazing"
+      ],
+      "relatedArticleSlugs": [
+        "pingtuo-gold-glaze"
+      ],
+      "credit": {
+        "zh-CN": "本站原有大漆图库收录图版",
+        "zh-TW": "本站原有大漆圖庫收錄圖版",
+        "en": "Existing site lacquer image pack plate"
+      }
+    },
+    {
+      "id": "gal-pack-17",
+      "status": "existing",
+      "assetGroup": "lacquer-pack",
+      "themeId": "theme-inlay-gold",
+      "src": "/images/lacquer-pack/post-qiangjin-incised-gold.webp",
+      "slotId": null,
+      "title": {
+        "zh-CN": "黑漆戗金方盒：暗底游丝金线",
+        "zh-TW": "黑漆戧金方盒：暗底游絲金線",
+        "en": "Black Qiangjin Box Lid: Hair-Fine Incised Gold"
+      },
+      "caption": {
+        "zh-CN": "深沉黑漆方盒盖面上刻出纤细流畅的花枝阴线并填入纯金，在低光下闪烁清雅微芒。",
+        "zh-TW": "深沉黑漆方盒蓋面上刻出纖細流暢的花枝陰線並填入純金，在低光下閃爍清雅微芒。",
+        "en": "A dark black lacquer box lid traced with delicate gold-filled floral engravings gleaming softly in low light."
+      },
+      "aspectRatio": "16:9",
+      "visualType": {
+        "zh-CN": "器物局部微距",
+        "zh-TW": "器物局部微距",
+        "en": "Vessel Macro Detail"
+      },
+      "relatedTimelineIds": [
+        "tl-11-song-tixi-qiangjin",
+        "tl-15-ming-tianqi-baibaoqian"
+      ],
+      "relatedSchoolIds": [
+        "school-chengdu",
+        "school-tianshui"
+      ],
+      "relatedTermIds": [
+        "term-qiangjin-incised-gold",
+        "term-tianqi-filled-in"
+      ],
+      "relatedArticleSlugs": [
+        "qiangjin-incised-gold"
+      ],
+      "credit": {
+        "zh-CN": "本站原有大漆图库收录图版",
+        "zh-TW": "本站原有大漆圖庫收錄圖版",
+        "en": "Existing site lacquer image pack plate"
+      }
+    },
+    {
+      "id": "gal-pack-18",
+      "status": "existing",
+      "assetGroup": "lacquer-pack",
+      "themeId": "theme-inlay-gold",
+      "src": "/images/lacquer-pack/illus-gold-leaf-brush.webp",
+      "slotId": null,
+      "title": {
+        "zh-CN": "金箔碎片与描金细笔",
+        "zh-TW": "金箔碎片與描金細筆",
+        "en": "Gold Leaf Flakes and Gilding Brush"
+      },
+      "caption": {
+        "zh-CN": "黑色台面上散落着极薄金箔片，一支金箍毛笔轻触箔片，呈现戗金、平脱与描金的备料时刻。",
+        "zh-TW": "黑色檯面上散落著極薄金箔片，一支金箍毛筆輕觸箔片，呈現戧金、平脫與描金的備料時刻。",
+        "en": "Scattered gold leaf fragments on a dark bench touched by a fine gilding brush for qiangjin, pingtuo, and miaojin work."
+      },
+      "aspectRatio": "16:9",
+      "visualType": {
+        "zh-CN": "工具与工艺插图",
+        "zh-TW": "工具與工藝插圖",
+        "en": "Tool and Craft Illustration"
+      },
+      "relatedTimelineIds": [
+        "tl-08-tang-pingtuo",
+        "tl-11-song-tixi-qiangjin"
+      ],
+      "relatedSchoolIds": [
+        "school-pingyao",
+        "school-chengdu"
+      ],
+      "relatedTermIds": [
+        "term-miaojin-gold-painting",
+        "term-qiangjin-incised-gold",
+        "term-pingtuo-metal-inlay"
+      ],
+      "relatedArticleSlugs": [
+        "pingtuo-gold-glaze",
+        "qiangjin-incised-gold"
+      ],
+      "credit": {
+        "zh-CN": "本站原有大漆图库收录插图",
+        "zh-TW": "本站原有大漆圖庫收錄插圖",
+        "en": "Existing site lacquer image pack illustration"
+      }
+    },
+    {
+      "id": "gal-pack-19",
+      "status": "existing",
+      "assetGroup": "lacquer-pack",
+      "themeId": "theme-inlay-gold",
+      "src": "/images/lacquer-pack/illus-shell-flakes.webp",
+      "slotId": null,
+      "title": {
+        "zh-CN": "鲍鱼贝与螺钿薄片备料",
+        "zh-TW": "鮑魚貝與螺鈿薄片備料",
+        "en": "Abalone Shells, Thin Nacre Flakes, and Tweezers"
+      },
+      "caption": {
+        "zh-CN": "黑布上陈列着两片虹彩鲍鱼贝壳、切分后的彩色薄螺钿碎片与精巧镊子。",
+        "zh-TW": "黑布上陳列著兩片虹彩鮑魚貝殼、切分後的彩色薄螺鈿碎片與精巧鑷子。",
+        "en": "Two iridescent abalone shells beside sorted thin mother-of-pearl flakes and fine tweezers on black cloth."
+      },
+      "aspectRatio": "16:9",
+      "visualType": {
+        "zh-CN": "原料静物插图",
+        "zh-TW": "原料靜物插圖",
+        "en": "Material Still-Life Illustration"
+      },
+      "relatedTimelineIds": [
+        "tl-03-shang-zhou",
+        "tl-16-jiang-qianli-dianluo"
+      ],
+      "relatedSchoolIds": [
+        "school-yangzhou",
+        "school-huizhou"
+      ],
+      "relatedTermIds": [
+        "term-luodian-mother-of-pearl",
+        "term-dianluo-thin-shell"
+      ],
+      "relatedArticleSlugs": [
+        "thin-mother-of-pearl"
+      ],
+      "credit": {
+        "zh-CN": "本站原有大漆图库收录插图",
+        "zh-TW": "本站原有大漆圖庫收錄插圖",
+        "en": "Existing site lacquer image pack illustration"
+      }
+    },
+    {
+      "id": "gal-pack-20",
+      "status": "existing",
+      "assetGroup": "lacquer-pack",
+      "themeId": "theme-inlay-gold",
+      "src": "/images/lacquer-pack/post-thin-mother-of-pearl.webp",
+      "slotId": null,
+      "title": {
+        "zh-CN": "螺钿花枝光彩意象",
+        "zh-TW": "螺鈿花枝光彩意象",
+        "en": "Iridescent Mother-of-Pearl Blossom Study"
+      },
+      "caption": {
+        "zh-CN": "暗色背景中展现螺钿贝片青紫珠光意象的旧版图版，后续计划由第二版平齐黑漆盒盖点螺槽位替换。",
+        "zh-TW": "暗色背景中展現螺鈿貝片青紫珠光意象的舊版圖版，後續計畫由第二版平齊黑漆盒蓋點螺槽位替換。",
+        "en": "Existing atmospheric study of iridescent shell blossoms, slated for replacement by a flush black-lacquer dianluo box lid in the second edition."
+      },
+      "aspectRatio": "16:9",
+      "visualType": {
+        "zh-CN": "氛围展示图版",
+        "zh-TW": "氛圍展示圖版",
+        "en": "Atmospheric Study Plate"
+      },
+      "relatedTimelineIds": [
+        "tl-16-jiang-qianli-dianluo"
+      ],
+      "relatedSchoolIds": [
+        "school-yangzhou"
+      ],
+      "relatedTermIds": [
+        "term-dianluo-thin-shell",
+        "term-luodian-mother-of-pearl"
+      ],
+      "relatedArticleSlugs": [
+        "thin-mother-of-pearl"
+      ],
+      "credit": {
+        "zh-CN": "本站原有大漆图库收录图版",
+        "zh-TW": "本站原有大漆圖庫收錄圖版",
+        "en": "Existing site lacquer image pack plate"
+      }
+    },
+    {
+      "id": "gal-pack-21",
+      "status": "existing",
+      "assetGroup": "lacquer-pack",
+      "themeId": "theme-schools-patina",
+      "src": "/images/lacquer-pack/post-song-monochrome-rim.webp",
+      "slotId": null,
+      "title": {
+        "zh-CN": "宋式一色黑漆花口盘",
+        "zh-TW": "宋式一色黑漆花口盤",
+        "en": "Song-Style Monochrome Lobed Black Lacquer Dish"
+      },
+      "caption": {
+        "zh-CN": "深灰静谧背景中置放于石座上的黑色葵口素漆盘，不施雕画而以花瓣口沿轮廓取胜。",
+        "zh-TW": "深灰靜謐背景中置放於石座上的黑色葵口素漆盤，不施雕畫而以花瓣口沿輪廓取勝。",
+        "en": "A minimalist lobed black lacquer dish resting on dark stone, celebrating Song dynasty silhouette without ornament."
+      },
+      "aspectRatio": "16:9",
+      "visualType": {
+        "zh-CN": "器物静物图版",
+        "zh-TW": "器物靜物圖版",
+        "en": "Vessel Still-Life Plate"
+      },
+      "relatedTimelineIds": [
+        "tl-10-song-monochrome"
+      ],
+      "relatedSchoolIds": [
+        "school-fuzhou",
+        "school-huizhou"
+      ],
+      "relatedTermIds": [
+        "term-monochrome-lacquer",
+        "term-black-lacquer",
+        "term-warm-tactility"
+      ],
+      "relatedArticleSlugs": [
+        "song-monochrome-rim"
+      ],
+      "credit": {
+        "zh-CN": "本站原有大漆图库收录图版",
+        "zh-TW": "本站原有大漆圖庫收錄圖版",
+        "en": "Existing site lacquer image pack plate"
+      }
+    },
+    {
+      "id": "gal-pack-22",
+      "status": "existing",
+      "assetGroup": "lacquer-pack",
+      "themeId": "theme-schools-patina",
+      "src": "/images/lacquer-pack/illus-aged-patina.webp",
+      "slotId": null,
+      "title": {
+        "zh-CN": "老漆器沿包浆与磨露朱层",
+        "zh-TW": "老漆器沿包漿與磨露朱層",
+        "en": "Aged Lacquer Rim: Patina and Exposed Cinnabar Undercoat"
+      },
+      "caption": {
+        "zh-CN": "褐色古漆器沿弧面近景，岁月摩挲留下的细微划痕与底层隐现的朱红漆层构成沉静包浆。",
+        "zh-TW": "褐色古漆器沿弧面近景，歲月摩挲留下的細微劃痕與底層隱現的朱紅漆層構成沉靜包漿。",
+        "en": "Close study of a worn brown-black lacquer rim where gentle abrasion reveals a whisper of cinnabar beneath aged patina."
+      },
+      "aspectRatio": "16:9",
+      "visualType": {
+        "zh-CN": "器物局部微距",
+        "zh-TW": "器物局部微距",
+        "en": "Vessel Macro Detail"
+      },
+      "relatedTimelineIds": [
+        "tl-10-song-monochrome"
+      ],
+      "relatedSchoolIds": [
+        "school-huizhou",
+        "school-beijing"
+      ],
+      "relatedTermIds": [
+        "term-patina-baojiang",
+        "term-warm-tactility"
+      ],
+      "relatedArticleSlugs": [
+        "craquelure-time-scale",
+        "song-monochrome-rim"
+      ],
+      "credit": {
+        "zh-CN": "本站原有大漆图库收录插图",
+        "zh-TW": "本站原有大漆圖庫收錄插圖",
+        "en": "Existing site lacquer image pack illustration"
+      }
+    },
+    {
+      "id": "gal-pack-23",
+      "status": "existing",
+      "assetGroup": "lacquer-pack",
+      "themeId": "theme-schools-patina",
+      "src": "/images/lacquer-pack/post-craquelure-time-scale.webp",
+      "slotId": null,
+      "title": {
+        "zh-CN": "时间裂纹意象：漆面岁月肌理",
+        "zh-TW": "時間裂紋意象：漆面歲月肌理",
+        "en": "Time-Scale Craquelure Concept Study"
+      },
+      "caption": {
+        "zh-CN": "表现岁月裂纹尺度的旧版概念图版，后续计划由第二版老漆蛇腹断与冰裂断微距槽位替换升级。",
+        "zh-TW": "表現歲月裂紋尺度的舊版概念圖版，後續計畫由第二版老漆蛇腹斷與冰裂斷微距槽位替換升級。",
+        "en": "Existing conceptual crackle study slated for replacement by an authentic antique snake-belly and ice-crackle macro in the second edition."
+      },
+      "aspectRatio": "16:9",
+      "visualType": {
+        "zh-CN": "概念纹理图版",
+        "zh-TW": "概念紋理圖版",
+        "en": "Conceptual Texture Plate"
+      },
+      "relatedTimelineIds": [
+        "tl-10-song-monochrome"
+      ],
+      "relatedSchoolIds": [
+        "school-huizhou"
+      ],
+      "relatedTermIds": [
+        "term-craquelure-duanwen",
+        "term-patina-baojiang"
+      ],
+      "relatedArticleSlugs": [
+        "craquelure-time-scale"
+      ],
+      "credit": {
+        "zh-CN": "本站原有大漆图库收录图版",
+        "zh-TW": "本站原有大漆圖庫收錄圖版",
+        "en": "Existing site lacquer image pack plate"
+      }
+    },
+    {
+      "id": "gal-pack-24",
+      "status": "existing",
+      "assetGroup": "lacquer-pack",
+      "themeId": "theme-masters-living",
+      "src": "/images/lacquer-pack/illus-charcoal-polishing.webp",
+      "slotId": null,
+      "title": {
+        "zh-CN": "细炭水磨：湿石面上的磨炭与水珠",
+        "zh-TW": "細炭水磨：濕石面上的磨炭與水珠",
+        "en": "Wet Charcoal Polishing Block on Dark Stone"
+      },
+      "caption": {
+        "zh-CN": "微湿黑石台面上的方形深灰磨块与细粉水珠，展现漆面推光前反复水磨整平的静心功夫。",
+        "zh-TW": "微濕黑石檯面上的方形深灰磨塊與細粉水珠，展現漆面推光前反覆水磨整平的靜心功夫。",
+        "en": "A square polishing block resting on wet black stone surrounded by water droplets and fine slurry before final burnishing."
+      },
+      "aspectRatio": "16:9",
+      "visualType": {
+        "zh-CN": "工具与工艺插图",
+        "zh-TW": "工具與工藝插圖",
+        "en": "Tool and Craft Illustration"
+      },
+      "relatedTimelineIds": [
+        "tl-19-qing-pingyao-tianshui"
+      ],
+      "relatedSchoolIds": [
+        "school-pingyao",
+        "school-fuzhou"
+      ],
+      "relatedTermIds": [
+        "term-charcoal-polishing",
+        "term-tuiguang-polishing"
+      ],
+      "relatedArticleSlugs": [
+        "tuiguang-luster"
+      ],
+      "credit": {
+        "zh-CN": "本站原有大漆图库收录插图",
+        "zh-TW": "本站原有大漆圖庫收錄插圖",
+        "en": "Existing site lacquer image pack illustration"
+      }
+    },
+    {
+      "id": "gal-pack-25",
+      "status": "existing",
+      "assetGroup": "lacquer-pack",
+      "themeId": "theme-masters-living",
+      "src": "/images/lacquer-pack/illus-lacquer-tools.webp",
+      "slotId": null,
+      "title": {
+        "zh-CN": "漆工传统工具俯拍总览",
+        "zh-TW": "漆工傳統工具俯拍總覽",
+        "en": "Flat-Lay Overview of Traditional Lacquer Tools"
+      },
+      "caption": {
+        "zh-CN": "深色木桌俯拍平铺的漆刷、竹刀、刮板与磨石，勾勒出传统大漆作坊的手工器用谱系。",
+        "zh-TW": "深色木桌俯拍平鋪的漆刷、竹刀、刮板與磨石，勾勒出傳統大漆作坊的手工器用譜系。",
+        "en": "Overhead arrangement of lacquer brushes, bamboo knives, spatulas, and whetstones laid out on dark timber."
+      },
+      "aspectRatio": "16:9",
+      "visualType": {
+        "zh-CN": "工具总览插图",
+        "zh-TW": "工具總覽插圖",
+        "en": "Workshop Tools Overview"
+      },
+      "relatedTimelineIds": [
+        "tl-14-ming-xiushilu"
+      ],
+      "relatedSchoolIds": [
+        "school-fuzhou",
+        "school-chengdu",
+        "school-pingyao"
+      ],
+      "relatedTermIds": [
+        "term-ash-grounding",
+        "term-charcoal-polishing"
+      ],
+      "relatedArticleSlugs": [
+        "wood-core-linen",
+        "tapping-laccase"
+      ],
+      "credit": {
+        "zh-CN": "本站原有大漆图库收录插图",
+        "zh-TW": "本站原有大漆圖庫收錄插圖",
+        "en": "Existing site lacquer image pack illustration"
+      }
+    },
+    {
+      "id": "gal-pack-26",
+      "status": "existing",
+      "assetGroup": "lacquer-pack",
+      "themeId": "theme-masters-living",
+      "src": "/images/lacquer-pack/illus-studio-light.webp",
+      "slotId": null,
+      "title": {
+        "zh-CN": "侧光工坊一角：木架漆碗与工作台",
+        "zh-TW": "側光工坊一角：木架漆碗與工作檯",
+        "en": "Side-Lit Lacquer Workshop Corner"
+      },
+      "caption": {
+        "zh-CN": "窗光斜入静谧的漆艺工作室，左侧木架陈列着朱黑漆碗碟，右侧可见工作台与画笔。",
+        "zh-TW": "窗光斜入靜謐的漆藝工作室，左側木架陳列著朱黑漆碗碟，右側可見工作檯與畫筆。",
+        "en": "Raking window light entering a quiet lacquer studio lined with black and cinnabar bowls beside a workbench."
+      },
+      "aspectRatio": "16:9",
+      "visualType": {
+        "zh-CN": "工坊空间插图",
+        "zh-TW": "工坊空間插圖",
+        "en": "Studio Interior Illustration"
+      },
+      "relatedTimelineIds": [
+        "tl-20-contemporary-revival"
+      ],
+      "relatedSchoolIds": [
+        "school-fuzhou",
+        "school-huizhou"
+      ],
+      "relatedTermIds": [
+        "term-curing-chamber",
+        "term-raking-luster"
+      ],
+      "relatedArticleSlugs": [
+        "shadow-room-humidity",
+        "urushi-daily-vessel"
+      ],
+      "credit": {
+        "zh-CN": "本站原有大漆图库收录插图",
+        "zh-TW": "本站原有大漆圖庫收錄插圖",
+        "en": "Existing site lacquer image pack illustration"
+      }
+    },
+    {
+      "id": "gal-pack-27",
+      "status": "existing",
+      "assetGroup": "lacquer-pack",
+      "themeId": "theme-masters-living",
+      "src": "/images/lacquer-pack/post-urushi-daily-vessel.webp",
+      "slotId": null,
+      "title": {
+        "zh-CN": "日常漆器：窗光下的黑漆茶盘与漆杯",
+        "zh-TW": "日常漆器：窗光下的黑漆茶盤與漆杯",
+        "en": "Daily Urushi Vessel: Black Lacquer Tray and Cup by Window Light"
+      },
+      "caption": {
+        "zh-CN": "暗色室内一隅，黑色长方漆盘上静置一只黑漆杯，呈现大漆走出展柜、回归日常器用的温润之境。",
+        "zh-TW": "暗色室內一隅，黑色長方漆盤上靜置一隻黑漆杯，呈現大漆走出展櫃、回歸日常器用的溫潤之境。",
+        "en": "A rectangular black lacquer tray and cup bathed in quiet interior window light, returning urushi to everyday ritual."
+      },
+      "aspectRatio": "16:9",
+      "visualType": {
+        "zh-CN": "当代器用静物",
+        "zh-TW": "當代器用靜物",
+        "en": "Contemporary Vessel Still Life"
+      },
+      "relatedTimelineIds": [
+        "tl-20-contemporary-revival"
+      ],
+      "relatedSchoolIds": [
+        "school-fuzhou",
+        "school-pingyao"
+      ],
+      "relatedTermIds": [
+        "term-warm-tactility",
+        "term-kaiqing-wiping",
+        "term-monochrome-lacquer"
+      ],
+      "relatedArticleSlugs": [
+        "urushi-daily-vessel"
+      ],
+      "credit": {
+        "zh-CN": "本站原有大漆图库收录图版",
+        "zh-TW": "本站原有大漆圖庫收錄圖版",
+        "en": "Existing site lacquer image pack plate"
+      }
+    },
+    {
+      "id": "gal-base-01",
+      "status": "existing",
+      "assetGroup": "base-plates",
+      "themeId": "theme-raw-urushi-curing",
+      "src": "/images/cover-hero.webp",
+      "slotId": null,
+      "title": {
+        "zh-CN": "首页主视觉：侧光下的大漆幽光",
+        "zh-TW": "首頁主視覺：側光下的大漆幽光",
+        "en": "Site Cover Hero: Grazing Light on Urushi"
+      },
+      "caption": {
+        "zh-CN": "网站首屏主视觉图版，以斜射暗光定调全站“在侧光里端详中国大漆”的美学基调。",
+        "zh-TW": "網站首屏主視覺圖版，以斜射暗光定調全站「在側光裡端詳中國大漆」的美學基調。",
+        "en": "The flagship hero plate setting the site's visual thesis of viewing Chinese lacquer in grazing side light."
+      },
+      "aspectRatio": "16:9",
+      "visualType": {
+        "zh-CN": "站点基础主视觉",
+        "zh-TW": "站點基礎主視覺",
+        "en": "Site Hero Plate"
+      },
+      "relatedTimelineIds": [
+        "tl-10-song-monochrome"
+      ],
+      "relatedSchoolIds": [
+        "school-pingyao",
+        "school-fuzhou"
+      ],
+      "relatedTermIds": [
+        "term-raking-luster",
+        "term-black-lacquer"
+      ],
+      "relatedArticleSlugs": [
+        "tuiguang-luster"
+      ],
+      "credit": {
+        "zh-CN": "本站基础视觉资产",
+        "zh-TW": "本站基礎視覺資產",
+        "en": "Existing site base visual asset"
+      }
+    },
+    {
+      "id": "gal-base-02",
+      "status": "existing",
+      "assetGroup": "base-plates",
+      "themeId": "theme-raw-urushi-curing",
+      "src": "/images/plate-lacquer.webp",
+      "slotId": null,
+      "title": {
+        "zh-CN": "大漆栏目图版：幽暗漆面的凝光瞬间",
+        "zh-TW": "大漆欄目圖版：幽暗漆面的凝光瞬間",
+        "en": "Raw Urushi Column Plate: Condensed Dark Sheen"
+      },
+      "caption": {
+        "zh-CN": "对应“大漆”栏目的基础图版，展现原漆聚合后沉静而深邃的表面光泽。",
+        "zh-TW": "對應「大漆」欄目的基礎圖版，展現原漆聚合後沉靜而深邃的表面光澤。",
+        "en": "Editorial column plate for Raw Urushi, highlighting the quiet optical depth of cured natural lacquer."
+      },
+      "aspectRatio": "16:9",
+      "visualType": {
+        "zh-CN": "栏目基础图版",
+        "zh-TW": "欄目基礎圖版",
+        "en": "Editorial Column Plate"
+      },
+      "relatedTimelineIds": [
+        "tl-01-kuahuqiao"
+      ],
+      "relatedSchoolIds": [
+        "school-fuzhou"
+      ],
+      "relatedTermIds": [
+        "term-raw-urushi",
+        "term-raking-luster"
+      ],
+      "relatedArticleSlugs": [
+        "tapping-laccase",
+        "shadow-room-humidity"
+      ],
+      "credit": {
+        "zh-CN": "本站基础视觉资产",
+        "zh-TW": "本站基礎視覺資產",
+        "en": "Existing site base visual asset"
+      }
+    },
+    {
+      "id": "gal-base-03",
+      "status": "existing",
+      "assetGroup": "base-plates",
+      "themeId": "theme-substrate-strata",
+      "src": "/images/plate-body.webp",
+      "slotId": null,
+      "title": {
+        "zh-CN": "胎骨栏目图版：黑漆器缘的麻布肌理",
+        "zh-TW": "胎骨欄目圖版：黑漆器緣的麻布肌理",
+        "en": "Substrate Column Plate: Linen Texture Along a Black Rim"
+      },
+      "caption": {
+        "zh-CN": "对应“胎骨”栏目的基础图版，特写黑漆器边缘隐约可见的麻布纹理带与弧形收口。",
+        "zh-TW": "對應「胎骨」欄目的基礎圖版，特寫黑漆器邊緣隱約可見的麻布紋理帶與弧形收口。",
+        "en": "Editorial column plate for Substrate, showing subtle ramie-cloth texture along a curved black lacquer rim."
+      },
+      "aspectRatio": "16:9",
+      "visualType": {
+        "zh-CN": "栏目基础图版",
+        "zh-TW": "欄目基礎圖版",
+        "en": "Editorial Column Plate"
+      },
+      "relatedTimelineIds": [
+        "tl-06-mawangdui"
+      ],
+      "relatedSchoolIds": [
+        "school-fuzhou",
+        "school-chu"
+      ],
+      "relatedTermIds": [
+        "term-linen-lining",
+        "term-wood-core"
+      ],
+      "relatedArticleSlugs": [
+        "wood-core-linen",
+        "dry-lacquer-ramie"
+      ],
+      "credit": {
+        "zh-CN": "本站基础视觉资产",
+        "zh-TW": "本站基礎視覺資產",
+        "en": "Existing site base visual asset"
+      }
+    },
+    {
+      "id": "gal-base-04",
+      "status": "existing",
+      "assetGroup": "base-plates",
+      "themeId": "theme-carving-marbled",
+      "src": "/images/plate-carving.webp",
+      "slotId": null,
+      "title": {
+        "zh-CN": "雕漆栏目图版：厚漆剔刻的光影刀痕",
+        "zh-TW": "雕漆欄目圖版：厚漆剔刻的光影刀痕",
+        "en": "Carved Lacquer Column Plate: Sculpted Relief Shadows"
+      },
+      "caption": {
+        "zh-CN": "对应“雕漆”栏目的基础图版，以低键侧光勾勒厚层雕漆的起伏层次与棱线。",
+        "zh-TW": "對應「雕漆」欄目的基礎圖版，以低鍵側光勾勒厚層雕漆的起伏層次與稜線。",
+        "en": "Editorial column plate for Carved Lacquer, tracing sculpted relief contours under low-key side illumination."
+      },
+      "aspectRatio": "16:9",
+      "visualType": {
+        "zh-CN": "栏目基础图版",
+        "zh-TW": "欄目基礎圖版",
+        "en": "Editorial Column Plate"
+      },
+      "relatedTimelineIds": [
+        "tl-13-ming-guoyuanchang"
+      ],
+      "relatedSchoolIds": [
+        "school-beijing"
+      ],
+      "relatedTermIds": [
+        "term-tihong-cinnabar",
+        "term-tixi-guri"
+      ],
+      "relatedArticleSlugs": [
+        "cinnabar-hundred-coats",
+        "tixi-cloud-strata"
+      ],
+      "credit": {
+        "zh-CN": "本站基础视觉资产",
+        "zh-TW": "本站基礎視覺資產",
+        "en": "Existing site base visual asset"
+      }
+    },
+    {
+      "id": "gal-base-05",
+      "status": "existing",
+      "assetGroup": "base-plates",
+      "themeId": "theme-inlay-gold",
+      "src": "/images/plate-inlay.webp",
+      "slotId": null,
+      "title": {
+        "zh-CN": "镶嵌栏目图版：暗地金贝微光",
+        "zh-TW": "鑲嵌欄目圖版：暗地金貝微光",
+        "en": "Inlay Column Plate: Gold and Nacre Gleam on Dark Ground"
+      },
+      "caption": {
+        "zh-CN": "对应“镶嵌”栏目的基础图版，展现金属箔片与贝壳珠光在深沉黑漆上的冷暖映照。",
+        "zh-TW": "對應「鑲嵌」欄目的基礎圖版，展現金屬箔片與貝殼珠光在深沉黑漆上的冷暖映照。",
+        "en": "Editorial column plate for Inlay and Gold, balancing metallic warmth and iridescent shell against obsidian lacquer."
+      },
+      "aspectRatio": "16:9",
+      "visualType": {
+        "zh-CN": "栏目基础图版",
+        "zh-TW": "欄目基礎圖版",
+        "en": "Editorial Column Plate"
+      },
+      "relatedTimelineIds": [
+        "tl-08-tang-pingtuo",
+        "tl-16-jiang-qianli-dianluo"
+      ],
+      "relatedSchoolIds": [
+        "school-yangzhou"
+      ],
+      "relatedTermIds": [
+        "term-luodian-mother-of-pearl",
+        "term-pingtuo-metal-inlay"
+      ],
+      "relatedArticleSlugs": [
+        "thin-mother-of-pearl",
+        "pingtuo-gold-glaze"
+      ],
+      "credit": {
+        "zh-CN": "本站基础视觉资产",
+        "zh-TW": "本站基礎視覺資產",
+        "en": "Existing site base visual asset"
+      }
+    },
+    {
+      "id": "gal-base-06",
+      "status": "existing",
+      "assetGroup": "base-plates",
+      "themeId": "theme-schools-patina",
+      "src": "/images/plate-connoisseur.webp",
+      "slotId": null,
+      "title": {
+        "zh-CN": "器韵栏目图版：石座上的素黑花口盘",
+        "zh-TW": "器韻欄目圖版：石座上的素黑花口盤",
+        "en": "Connoisseurship Column Plate: Monochrome Lobed Dish on Stone"
+      },
+      "caption": {
+        "zh-CN": "对应“器韵”栏目的基础图版，以素髹花口盘静物诠释宋以来克制温润的赏器之道。",
+        "zh-TW": "對應「器韻」欄目的基礎圖版，以素髹花口盤靜物詮釋宋以來克制溫潤的賞器之道。",
+        "en": "Editorial column plate for Connoisseurship, depicting a restrained monochrome lobed dish resting on stone."
+      },
+      "aspectRatio": "16:9",
+      "visualType": {
+        "zh-CN": "栏目基础图版",
+        "zh-TW": "欄目基礎圖版",
+        "en": "Editorial Column Plate"
+      },
+      "relatedTimelineIds": [
+        "tl-10-song-monochrome"
+      ],
+      "relatedSchoolIds": [
+        "school-fuzhou",
+        "school-huizhou"
+      ],
+      "relatedTermIds": [
+        "term-monochrome-lacquer",
+        "term-patina-baojiang"
+      ],
+      "relatedArticleSlugs": [
+        "song-monochrome-rim",
+        "craquelure-time-scale"
+      ],
+      "credit": {
+        "zh-CN": "本站基础视觉资产",
+        "zh-TW": "本站基礎視覺資產",
+        "en": "Existing site base visual asset"
+      }
+    },
+    {
+      "id": "gal-v2-01",
+      "status": "planned-v2",
+      "assetGroup": "v2-expansion",
+      "priority": "P0",
+      "themeId": "theme-inlay-gold",
+      "src": null,
+      "slotId": "v2-slot-01",
+      "title": {
+        "zh-CN": "黑漆地上的平齐薄螺钿花枝",
+        "zh-TW": "黑漆地上的平齊薄螺鈿花枝",
+        "en": "Flush Thin Mother-of-Pearl Floral Branch on Black Lacquer"
+      },
+      "caption": {
+        "zh-CN": "规划用于替换旧版薄螺钿主图：平面黑漆盒盖上薄螺钿花枝与漆面完全齐平，侧逆光显现青紫珠光与镶嵌边界。",
+        "zh-TW": "規劃用於替換舊版薄螺鈿主圖：平面黑漆盒蓋上薄螺鈿花枝與漆面完全齊平，側逆光顯現青紫珠光與鑲嵌邊界。",
+        "en": "Planned replacement for the thin-shell lead plate: flat black lacquer box lid with flush iridescent floral inlay revealing clear seam lines under raking backlight."
+      },
+      "aspectRatio": "16:9",
+      "visualType": {
+        "zh-CN": "器物微距待采集槽位",
+        "zh-TW": "器物微距待採集槽位",
+        "en": "Planned Macro Vessel Slot"
+      },
+      "relatedTimelineIds": [
+        "tl-03-shang-zhou",
+        "tl-16-jiang-qianli-dianluo"
+      ],
+      "relatedSchoolIds": [
+        "school-yangzhou",
+        "school-huizhou"
+      ],
+      "relatedTermIds": [
+        "term-dianluo-thin-shell",
+        "term-luodian-mother-of-pearl",
+        "term-thick-luodian"
+      ],
+      "relatedArticleSlugs": [
+        "thin-mother-of-pearl"
+      ],
+      "credit": {
+        "zh-CN": "第二版待采集或定制绘制视觉槽位（高优先级替换位）",
+        "zh-TW": "第二版待採集或定製繪製視覺槽位（高優先級替換位）",
+        "en": "Planned second-edition visual slot pending photography or commissioned illustration (priority replacement)"
+      }
+    },
+    {
+      "id": "gal-v2-02",
+      "status": "planned-v2",
+      "assetGroup": "v2-expansion",
+      "priority": "P0",
+      "themeId": "theme-schools-patina",
+      "src": null,
+      "slotId": "v2-slot-02",
+      "title": {
+        "zh-CN": "老漆蛇腹断与冰裂断微距",
+        "zh-TW": "老漆蛇腹斷與冰裂斷微距",
+        "en": "Antique Lacquer Snake-Belly and Ice-Crackle Macro"
+      },
+      "caption": {
+        "zh-CN": "规划用于替换旧版断纹主图：低角度掠射光下的缓曲面黑漆，真实呈现细密不规则的冰裂断与顺纹蛇腹断。",
+        "zh-TW": "規劃用於替換舊版斷紋主圖：低角度掠射光下的緩曲面黑漆，真實呈現細密不規則的冰裂斷與順紋蛇腹斷。",
+        "en": "Planned replacement for the craquelure lead plate: gently curved black antique lacquer under grazing light showing authentic ice-crackle and snake-belly networks."
+      },
+      "aspectRatio": "16:9",
+      "visualType": {
+        "zh-CN": "老漆微距待采集槽位",
+        "zh-TW": "老漆微距待採集槽位",
+        "en": "Planned Antique Macro Slot"
+      },
+      "relatedTimelineIds": [
+        "tl-10-song-monochrome"
+      ],
+      "relatedSchoolIds": [
+        "school-huizhou",
+        "school-beijing"
+      ],
+      "relatedTermIds": [
+        "term-craquelure-duanwen",
+        "term-patina-baojiang"
+      ],
+      "relatedArticleSlugs": [
+        "craquelure-time-scale"
+      ],
+      "credit": {
+        "zh-CN": "第二版待采集或定制绘制视觉槽位（高优先级替换位）",
+        "zh-TW": "第二版待採集或定製繪製視覺槽位（高優先級替換位）",
+        "en": "Planned second-edition visual slot pending photography or commissioned illustration (priority replacement)"
+      }
+    },
+    {
+      "id": "gal-v2-03",
+      "status": "planned-v2",
+      "assetGroup": "v2-expansion",
+      "priority": "P0",
+      "themeId": "theme-raw-urushi-curing",
+      "src": null,
+      "slotId": "v2-slot-03",
+      "title": {
+        "zh-CN": "窄束侧光下的推光黑漆深度",
+        "zh-TW": "窄束側光下的推光黑漆深度",
+        "en": "Optical Depth of Hand-Polished Black Lacquer Under Raking Light"
+      },
+      "caption": {
+        "zh-CN": "规划用于替换专题幽光旧图：展现黑漆器面弧度、温润内反射与极细微打磨痕，避免金属或塑料硬亮线。",
+        "zh-TW": "規劃用於替換專題幽光舊圖：展現黑漆器面弧度、溫潤內反射與極細微打磨痕，避免金屬或塑膠硬亮線。",
+        "en": "Planned replacement for the luster topic plate: curved black lacquer showing warm internal reflection and subtle hand-burnished depth without synthetic glare."
+      },
+      "aspectRatio": "16:9",
+      "visualType": {
+        "zh-CN": "光影专题待采集槽位",
+        "zh-TW": "光影專題待採集槽位",
+        "en": "Planned Optical Study Slot"
+      },
+      "relatedTimelineIds": [
+        "tl-10-song-monochrome",
+        "tl-19-qing-pingyao-tianshui"
+      ],
+      "relatedSchoolIds": [
+        "school-pingyao",
+        "school-fuzhou"
+      ],
+      "relatedTermIds": [
+        "term-raking-luster",
+        "term-black-lacquer",
+        "term-refined-lacquer",
+        "term-zhaoming-glazing"
+      ],
+      "relatedArticleSlugs": [
+        "tuiguang-luster"
+      ],
+      "credit": {
+        "zh-CN": "第二版待采集或定制绘制视觉槽位（高优先级替换位）",
+        "zh-TW": "第二版待採集或定製繪製視覺槽位（高優先級替換位）",
+        "en": "Planned second-edition visual slot pending photography or commissioned illustration (priority replacement)"
+      }
+    },
+    {
+      "id": "gal-v2-04",
+      "status": "planned-v2",
+      "assetGroup": "v2-expansion",
+      "priority": "P0",
+      "themeId": "theme-carving-marbled",
+      "src": null,
+      "slotId": "v2-slot-04",
+      "title": {
+        "zh-CN": "真实徽州犀皮漆磨显斑纹微距",
+        "zh-TW": "真實徽州犀皮漆磨顯斑紋微距",
+        "en": "Authentic Huizhou Marbled Xipi Lacquer Macro"
+      },
+      "caption": {
+        "zh-CN": "规划用于升级犀皮漆主用微距：清晰可见层层堆漆又经水磨平显出的天然斑纹同心层次，呼应徽州屯溪绝艺。",
+        "zh-TW": "規劃用於升級犀皮漆主用微距：清晰可見層層堆漆又經水磨平顯出的天然斑紋同心層次，呼應徽州屯溪絕藝。",
+        "en": "Planned macro replacement for xipi lacquer showing true concentric marbled bands ground flat from textured polychrome strata in the Huizhou tradition."
+      },
+      "aspectRatio": "3:2",
+      "visualType": {
+        "zh-CN": "流派微距待采集槽位",
+        "zh-TW": "流派微距待採集槽位",
+        "en": "Planned Regional Macro Slot"
+      },
+      "relatedTimelineIds": [
+        "tl-14-ming-xiushilu"
+      ],
+      "relatedSchoolIds": [
+        "school-huizhou"
+      ],
+      "relatedTermIds": [
+        "term-xipi-marbled",
+        "term-charcoal-polishing"
+      ],
+      "relatedArticleSlugs": [
+        "xipi-marbled-lacquer"
+      ],
+      "credit": {
+        "zh-CN": "第二版待采集或定制绘制视觉槽位（高优先级替换位）",
+        "zh-TW": "第二版待採集或定製繪製視覺槽位（高優先級替換位）",
+        "en": "Planned second-edition visual slot pending photography or commissioned illustration (priority replacement)"
+      }
+    },
+    {
+      "id": "gal-v2-05",
+      "status": "planned-v2",
+      "assetGroup": "v2-expansion",
+      "priority": "P0",
+      "themeId": "theme-carving-marbled",
+      "src": null,
+      "slotId": "v2-slot-05",
+      "title": {
+        "zh-CN": "雕漆与剔彩重器全貌图版",
+        "zh-TW": "雕漆與剔彩重器全貌圖版",
+        "en": "Full-Profile Carved and Polychrome Lacquer Masterwork"
+      },
+      "caption": {
+        "zh-CN": "深灰或深褐静谧背景中居中陈列的单件雕漆代表器物，以柔和侧光与轮廓光服务名家索引与流派总览。",
+        "zh-TW": "深灰或深褐靜謐背景中居中陳列的單件雕漆代表器物，以柔和側光與輪廓光服務名家索引與流派總覽。",
+        "en": "Centered full-view portrait of a carved lacquer vessel against dark charcoal ground with soft side and rim light for master and school cards."
+      },
+      "aspectRatio": "4:5",
+      "visualType": {
+        "zh-CN": "器物全貌待采集槽位",
+        "zh-TW": "器物全貌待採集槽位",
+        "en": "Planned Vessel Portrait Slot"
+      },
+      "relatedTimelineIds": [
+        "tl-15-ming-tianqi-baibaoqian",
+        "tl-17-qing-zaobanchu-yangzhou"
+      ],
+      "relatedSchoolIds": [
+        "school-beijing",
+        "school-tianshui",
+        "school-yangzhou"
+      ],
+      "relatedTermIds": [
+        "term-tihei-black",
+        "term-ticai-polychrome",
+        "term-kuancai-coromandel",
+        "term-baibaoqian-hundred-treasures"
+      ],
+      "relatedArticleSlugs": [
+        "cinnabar-hundred-coats"
+      ],
+      "credit": {
+        "zh-CN": "第二版待采集或授权获取视觉槽位（高优先级补齐位）",
+        "zh-TW": "第二版待採集或授權獲取視覺槽位（高優先級補齊位）",
+        "en": "Planned second-edition visual slot pending museum open access or studio photography"
+      }
+    },
+    {
+      "id": "gal-v2-06",
+      "status": "planned-v2",
+      "assetGroup": "v2-expansion",
+      "priority": "P0",
+      "themeId": "theme-substrate-strata",
+      "src": null,
+      "slotId": "v2-slot-06",
+      "title": {
+        "zh-CN": "脱胎夹纻工序：泥模外裱贴夏布",
+        "zh-TW": "脫胎夾紵工序：泥模外裱貼夏布",
+        "en": "Bodiless Dry-Lacquer Process: Laminating Ramie Over Clay Mold"
+      },
+      "caption": {
+        "zh-CN": "窗光侧入工作台，定格匠人双手在泥模表面以生漆裱贴夏布的真实工艺瞬间，服务福州脱胎流派与夹纻长文。",
+        "zh-TW": "窗光側入工作檯，定格匠人雙手在泥模表面以生漆裱貼夏布的真實工藝瞬間，服務福州脫胎流派與夾紵長文。",
+        "en": "Window-lit workbench capturing an artisan's hands laminating ramie cloth with raw lacquer over a clay mold for Fuzhou bodiless lacquer."
+      },
+      "aspectRatio": "16:9",
+      "visualType": {
+        "zh-CN": "工坊实拍待采集槽位",
+        "zh-TW": "工坊實拍待採集槽位",
+        "en": "Planned Workshop Process Slot"
+      },
+      "relatedTimelineIds": [
+        "tl-06-mawangdui",
+        "tl-07-weijin-dry-lacquer",
+        "tl-18-qing-fuzhou-tuotai"
+      ],
+      "relatedSchoolIds": [
+        "school-fuzhou"
+      ],
+      "relatedTermIds": [
+        "term-dry-lacquer-tuotai",
+        "term-linen-lining",
+        "term-chibaosha-red-glitter"
+      ],
+      "relatedArticleSlugs": [
+        "dry-lacquer-ramie"
+      ],
+      "credit": {
+        "zh-CN": "第二版待采集或定制绘制视觉槽位（高优先级补齐位）",
+        "zh-TW": "第二版待採集或定製繪製視覺槽位（高優先級補齊位）",
+        "en": "Planned second-edition visual slot pending workshop photography or commissioned illustration"
+      }
+    },
+    {
+      "id": "gal-v2-07",
+      "status": "planned-v2",
+      "assetGroup": "v2-expansion",
+      "priority": "P1",
+      "themeId": "theme-raw-urushi-curing",
+      "src": null,
+      "slotId": "v2-slot-07",
+      "title": {
+        "zh-CN": "荫房湿度调控：木架湿布与水汽反光",
+        "zh-TW": "蔭房濕度調控：木架濕布與水汽反光",
+        "en": "Curing Chamber Humidity: Damp Cloths and Condensing Mist"
+      },
+      "caption": {
+        "zh-CN": "昏暗荫房木架一角悬挂着保持高湿度的浸湿棉布，温润水汽在漆器表面凝出柔和反光。",
+        "zh-TW": "昏暗蔭房木架一角懸掛著保持高濕度的浸濕棉布，溫潤水汽在漆器表面凝出柔和反光。",
+        "en": "Corner of a dim wooden curing rack draped with damp cloths to maintain humidity for laccase polymerization."
+      },
+      "aspectRatio": "16:9",
+      "visualType": {
+        "zh-CN": "工坊细节待采集槽位",
+        "zh-TW": "工坊細節待採集槽位",
+        "en": "Planned Workshop Detail Slot"
+      },
+      "relatedTimelineIds": [
+        "tl-02-hemudu"
+      ],
+      "relatedSchoolIds": [
+        "school-fuzhou",
+        "school-yangzhou"
+      ],
+      "relatedTermIds": [
+        "term-curing-chamber",
+        "term-urushiol-laccase"
+      ],
+      "relatedArticleSlugs": [
+        "shadow-room-humidity"
+      ],
+      "credit": {
+        "zh-CN": "第二版待采集或定制绘制视觉槽位",
+        "zh-TW": "第二版待採集或定製繪製視覺槽位",
+        "en": "Planned second-edition visual slot pending photography or commissioned illustration"
+      }
+    },
+    {
+      "id": "gal-v2-08",
+      "status": "planned-v2",
+      "assetGroup": "v2-expansion",
+      "priority": "P1",
+      "themeId": "theme-raw-urushi-curing",
+      "src": null,
+      "slotId": "v2-slot-08",
+      "title": {
+        "zh-CN": "割漆器用静物：割漆刀、蚌壳与漆桶",
+        "zh-TW": "割漆器用靜物：割漆刀、蚌殼與漆桶",
+        "en": "Tapping Tools Still Life: Knife, Shell Cup, and Lacquer Bucket"
+      },
+      "caption": {
+        "zh-CN": "清晨冷暖交界光线下陈列的传统割漆弯刀、承接漆液的河蚌壳与深褐木漆桶。",
+        "zh-TW": "清晨冷暖交界光線下陳列的傳統割漆彎刀、承接漆液的河蚌殼與深褐木漆桶。",
+        "en": "Traditional curved tapping knife, freshwater shell sap cup, and seasoned wooden lacquer bucket bathed in dawn light."
+      },
+      "aspectRatio": "3:2",
+      "visualType": {
+        "zh-CN": "工具静物待采集槽位",
+        "zh-TW": "工具靜物待採集槽位",
+        "en": "Planned Tool Still-Life Slot"
+      },
+      "relatedTimelineIds": [
+        "tl-01-kuahuqiao"
+      ],
+      "relatedSchoolIds": [
+        "school-chengdu",
+        "school-huizhou"
+      ],
+      "relatedTermIds": [
+        "term-raw-urushi"
+      ],
+      "relatedArticleSlugs": [
+        "tapping-laccase"
+      ],
+      "credit": {
+        "zh-CN": "第二版待采集或定制绘制视觉槽位",
+        "zh-TW": "第二版待採集或定製繪製視覺槽位",
+        "en": "Planned second-edition visual slot pending photography or commissioned illustration"
+      }
+    },
+    {
+      "id": "gal-v2-09",
+      "status": "planned-v2",
+      "assetGroup": "v2-expansion",
+      "priority": "P1",
+      "themeId": "theme-substrate-strata",
+      "src": null,
+      "slotId": "v2-slot-09",
+      "title": {
+        "zh-CN": "瓦灰研磨：石臼、细筛与粗细灰层次",
+        "zh-TW": "瓦灰研磨：石臼、細篩與粗細灰層次",
+        "en": "Grinding Tile Ash: Stone Mortar and Fine Sieve"
+      },
+      "caption": {
+        "zh-CN": "中性侧光下石臼中的青灰瓦粉与身旁细密铜丝筛，清晰区分粗灰、中灰、细灰的细腻色阶。",
+        "zh-TW": "中性側光下石臼中的青灰瓦粉與身旁細密銅絲篩，清晰區分粗灰、中灰、細灰的細膩色階。",
+        "en": "Grey clay tile ash ground in a stone mortar beside a fine mesh sieve under neutral side light showing progressive powder grades."
+      },
+      "aspectRatio": "3:2",
+      "visualType": {
+        "zh-CN": "原料工序待采集槽位",
+        "zh-TW": "原料工序待採集槽位",
+        "en": "Planned Material Process Slot"
+      },
+      "relatedTimelineIds": [
+        "tl-14-ming-xiushilu"
+      ],
+      "relatedSchoolIds": [
+        "school-huizhou",
+        "school-fuzhou"
+      ],
+      "relatedTermIds": [
+        "term-tile-ash",
+        "term-antler-powder",
+        "term-ash-grounding",
+        "term-lacquer-primer",
+        "term-lacquer-sand-core"
+      ],
+      "relatedArticleSlugs": [
+        "tile-ash-antler"
+      ],
+      "credit": {
+        "zh-CN": "第二版待采集或定制绘制视觉槽位",
+        "zh-TW": "第二版待採集或定製繪製視覺槽位",
+        "en": "Planned second-edition visual slot pending photography or commissioned illustration"
+      }
+    },
+    {
+      "id": "gal-v2-10",
+      "status": "planned-v2",
+      "assetGroup": "v2-expansion",
+      "priority": "P1",
+      "themeId": "theme-substrate-strata",
+      "src": null,
+      "slotId": "v2-slot-10",
+      "title": {
+        "zh-CN": "传统木胎旋制与飞卷木屑",
+        "zh-TW": "傳統木胎旋製與飛捲木屑",
+        "en": "Traditional Wood-Core Turning and Shavings"
+      },
+      "caption": {
+        "zh-CN": "温暖侧光下正在传统木旋床上成型的薄壁木碗与细卷木花，展现楚漆与宋器轻盈木胎的起点。",
+        "zh-TW": "溫暖側光下正在傳統木旋床上成型的薄壁木碗與細捲木花，展現楚漆與宋器輕盈木胎的起點。",
+        "en": "Warm side-lit scene of a thin wooden bowl being turned on a traditional lathe amid delicate curling shavings."
+      },
+      "aspectRatio": "16:9",
+      "visualType": {
+        "zh-CN": "工坊实拍待采集槽位",
+        "zh-TW": "工坊實拍待採集槽位",
+        "en": "Planned Workshop Process Slot"
+      },
+      "relatedTimelineIds": [
+        "tl-04-zeng-hou-yi"
+      ],
+      "relatedSchoolIds": [
+        "school-chu",
+        "school-pingyao"
+      ],
+      "relatedTermIds": [
+        "term-wood-core"
+      ],
+      "relatedArticleSlugs": [
+        "wood-core-linen"
+      ],
+      "credit": {
+        "zh-CN": "第二版待采集或定制绘制视觉槽位",
+        "zh-TW": "第二版待採集或定製繪製視覺槽位",
+        "en": "Planned second-edition visual slot pending photography or commissioned illustration"
+      }
+    },
+    {
+      "id": "gal-v2-11",
+      "status": "planned-v2",
+      "assetGroup": "v2-expansion",
+      "priority": "P1",
+      "themeId": "theme-inlay-gold",
+      "src": null,
+      "slotId": "v2-slot-11",
+      "title": {
+        "zh-CN": "戗金与雕银丝光微距刻线",
+        "zh-TW": "戧金與雕銀絲光微距刻線",
+        "en": "Qiangjin and Silver-Thread Micro-Engraving Process"
+      },
+      "caption": {
+        "zh-CN": "微距侧光捕捉针状勾刀在黑漆面上刻出纤细沟槽并填敷金粉的过程，兼顾成都雕银丝光与传统戗金。",
+        "zh-TW": "微距側光捕捉針狀勾刀在黑漆面上刻出纖細溝槽並填敷金粉的過程，兼顧成都雕銀絲光與傳統戧金。",
+        "en": "Macro side-lit view of a hooked engraving needle incising fine lines into polished black lacquer for gold dust and Chengdu silver-thread luster."
+      },
+      "aspectRatio": "3:2",
+      "visualType": {
+        "zh-CN": "技法微距待采集槽位",
+        "zh-TW": "技法微距待採集槽位",
+        "en": "Planned Technique Macro Slot"
+      },
+      "relatedTimelineIds": [
+        "tl-11-song-tixi-qiangjin",
+        "tl-15-ming-tianqi-baibaoqian"
+      ],
+      "relatedSchoolIds": [
+        "school-chengdu",
+        "school-tianshui"
+      ],
+      "relatedTermIds": [
+        "term-qiangjin-incised-gold",
+        "term-silver-silk-carving",
+        "term-tianqi-filled-in"
+      ],
+      "relatedArticleSlugs": [
+        "qiangjin-incised-gold"
+      ],
+      "credit": {
+        "zh-CN": "第二版待采集或定制绘制视觉槽位",
+        "zh-TW": "第二版待採集或定製繪製視覺槽位",
+        "en": "Planned second-edition visual slot pending photography or commissioned illustration"
+      }
+    },
+    {
+      "id": "gal-v2-12",
+      "status": "planned-v2",
+      "assetGroup": "v2-expansion",
+      "priority": "P1",
+      "themeId": "theme-inlay-gold",
+      "src": null,
+      "slotId": "v2-slot-12",
+      "title": {
+        "zh-CN": "金银平脱花片剪刻与黑漆胎",
+        "zh-TW": "金銀平脫花片剪刻與黑漆胎",
+        "en": "Cut Gold Pingtuo Floral Sheets Beside Black Lacquer Core"
+      },
+      "caption": {
+        "zh-CN": "温暖案头光线下剪刻成团花形态的极薄金银箔片静置于黑漆胎旁，展现盛唐平脱工艺的备贴工序。",
+        "zh-TW": "溫暖案頭光線下剪刻成團花形態的極薄金銀箔片靜置於黑漆胎旁，展現盛唐平脫工藝的備貼工序。",
+        "en": "Delicately cut floral gold sheets laid beside a prepared black lacquer core under warm bench light prior to pingtuo embedding."
+      },
+      "aspectRatio": "3:2",
+      "visualType": {
+        "zh-CN": "工序静物待采集槽位",
+        "zh-TW": "工序靜物待採集槽位",
+        "en": "Planned Process Still-Life Slot"
+      },
+      "relatedTimelineIds": [
+        "tl-08-tang-pingtuo"
+      ],
+      "relatedSchoolIds": [
+        "school-yangzhou",
+        "school-pingyao"
+      ],
+      "relatedTermIds": [
+        "term-pingtuo-metal-inlay",
+        "term-miaojin-gold-painting"
+      ],
+      "relatedArticleSlugs": [
+        "pingtuo-gold-glaze"
+      ],
+      "credit": {
+        "zh-CN": "第二版待采集或定制绘制视觉槽位",
+        "zh-TW": "第二版待採集或定製繪製視覺槽位",
+        "en": "Planned second-edition visual slot pending photography or commissioned illustration"
+      }
+    },
+    {
+      "id": "gal-v2-13",
+      "status": "planned-v2",
+      "assetGroup": "v2-expansion",
+      "priority": "P1",
+      "themeId": "theme-carving-marbled",
+      "src": null,
+      "slotId": "v2-slot-13",
+      "title": {
+        "zh-CN": "剔犀斜刀切面与红黑层线微距",
+        "zh-TW": "剔犀斜刀切面與紅黑層線微距",
+        "en": "Tixi Beveled Cut Macro Showing Red and Black Strata"
+      },
+      "caption": {
+        "zh-CN": "掠射光特写斜刃切开的厚漆坡壁，令乌间朱线的规整叠层如地质年轮般纤毫毕现。",
+        "zh-TW": "掠射光特寫斜刃切開的厚漆坡壁，令烏間朱線的規整疊層如地質年輪般纖毫畢現。",
+        "en": "Raking-light macro of an angled tixi bevel displaying crisp alternating red and black lacquer strata like geological rings."
+      },
+      "aspectRatio": "16:9",
+      "visualType": {
+        "zh-CN": "技法微距待采集槽位",
+        "zh-TW": "技法微距待採集槽位",
+        "en": "Planned Technique Macro Slot"
+      },
+      "relatedTimelineIds": [
+        "tl-09-tang-carved-origins",
+        "tl-11-song-tixi-qiangjin"
+      ],
+      "relatedSchoolIds": [
+        "school-beijing",
+        "school-huizhou"
+      ],
+      "relatedTermIds": [
+        "term-tixi-guri"
+      ],
+      "relatedArticleSlugs": [
+        "tixi-cloud-strata"
+      ],
+      "credit": {
+        "zh-CN": "第二版待采集或定制绘制视觉槽位",
+        "zh-TW": "第二版待採集或定製繪製視覺槽位",
+        "en": "Planned second-edition visual slot pending photography or commissioned illustration"
+      }
+    },
+    {
+      "id": "gal-v2-14",
+      "status": "planned-v2",
+      "assetGroup": "v2-expansion",
+      "priority": "P1",
+      "themeId": "theme-carving-marbled",
+      "src": null,
+      "slotId": "v2-slot-14",
+      "title": {
+        "zh-CN": "剔红运刀雕刻与朱漆卷花",
+        "zh-TW": "剔紅運刀雕刻與朱漆捲花",
+        "en": "Hand Carving Thick Cinnabar Lacquer Relief"
+      },
+      "caption": {
+        "zh-CN": "温暖侧光下匠人稳健执刀在厚实半干朱漆层上运刀起雕，刀锋卷出温润红漆屑，还原北京雕漆精工。",
+        "zh-TW": "溫暖側光下匠人穩健執刀在厚實半乾朱漆層上運刀起雕，刀鋒捲出溫潤紅漆屑，還原北京雕漆精工。",
+        "en": "Warm side-lit study of an artisan guiding a carving knife through thick semi-cured cinnabar lacquer as curled red shavings lift away."
+      },
+      "aspectRatio": "16:9",
+      "visualType": {
+        "zh-CN": "工坊实拍待采集槽位",
+        "zh-TW": "工坊實拍待採集槽位",
+        "en": "Planned Workshop Process Slot"
+      },
+      "relatedTimelineIds": [
+        "tl-12-yuan-zhang-yang",
+        "tl-13-ming-guoyuanchang"
+      ],
+      "relatedSchoolIds": [
+        "school-beijing"
+      ],
+      "relatedTermIds": [
+        "term-tihong-cinnabar",
+        "term-cinnabar-lacquer"
+      ],
+      "relatedArticleSlugs": [
+        "cinnabar-hundred-coats"
+      ],
+      "credit": {
+        "zh-CN": "第二版待采集或定制绘制视觉槽位",
+        "zh-TW": "第二版待採集或定製繪製視覺槽位",
+        "en": "Planned second-edition visual slot pending photography or commissioned illustration"
+      }
+    },
+    {
+      "id": "gal-v2-15",
+      "status": "planned-v2",
+      "assetGroup": "v2-expansion",
+      "priority": "P1",
+      "themeId": "theme-schools-patina",
+      "src": null,
+      "slotId": "v2-slot-15",
+      "title": {
+        "zh-CN": "宋式素髹薄胎口沿微距",
+        "zh-TW": "宋式素髹薄胎口沿微距",
+        "en": "Song Monochrome Thin-Core Rim Profile Macro"
+      },
+      "caption": {
+        "zh-CN": "低角度侧光紧贴花口漆盘口沿微距取景，凸显薄胎收束的凌厉弧度与素髹漆膜的含蓄光晕。",
+        "zh-TW": "低角度側光緊貼花口漆盤口沿微距取景，凸顯薄胎收束的凌厲弧度與素髹漆膜的含蓄光暈。",
+        "en": "Low-angle macro along the tapering rim of a Song-style monochrome lobed vessel highlighting razor-thin form and soft sheen."
+      },
+      "aspectRatio": "16:9",
+      "visualType": {
+        "zh-CN": "器物微距待采集槽位",
+        "zh-TW": "器物微距待採集槽位",
+        "en": "Planned Vessel Macro Slot"
+      },
+      "relatedTimelineIds": [
+        "tl-10-song-monochrome"
+      ],
+      "relatedSchoolIds": [
+        "school-fuzhou",
+        "school-huizhou"
+      ],
+      "relatedTermIds": [
+        "term-monochrome-lacquer",
+        "term-raking-luster"
+      ],
+      "relatedArticleSlugs": [
+        "song-monochrome-rim"
+      ],
+      "credit": {
+        "zh-CN": "第二版待采集或定制绘制视觉槽位",
+        "zh-TW": "第二版待採集或定製繪製視覺槽位",
+        "en": "Planned second-edition visual slot pending photography or commissioned illustration"
+      }
+    },
+    {
+      "id": "gal-v2-16",
+      "status": "planned-v2",
+      "assetGroup": "v2-expansion",
+      "priority": "P1",
+      "themeId": "theme-schools-patina",
+      "src": null,
+      "slotId": "v2-slot-16",
+      "title": {
+        "zh-CN": "掌心推光：手掌蘸细粉抛光黑漆面",
+        "zh-TW": "掌心推光：手掌蘸細粉拋光黑漆面",
+        "en": "Palm Burnishing: Hand-Polishing Black Lacquer with Fine Powder"
+      },
+      "caption": {
+        "zh-CN": "柔和侧光记录平遥推光漆器最具灵魂的收尾工序——匠人以手掌蘸取极细灰粉轻缓推擦出镜面宝光。",
+        "zh-TW": "柔和側光記錄平遙推光漆器最具靈魂的收尾工序——匠人以手掌蘸取極細灰粉輕緩推擦出鏡面寶光。",
+        "en": "Soft side-lit capture of the defining Pingyao craft gesture: an artisan's palm burnishing black lacquer with ultra-fine ash powder."
+      },
+      "aspectRatio": "16:9",
+      "visualType": {
+        "zh-CN": "工坊实拍待采集槽位",
+        "zh-TW": "工坊實拍待採集槽位",
+        "en": "Planned Workshop Process Slot"
+      },
+      "relatedTimelineIds": [
+        "tl-19-qing-pingyao-tianshui"
+      ],
+      "relatedSchoolIds": [
+        "school-pingyao"
+      ],
+      "relatedTermIds": [
+        "term-tuiguang-polishing",
+        "term-tuiguang-lacquer",
+        "term-charcoal-polishing"
+      ],
+      "relatedArticleSlugs": [
+        "tuiguang-luster"
+      ],
+      "credit": {
+        "zh-CN": "第二版待采集或定制绘制视觉槽位",
+        "zh-TW": "第二版待採集或定製繪製視覺槽位",
+        "en": "Planned second-edition visual slot pending photography or commissioned illustration"
+      }
+    },
+    {
+      "id": "gal-v2-17",
+      "status": "planned-v2",
+      "assetGroup": "v2-expansion",
+      "priority": "P2",
+      "themeId": "theme-masters-living",
+      "src": null,
+      "slotId": "v2-slot-17",
+      "title": {
+        "zh-CN": "当代漆器日常：窗光下的漆碗盛汤与木筷",
+        "zh-TW": "當代漆器日常：窗光下的漆碗盛湯與木筷",
+        "en": "Contemporary Daily Use: Lacquer Soup Bowl and Wooden Chopsticks"
+      },
+      "caption": {
+        "zh-CN": "自然窗光洒在原木餐桌一角，盛汤的大漆碗与素木筷静静呼应天然大漆隔热温润的日常价值。",
+        "zh-TW": "自然窗光灑在原木餐桌一角，盛湯的大漆碗與素木筷靜靜呼應天然大漆隔熱溫潤的日常價值。",
+        "en": "Natural window light across a wooden table where a lacquered soup bowl and wooden chopsticks highlight urushi's warm daily utility."
+      },
+      "aspectRatio": "3:2",
+      "visualType": {
+        "zh-CN": "生活器用待采集槽位",
+        "zh-TW": "生活器用待採集槽位",
+        "en": "Planned Lifestyle Vessel Slot"
+      },
+      "relatedTimelineIds": [
+        "tl-02-hemudu",
+        "tl-05-baoshan-chu",
+        "tl-20-contemporary-revival"
+      ],
+      "relatedSchoolIds": [
+        "school-chu",
+        "school-chengdu"
+      ],
+      "relatedTermIds": [
+        "term-warm-tactility",
+        "term-bamboo-core",
+        "term-leather-core",
+        "term-ceramic-core",
+        "term-painted-lacquer"
+      ],
+      "relatedArticleSlugs": [
+        "urushi-daily-vessel"
+      ],
+      "credit": {
+        "zh-CN": "第二版待采集或定制绘制视觉槽位",
+        "zh-TW": "第二版待採集或定製繪製視覺槽位",
+        "en": "Planned second-edition visual slot pending photography or commissioned illustration"
+      }
+    },
+    {
+      "id": "gal-v2-18",
+      "status": "planned-v2",
+      "assetGroup": "v2-expansion",
+      "priority": "P2",
+      "themeId": "theme-masters-living",
+      "src": null,
+      "slotId": "v2-slot-18",
+      "title": {
+        "zh-CN": "漆器养护：软布轻拭黑漆器面",
+        "zh-TW": "漆器養護：軟布輕拭黑漆器面",
+        "en": "Lacquer Care: Gently Wiping a Black Vessel with Soft Cloth"
+      },
+      "caption": {
+        "zh-CN": "暖调光线下以洁净软布轻拭黑漆器皿，示范日常避光保湿、温柔养出岁月包浆的护器之道。",
+        "zh-TW": "暖調光線下以潔淨軟布輕拭黑漆器皿，示範日常避光保濕、溫柔養出歲月包漿的護器之道。",
+        "en": "Warm interior view of wiping a black lacquer vessel with a soft cloth, illustrating mindful daily care that nurtures patina."
+      },
+      "aspectRatio": "3:2",
+      "visualType": {
+        "zh-CN": "养护指南待采集槽位",
+        "zh-TW": "養護指南待採集槽位",
+        "en": "Planned Care Guide Slot"
+      },
+      "relatedTimelineIds": [
+        "tl-20-contemporary-revival"
+      ],
+      "relatedSchoolIds": [
+        "school-pingyao",
+        "school-fuzhou"
+      ],
+      "relatedTermIds": [
+        "term-kaiqing-wiping",
+        "term-patina-baojiang",
+        "term-warm-tactility"
+      ],
+      "relatedArticleSlugs": [
+        "urushi-daily-vessel"
+      ],
+      "credit": {
+        "zh-CN": "第二版待采集或定制绘制视觉槽位",
+        "zh-TW": "第二版待採集或定製繪製視覺槽位",
+        "en": "Planned second-edition visual slot pending photography or commissioned illustration"
+      }
+    },
+    {
+      "id": "gal-v2-19",
+      "status": "planned-v2",
+      "assetGroup": "v2-expansion",
+      "priority": "P2",
+      "themeId": "theme-masters-living",
+      "src": null,
+      "slotId": "v2-slot-19",
+      "title": {
+        "zh-CN": "名家意象：暗室侧光下专注劳作的双手",
+        "zh-TW": "名家意象：暗室側光下專注勞作的雙手",
+        "en": "Artisan Portrait Motif: Focused Hands in Side-Lit Studio"
+      },
+      "caption": {
+        "zh-CN": "以克制的暗室侧光呈现漆艺匠人专注劳作的双手与背影意象，服务名家作品册与当代漆画导读页。",
+        "zh-TW": "以克制的暗室側光呈現漆藝匠人專注勞作的雙手與背影意象，服務名家作品冊與當代漆畫導讀頁。",
+        "en": "Restrained side-lit study of an artisan's hands and silhouette at work, serving master profiles and modern lacquer painting essays."
+      },
+      "aspectRatio": "4:5",
+      "visualType": {
+        "zh-CN": "名家意象待采集槽位",
+        "zh-TW": "名家意象待採集槽位",
+        "en": "Planned Master Motif Slot"
+      },
+      "relatedTimelineIds": [
+        "tl-20-contemporary-revival"
+      ],
+      "relatedSchoolIds": [
+        "school-fuzhou",
+        "school-chengdu",
+        "school-huizhou",
+        "school-beijing"
+      ],
+      "relatedTermIds": [
+        "term-lacquer-painting"
+      ],
+      "relatedArticleSlugs": [
+        "urushi-daily-vessel"
+      ],
+      "credit": {
+        "zh-CN": "第二版待采集或定制绘制视觉槽位",
+        "zh-TW": "第二版待採集或定製繪製視覺槽位",
+        "en": "Planned second-edition visual slot pending photography or commissioned illustration"
+      }
+    },
+    {
+      "id": "gal-v2-20",
+      "status": "planned-v2",
+      "assetGroup": "v2-expansion",
+      "priority": "P2",
+      "themeId": "theme-raw-urushi-curing",
+      "src": null,
+      "slotId": "v2-slot-20",
+      "title": {
+        "zh-CN": "晨雾山地漆树林与树干旧割痕",
+        "zh-TW": "晨霧山地漆樹林與樹幹舊割痕",
+        "en": "Misty Mountain Lacquer Grove and Weathered Tapping Scars"
+      },
+      "caption": {
+        "zh-CN": "清晨薄雾笼罩的秦巴或西南山地漆树林，树干留存历年采漆旧痕，作为八千年大漆通史与专题开篇横幅。",
+        "zh-TW": "清晨薄霧籠罩的秦巴或西南山地漆樹林，樹幹留存歷年採漆舊痕，作為八千年大漆通史與專題開篇橫幅。",
+        "en": "Morning mist drifting through a highland lacquer-tree grove marked with historic tapping scars, opening the eight-thousand-year history."
+      },
+      "aspectRatio": "21:9",
+      "visualType": {
+        "zh-CN": "开篇横幅待采集槽位",
+        "zh-TW": "開篇橫幅待採集槽位",
+        "en": "Planned Opening Banner Slot"
+      },
+      "relatedTimelineIds": [
+        "tl-01-kuahuqiao"
+      ],
+      "relatedSchoolIds": [
+        "school-chengdu",
+        "school-chu",
+        "school-huizhou"
+      ],
+      "relatedTermIds": [
+        "term-raw-urushi"
+      ],
+      "relatedArticleSlugs": [
+        "tapping-laccase"
+      ],
+      "credit": {
+        "zh-CN": "第二版待采集或定制绘制视觉槽位",
+        "zh-TW": "第二版待採集或定製繪製視覺槽位",
+        "en": "Planned second-edition visual slot pending photography or commissioned illustration"
+      }
+    }
+  ]
+}

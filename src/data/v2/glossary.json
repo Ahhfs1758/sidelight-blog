@@ -1,0 +1,1678 @@
+{
+  "schemaVersion": "2.0.0",
+  "dataset": "urushi-life-glossary",
+  "groups": [
+    {
+      "id": "raw-materials",
+      "order": 1,
+      "name": {
+        "zh-CN": "原料与固化",
+        "zh-TW": "原料與固化",
+        "en": "Raw Materials and Curing",
+        "ja": "原料と硬化"
+      },
+      "description": {
+        "zh-CN": "天然大漆的采集、精制、调色原料以及漆酶在温湿度环境中聚合固化的基础概念。",
+        "zh-TW": "天然大漆的採集、精製、調色原料以及漆酵素在溫濕度環境中聚合固化的基礎概念。",
+        "en": "Natural lacquer sap harvesting, refining, traditional pigments, and enzyme-driven humidity curing.",
+        "ja": "天然漆の採取、精製、調色顔料、および漆酵素による温湿度硬化の基礎概念。"
+      }
+    },
+    {
+      "id": "substrate",
+      "order": 2,
+      "name": {
+        "zh-CN": "胎骨",
+        "zh-TW": "胎骨",
+        "en": "Substrates and Cores",
+        "ja": "素地と胎骨"
+      },
+      "description": {
+        "zh-CN": "支撑漆层的内在器形骨架，决定器物的轻重、韧性、造型尺度与形变稳定度。",
+        "zh-TW": "支撐漆層的內在器形骨架，決定器物的輕重、韌性、造型尺度與形變穩定度。",
+        "en": "The structural cores beneath lacquer coats that govern weight, resilience, form, and dimensional stability.",
+        "ja": "漆層を支える内側の骨格であり、器の軽重、強度、造形と変形耐性を決める要素。"
+      }
+    },
+    {
+      "id": "ground-layer",
+      "order": 3,
+      "name": {
+        "zh-CN": "灰地与基础工序",
+        "zh-TW": "灰地與基礎工序",
+        "en": "Ground Layers and Foundation",
+        "ja": "下地と基礎工程"
+      },
+      "description": {
+        "zh-CN": "介于胎骨与面漆之间的麻布、漆灰与水磨体系，是漆器耐久不裂的关键筋骨。",
+        "zh-TW": "介於胎骨與面漆之間的麻布、漆灰與水磨體系，是漆器耐久不裂的關鍵筋骨。",
+        "en": "The linen linings, mineral ash grounds, and wet-polishing foundations that anchor finish coats and prevent cracking.",
+        "ja": "素地と上塗りの間に施す布着せ、漆下地、水研ぎの工程であり、堅牢さを支える基礎。"
+      }
+    },
+    {
+      "id": "lacquering",
+      "order": 4,
+      "name": {
+        "zh-CN": "髹饰技法",
+        "zh-TW": "髹飾技法",
+        "en": "Lacquering and Surface Techniques",
+        "ja": "髹飾と塗り技法"
+      },
+      "description": {
+        "zh-CN": "通过涂布、罩明、研磨、推光与描绘等手段呈现漆面色泽与肌理的核心髹漆工艺。",
+        "zh-TW": "透過塗布、罩明、研磨、推光與描繪等手段呈現漆面色澤與肌理的核心髹漆工藝。",
+        "en": "Core coating, glazing, polishing, marbling, and brushwork techniques that define the visual surface of lacquerware.",
+        "ja": "塗り、透き漆、研ぎ出し、呂色仕上げ、漆絵などによって漆面の表情を生む技法群。"
+      }
+    },
+    {
+      "id": "carving-and-filling",
+      "order": 5,
+      "name": {
+        "zh-CN": "雕漆与填刻",
+        "zh-TW": "雕漆與填刻",
+        "en": "Carving and Filling",
+        "ja": "彫漆と填漆"
+      },
+      "description": {
+        "zh-CN": "在厚重漆层上以刀代笔进行浮雕、剔刻、填彩或戗金的立体与线刻装饰门类。",
+        "zh-TW": "在厚重漆層上以刀代筆進行浮雕、剔刻、填彩或戧金的立體與線刻裝飾門類。",
+        "en": "Relief carving, layered stratum cutting, incised gold line work, and inlaid polychrome lacquer techniques.",
+        "ja": "塗り重ねた漆層に彫刻、線刻、色漆の充填や沈金を施す立体的装飾技法。"
+      }
+    },
+    {
+      "id": "inlay",
+      "order": 6,
+      "name": {
+        "zh-CN": "镶嵌工艺",
+        "zh-TW": "鑲嵌工藝",
+        "en": "Inlay Crafts",
+        "ja": "加飾と象嵌"
+      },
+      "description": {
+        "zh-CN": "将贝壳、金银箔片、玉石珍宝与漆面齐平或微浮结合，营造光彩与层次的复合装饰。",
+        "zh-TW": "將貝殼、金銀箔片、玉石珍寶與漆面齊平或微浮結合，營造光彩與層次的複合裝飾。",
+        "en": "Composite decorative arts embedding shell, precious metal sheets, and hardstones flush or in relief within lacquer.",
+        "ja": "貝殻、金銀板、玉石などを漆面に埋め込み、光沢と色彩の奥行きを生む加飾技法。"
+      }
+    },
+    {
+      "id": "aesthetics",
+      "order": 7,
+      "name": {
+        "zh-CN": "器韵与鉴赏",
+        "zh-TW": "器韻與鑑賞",
+        "en": "Aesthetics and Connoisseurship",
+        "ja": "器韻と鑑賞"
+      },
+      "description": {
+        "zh-CN": "品鉴漆器光泽、手感、时间痕迹与当代艺术转化的核心审美范畴。",
+        "zh-TW": "品鑑漆器光澤、手感、時間痕跡與當代藝術轉化的核心審美範疇。",
+        "en": "Key connoisseurship concepts for reading lacquer luster, tactile warmth, age patterns, and modern artistic expression.",
+        "ja": "漆器の艶、手触り、経年変化、そして現代漆画への展開を読み解く鑑賞概念。"
+      }
+    }
+  ],
+  "terms": [
+    {
+      "id": "term-raw-urushi",
+      "slug": "raw-urushi",
+      "groupId": "raw-materials",
+      "zh-CN": {
+        "term": "生漆",
+        "definition": "自漆树韧皮部割取、仅经纱布滤去木屑杂质的天然乳白色树液，又称大漆或国漆。遇空气迅速氧化转褐，是所有传统漆灰、裱布与精制漆料的源头。"
+      },
+      "zh-TW": {
+        "term": "生漆",
+        "definition": "自漆樹韌皮部割取、僅經紗布濾去木屑雜質的天然乳白色樹液，又稱大漆或國漆。遇空氣迅速氧化轉褐，是所有傳統漆灰、裱布與精製漆料的源頭。"
+      },
+      "en": {
+        "term": "Raw Urushi",
+        "definition": "Unrefined milky sap tapped from the bark of the lacquer tree and strained through cloth. Oxidizing rapidly to dark brown in air, it is the foundational binder for grounds, linen lining, and refined finish lacquers."
+      },
+      "ja": {
+        "term": "生漆",
+        "definition": "ウルシの樹皮から採取し、布で不純物のみを濾した未精製の天然樹液。空気に触れると急速に褐色化し、下地や布着せ、各種精製漆の原料となる。"
+      },
+      "relatedTermIds": [
+        "term-refined-lacquer",
+        "term-urushiol-laccase",
+        "term-curing-chamber"
+      ],
+      "relatedSchoolIds": [
+        "school-chengdu",
+        "school-huizhou",
+        "school-chu"
+      ],
+      "relatedArticleSlugs": [
+        "tapping-laccase",
+        "shadow-room-humidity"
+      ],
+      "suggestedImageSlotId": "v2-slot-08"
+    },
+    {
+      "id": "term-refined-lacquer",
+      "slug": "refined-lacquer",
+      "groupId": "raw-materials",
+      "zh-CN": {
+        "term": "熟漆",
+        "definition": "将生漆经日晒搅拌或温和加热脱去多余水分，并使颗粒均质化后制成的精制漆料。成膜更致密透亮，可用于中涂、面涂或调配各类色漆与透明罩漆。"
+      },
+      "zh-TW": {
+        "term": "熟漆",
+        "definition": "將生漆經日曬攪拌或溫和加熱脫去多餘水分，並使顆粒均質化後製成的精製漆料。成膜更緻密透亮，可用於中塗、面塗或調配各類色漆與透明罩漆。"
+      },
+      "en": {
+        "term": "Refined Lacquer",
+        "definition": "Raw lacquer sap stirred under sunlight or gentle heat to evaporate excess moisture and homogenize its emulsion. It cures into a denser, clearer film suitable for upper coats, glazing, and pigment mixing."
+      },
+      "ja": {
+        "term": "精製漆",
+        "definition": "生漆を撹拌しながら水分を飛ばし、粒子を均一化して透明度と光沢を高めた漆。中塗りや上塗り、色漆や透き漆の調製に用いられる。"
+      },
+      "relatedTermIds": [
+        "term-raw-urushi",
+        "term-tuiguang-lacquer",
+        "term-zhaoming-glazing"
+      ],
+      "relatedSchoolIds": [
+        "school-fuzhou",
+        "school-pingyao",
+        "school-yangzhou"
+      ],
+      "relatedArticleSlugs": [
+        "tapping-laccase",
+        "tuiguang-luster"
+      ],
+      "suggestedImageSlotId": "v2-slot-03"
+    },
+    {
+      "id": "term-tuiguang-lacquer",
+      "slug": "tuiguang-lacquer",
+      "groupId": "raw-materials",
+      "zh-CN": {
+        "term": "推光漆",
+        "definition": "专为最终面层推光抛光而精炼的优质黑漆或透明漆，不含油分，固化后硬度高、漆膜细腻，经细炭水磨与掌心推擦可呈现深邃如镜的幽光。"
+      },
+      "zh-TW": {
+        "term": "推光漆",
+        "definition": "專為最終面層推光拋光而精煉的優質黑漆或透明漆，不含油分，固化後硬度高、漆膜細膩，經細炭水磨與掌心推擦可呈現深邃如鏡的幽光。"
+      },
+      "en": {
+        "term": "Polishing Lacquer",
+        "definition": "Oil-free refined black or clear lacquer formulated specifically for final hand-polishing. Its hard, ultra-fine cured film responds to charcoal abrasion and palm burnishing with deep mirror luster."
+      },
+      "ja": {
+        "term": "呂色漆",
+        "definition": "油分を加えず精製した研ぎ出し専用の黒漆または透き漆。硬化後の硬度と緻密さに優れ、炭研ぎと胴擦りによって深い鏡面の艶を生む。"
+      },
+      "relatedTermIds": [
+        "term-tuiguang-polishing",
+        "term-black-lacquer",
+        "term-raking-luster"
+      ],
+      "relatedSchoolIds": [
+        "school-pingyao",
+        "school-fuzhou"
+      ],
+      "relatedArticleSlugs": [
+        "tuiguang-luster"
+      ],
+      "suggestedImageSlotId": "v2-slot-16"
+    },
+    {
+      "id": "term-cinnabar-lacquer",
+      "slug": "cinnabar-lacquer",
+      "groupId": "raw-materials",
+      "zh-CN": {
+        "term": "朱漆",
+        "definition": "以天然朱砂研磨极细后调入精制透明漆而成的红色漆料，是中国新石器时代以来最具礼制与审美象征意义的经典漆色，广泛用于素髹、彩绘与剔红雕漆。"
+      },
+      "zh-TW": {
+        "term": "朱漆",
+        "definition": "以天然朱砂研磨極細後調入精製透明漆而成的紅色漆料，是中國新石器時代以來最具禮制與審美象徵意義的經典漆色，廣泛用於素髹、彩繪與剔紅雕漆。"
+      },
+      "en": {
+        "term": "Cinnabar Lacquer",
+        "definition": "Red lacquer compounded by grinding natural cinnabar mineral into translucent refined urushi. Treasured since Neolithic China for ritual and court wares, it is essential to monochrome red vessels and carved cinnabar lacquer."
+      },
+      "ja": {
+        "term": "朱漆",
+        "definition": "微細に摺った天然朱砂を透き漆に練り込んだ赤色の色漆。新石器時代から礼器や調度に重用され、朱塗りや堆朱の要となる。"
+      },
+      "relatedTermIds": [
+        "term-tihong-cinnabar",
+        "term-black-lacquer",
+        "term-monochrome-lacquer"
+      ],
+      "relatedSchoolIds": [
+        "school-beijing",
+        "school-chu",
+        "school-chengdu"
+      ],
+      "relatedArticleSlugs": [
+        "cinnabar-hundred-coats"
+      ],
+      "suggestedImageSlotId": "v2-slot-14"
+    },
+    {
+      "id": "term-black-lacquer",
+      "slug": "black-lacquer",
+      "groupId": "raw-materials",
+      "zh-CN": {
+        "term": "黑漆",
+        "definition": "通过铁化合物与漆酚发生络合反应发黑，或调入松烟墨粉制成的深黑色漆料。色泽沉静凝重，能最大程度衬托朱红、金箔与螺钿的光华。"
+      },
+      "zh-TW": {
+        "term": "黑漆",
+        "definition": "透過鐵化合物與漆酚發生絡合反應發黑，或調入松煙墨粉製成的深黑色漆料。色澤沉靜凝重，能最大程度襯托朱紅、金箔與螺鈿的光華。"
+      },
+      "en": {
+        "term": "Black Lacquer",
+        "definition": "Deep black lacquer produced either by reacting iron compounds with urushiol or by blending pine-soot pigment into refined sap. Its quiet density provides the classic ground for cinnabar, gold, and mother-of-pearl."
+      },
+      "ja": {
+        "term": "黒漆",
+        "definition": "鉄分とウルシオールの反応や松煙の混和によって黒く発色させた漆。重厚な黒地は朱漆、金箔、螺鈿の輝きを際立たせる。"
+      },
+      "relatedTermIds": [
+        "term-tuiguang-lacquer",
+        "term-tihei-black",
+        "term-raking-luster"
+      ],
+      "relatedSchoolIds": [
+        "school-pingyao",
+        "school-yangzhou",
+        "school-chu"
+      ],
+      "relatedArticleSlugs": [
+        "tuiguang-luster",
+        "song-monochrome-rim"
+      ],
+      "suggestedImageSlotId": "v2-slot-03"
+    },
+    {
+      "id": "term-urushiol-laccase",
+      "slug": "urushiol-laccase",
+      "groupId": "raw-materials",
+      "zh-CN": {
+        "term": "漆酚与漆酶",
+        "definition": "生漆中最核心的两种活性成分：漆酚是构成耐酸碱高分子网状漆膜的主体，漆酶则是催化漆酚在适宜温湿度下氧化聚合的生物酶，使大漆并非靠干燥蒸发、而是靠湿气固化。"
+      },
+      "zh-TW": {
+        "term": "漆酚與漆酵素",
+        "definition": "生漆中最核心的兩種活性成分：漆酚是構成耐酸鹼高分子網狀漆膜的主體，漆酵素則是催化漆酚在適宜溫濕度下氧化聚合的生物酵素，使大漆並非靠乾燥蒸發、而是靠濕氣固化。"
+      },
+      "en": {
+        "term": "Urushiol and Laccase",
+        "definition": "The two vital bioactive components of raw lacquer: urushiol forms the durable cross-linked polymer network, while the enzyme laccase catalyzes its oxidative polymerization in warm, humid air rather than through solvent evaporation."
+      },
+      "ja": {
+        "term": "ウルシオールとラッカーゼ",
+        "definition": "生漆の硬化を担う二大成分。主成分のウルシオールが堅牢な高分子被膜を形成し、酸化酵素ラッカーゼが適度な温度と湿度の下で重合反応を促進する。"
+      },
+      "relatedTermIds": [
+        "term-raw-urushi",
+        "term-curing-chamber"
+      ],
+      "relatedSchoolIds": [
+        "school-fuzhou",
+        "school-chengdu",
+        "school-huizhou"
+      ],
+      "relatedArticleSlugs": [
+        "tapping-laccase",
+        "shadow-room-humidity"
+      ],
+      "suggestedImageSlotId": "v2-slot-07"
+    },
+    {
+      "id": "term-curing-chamber",
+      "slug": "curing-chamber",
+      "groupId": "raw-materials",
+      "zh-CN": {
+        "term": "荫房",
+        "definition": "漆工用以维持恒定温度与高相对湿度的密闭暗室或木柜。通常保持约二十四至二十八摄氏度、百分之七十五至八十五相对湿度，为漆酶提供温和均匀的聚合环境，防止漆膜起皱失光。"
+      },
+      "zh-TW": {
+        "term": "蔭房",
+        "definition": "漆工用以維持恆定溫度與高相對濕度的密閉暗室或木櫃。通常保持約二十四至二十八攝氏度、百分之七十五至八十五相對濕度，為漆酵素提供溫和均勻的聚合環境，防止漆膜起皺失光。"
+      },
+      "en": {
+        "term": "Humidity Curing Chamber",
+        "definition": "An enclosed dark room or wooden cabinet maintained at roughly twenty-four to twenty-eight degrees Celsius and seventy-five to eighty-five percent relative humidity, enabling laccase to cure urushi evenly without wrinkling."
+      },
+      "ja": {
+        "term": "漆室",
+        "definition": "漆の硬化に最適な温度と高湿度を保つための密閉された木製庫や暗室。漆酵素の働きを促し、ちぢみや曇りを防ぎながら均一に硬化させる。"
+      },
+      "relatedTermIds": [
+        "term-urushiol-laccase",
+        "term-raw-urushi",
+        "term-craquelure-duanwen"
+      ],
+      "relatedSchoolIds": [
+        "school-fuzhou",
+        "school-yangzhou",
+        "school-pingyao"
+      ],
+      "relatedArticleSlugs": [
+        "shadow-room-humidity"
+      ],
+      "suggestedImageSlotId": "v2-slot-07"
+    },
+    {
+      "id": "term-wood-core",
+      "slug": "wood-core",
+      "groupId": "substrate",
+      "zh-CN": {
+        "term": "木胎",
+        "definition": "以干燥稳定的木材经旋制、挖凿、卷曲或榫卯拼合而成的器物骨架，是中国漆器历史最悠久、应用最广的胎骨类型，常见于盘、碗、匣、屏风与家具。"
+      },
+      "zh-TW": {
+        "term": "木胎",
+        "definition": "以乾燥穩定的木材經旋製、挖鑿、捲曲或榫卯拼合而成的器物骨架，是中國漆器歷史最悠久、應用最廣的胎骨類型，常見於盤、碗、匣、屏風與家具。"
+      },
+      "en": {
+        "term": "Wood Core",
+        "definition": "A lacquer substrate shaped from seasoned timber by lathe-turning, hollowing, bending thin strips, or mortise-and-tenon joinery. It is the oldest and most versatile foundation in Chinese lacquerware."
+      },
+      "ja": {
+        "term": "木胎",
+        "definition": "乾燥させた木材を挽き物、刳り物、曲げ物、指物などで成形した素地。中国漆器で最も歴史が長く、碗や盤、箱、家具まで幅広く使われる。"
+      },
+      "relatedTermIds": [
+        "term-linen-lining",
+        "term-ash-grounding",
+        "term-dry-lacquer-tuotai"
+      ],
+      "relatedSchoolIds": [
+        "school-chu",
+        "school-pingyao",
+        "school-yangzhou",
+        "school-tianshui"
+      ],
+      "relatedArticleSlugs": [
+        "wood-core-linen"
+      ],
+      "suggestedImageSlotId": "v2-slot-10"
+    },
+    {
+      "id": "term-dry-lacquer-tuotai",
+      "slug": "dry-lacquer-tuotai",
+      "groupId": "substrate",
+      "zh-CN": {
+        "term": "脱胎夹纻",
+        "definition": "以泥模或木模塑形，外层反复裱贴夏布与生漆、批灰固化后，再将内部原模掏空脱去，仅留由麻布与大漆凝结而成的轻盈坚韧空心胎骨，又称干漆夹纻。"
+      },
+      "zh-TW": {
+        "term": "脫胎夾紵",
+        "definition": "以泥模或木模塑形，外層反覆裱貼夏布與生漆、批灰固化後，再將內部原模掏空脫去，僅留由麻布與大漆凝結而成的輕盈堅韌空心胎骨，又稱乾漆夾紵。"
+      },
+      "en": {
+        "term": "Bodiless Dry Lacquer",
+        "definition": "A hollow core technique in which layers of ramie cloth soaked in raw lacquer are laminated over a clay or wooden mold; once cured, the mold is removed, leaving a remarkably lightweight yet rigid shell."
+      },
+      "ja": {
+        "term": "脱活乾漆",
+        "definition": "粘土や木の原型に麻布を漆で幾重にも貼り重ねて硬化させた後、内部の原型を取り除いて仕上げる中空の技法。極めて軽量で堅牢な器や仏像を生む。"
+      },
+      "relatedTermIds": [
+        "term-linen-lining",
+        "term-chibaosha-red-glitter",
+        "term-wood-core"
+      ],
+      "relatedSchoolIds": [
+        "school-fuzhou",
+        "school-chu",
+        "school-huizhou"
+      ],
+      "relatedArticleSlugs": [
+        "dry-lacquer-ramie"
+      ],
+      "suggestedImageSlotId": "v2-slot-06"
+    },
+    {
+      "id": "term-bamboo-core",
+      "slug": "bamboo-core",
+      "groupId": "substrate",
+      "zh-CN": {
+        "term": "竹胎",
+        "definition": "以竹篾编织或竹片拼接成器形，再施以漆灰与髹漆的胎骨，亦称篮胎。自战国汉代至明清南方产区均有应用，质地轻巧透气，富有弹性。"
+      },
+      "zh-TW": {
+        "term": "竹胎",
+        "definition": "以竹篾編織或竹片拼接成器形，再施以漆灰與髹漆的胎骨，亦稱籃胎。自戰國漢代至明清南方產區均有應用，質地輕巧透氣，富有彈性。"
+      },
+      "en": {
+        "term": "Bamboo Core",
+        "definition": "A substrate woven from split bamboo strips or joined bamboo slats before receiving ash grounds and lacquer coats. Prized across southern workshops from the Warring States onward for its lightness and resilience."
+      },
+      "ja": {
+        "term": "籃胎",
+        "definition": "細く割いた竹ひごを編み上げ、漆下地と上塗りを施した素地。軽くてしなやかな特性を持ち、戦国時代から南方地域を中心に受け継がれている。"
+      },
+      "relatedTermIds": [
+        "term-wood-core",
+        "term-ash-grounding"
+      ],
+      "relatedSchoolIds": [
+        "school-chengdu",
+        "school-chu"
+      ],
+      "relatedArticleSlugs": [
+        "wood-core-linen"
+      ],
+      "suggestedImageSlotId": "v2-slot-17"
+    },
+    {
+      "id": "term-leather-core",
+      "slug": "leather-core",
+      "groupId": "substrate",
+      "zh-CN": {
+        "term": "皮胎",
+        "definition": "以熟制牛皮、马皮等兽皮绷塑成甲胄、盾牌、行囊或酒器器形，再反复髹漆固化的胎骨。兼顾轻便与抗冲击性，在战国秦汉军旅与出行用器中尤为发达。"
+      },
+      "zh-TW": {
+        "term": "皮胎",
+        "definition": "以熟製牛皮、馬皮等獸皮繃塑成甲冑、盾牌、行囊或酒器器形，再反覆髹漆固化的胎骨。兼顧輕便與抗衝擊性，在戰國秦漢軍旅與出行用器中尤為發達。"
+      },
+      "en": {
+        "term": "Leather Core",
+        "definition": "A resilient substrate molded from treated hide and sealed under successive lacquer coats. Combining impact resistance with low weight, it was widely used for Warring States and Han armor, shields, and travel vessels."
+      },
+      "ja": {
+        "term": "皮胎",
+        "definition": "鞣した牛革や馬革を成形し、漆を塗り固めて仕上げた素地。軽量で耐衝撃性に優れ、戦国から秦漢期の甲冑や盾、携帯用の器に多く用いられた。"
+      },
+      "relatedTermIds": [
+        "term-wood-core",
+        "term-painted-lacquer"
+      ],
+      "relatedSchoolIds": [
+        "school-chu",
+        "school-chengdu"
+      ],
+      "relatedArticleSlugs": [
+        "wood-core-linen"
+      ],
+      "suggestedImageSlotId": "v2-slot-17"
+    },
+    {
+      "id": "term-ceramic-core",
+      "slug": "ceramic-core",
+      "groupId": "substrate",
+      "zh-CN": {
+        "term": "瓷胎",
+        "definition": "以烧结成型的陶瓷器作为胎体，在其表面打磨粗化或施以过渡底漆后再行髹漆、描金或镶嵌螺钿的复合胎骨，兼得瓷器形体稳定与大漆温润光华。"
+      },
+      "zh-TW": {
+        "term": "瓷胎",
+        "definition": "以燒結成型的陶瓷器作為胎體，在其表面打磨粗化或施以過渡底漆後再行髹漆、描金或鑲嵌螺鈿的複合胎骨，兼得瓷器形體穩定與大漆溫潤光華。"
+      },
+      "en": {
+        "term": "Ceramic Core",
+        "definition": "A composite substrate using fired stoneware or porcelain as an inert body beneath lacquer, gilding, or shell inlay, pairing ceramic dimensional stability with the tactile warmth of urushi."
+      },
+      "ja": {
+        "term": "陶胎",
+        "definition": "焼成した陶磁器を素地とし、表面に漆を塗り重ねたり螺鈿や金飾を施したりする技法。陶磁器の安定性と漆の温もりを併せ持つ。"
+      },
+      "relatedTermIds": [
+        "term-lacquer-sand-core",
+        "term-luodian-mother-of-pearl"
+      ],
+      "relatedSchoolIds": [
+        "school-beijing",
+        "school-yangzhou"
+      ],
+      "relatedArticleSlugs": [
+        "urushi-daily-vessel"
+      ],
+      "suggestedImageSlotId": "v2-slot-17"
+    },
+    {
+      "id": "term-lacquer-sand-core",
+      "slug": "lacquer-sand-core",
+      "groupId": "substrate",
+      "zh-CN": {
+        "term": "漆砂胎",
+        "definition": "在木胎或脱胎骨架上，以生漆调和极细金刚砂、河砂或石末反复髹涂研磨而成的特种胎面，尤以徽州漆砂砚著称，既轻便不损毫，又具发墨如石之功。"
+      },
+      "zh-TW": {
+        "term": "漆砂胎",
+        "definition": "在木胎或脫胎骨架上，以生漆調和極細金剛砂、河砂或石末反覆髹塗研磨而成的特種胎面，尤以徽州漆砂硯著稱，既輕便不損毫，又具發墨如石之功。"
+      },
+      "en": {
+        "term": "Lacquer-Sand Core",
+        "definition": "A specialized composite body coated with raw lacquer mixed with finely graded mineral sand over wood or dry lacquer. Celebrated in Huizhou lacquer-sand inkstones, it grinds ink smoothly while remaining remarkably light."
+      },
+      "ja": {
+        "term": "漆砂胎",
+        "definition": "木胎や乾漆の素地に微細な鉱物砂を混ぜた生漆を塗り重ねて研ぎ出す特殊な胎。特に徽州の漆砂硯で知られ、軽量ながら石硯に匹敵する発墨を誇る。"
+      },
+      "relatedTermIds": [
+        "term-dry-lacquer-tuotai",
+        "term-tile-ash",
+        "term-xipi-marbled"
+      ],
+      "relatedSchoolIds": [
+        "school-huizhou"
+      ],
+      "relatedArticleSlugs": [
+        "tile-ash-antler"
+      ],
+      "suggestedImageSlotId": "v2-slot-09"
+    },
+    {
+      "id": "term-tile-ash",
+      "slug": "tile-ash",
+      "groupId": "ground-layer",
+      "zh-CN": {
+        "term": "瓦灰",
+        "definition": "取老旧青砖或青瓦经锤捣、研磨并按粗、中、细目数过筛所得的矿物灰粉。调入生漆后批刮于胎面，能填平木纹布眼、增强漆胎硬度与抗形变能力。"
+      },
+      "zh-TW": {
+        "term": "瓦灰",
+        "definition": "取老舊青磚或青瓦經錘搗、研磨並按粗、中、細目數過篩所得的礦物灰粉。調入生漆後批刮於胎面，能填平木紋布眼、增強漆胎硬度與抗形變能力。"
+      },
+      "en": {
+        "term": "Tile Ash",
+        "definition": "Crushed, ground, and graded powder made from aged grey clay tiles or bricks. Mixed with raw lacquer and troweled onto the core, it levels the surface and forms a hard, durable mineral foundation."
+      },
+      "ja": {
+        "term": "地の粉",
+        "definition": "古い瓦や焼成土を砕いて粒度を揃えた鉱物粉。生漆と練り合わせて下地として塗ることで、素地の凹凸を埋め、堅牢で狂いの少ない器体をつくる。"
+      },
+      "relatedTermIds": [
+        "term-antler-powder",
+        "term-ash-grounding",
+        "term-charcoal-polishing"
+      ],
+      "relatedSchoolIds": [
+        "school-fuzhou",
+        "school-yangzhou",
+        "school-pingyao",
+        "school-huizhou"
+      ],
+      "relatedArticleSlugs": [
+        "tile-ash-antler"
+      ],
+      "suggestedImageSlotId": "v2-slot-09"
+    },
+    {
+      "id": "term-antler-powder",
+      "slug": "antler-powder",
+      "groupId": "ground-layer",
+      "zh-CN": {
+        "term": "鹿角霜",
+        "definition": "鹿角经煅烧或熬胶后研磨过筛所得的洁白细腻骨灰粉，颗粒柔润而富有吸附力。古代常用于高档细灰层及古琴、官造漆器灰胎，打磨后漆面细腻且不易崩裂。"
+      },
+      "zh-TW": {
+        "term": "鹿角霜",
+        "definition": "鹿角經煆燒或熬膠後研磨過篩所得的潔白細膩骨灰粉，顆粒柔潤而富有吸附力。古代常用於高檔細灰層及古琴、官造漆器灰胎，打磨後漆面細膩且不易崩裂。"
+      },
+      "en": {
+        "term": "Antler Powder",
+        "definition": "Fine white mineral powder ground from calcined deer antler. Prized in high-grade fine grounds and qin zither lacquering, it blends smoothly with urushi to produce a resilient, velvety foundation."
+      },
+      "ja": {
+        "term": "鹿角粉",
+        "definition": "鹿の角を焼成して細かく挽いた白色の粉。粒子が繊細で漆とのなじみが良く、上質な仕上げ下地や古琴の漆層、また最終研磨の磨き粉としても使われる。"
+      },
+      "relatedTermIds": [
+        "term-tile-ash",
+        "term-ash-grounding",
+        "term-craquelure-duanwen"
+      ],
+      "relatedSchoolIds": [
+        "school-beijing",
+        "school-huizhou"
+      ],
+      "relatedArticleSlugs": [
+        "tile-ash-antler",
+        "craquelure-time-scale"
+      ],
+      "suggestedImageSlotId": "v2-slot-09"
+    },
+    {
+      "id": "term-linen-lining",
+      "slug": "linen-lining",
+      "groupId": "ground-layer",
+      "zh-CN": {
+        "term": "裱布",
+        "definition": "又称披麻或糊布。以生漆调糊将夏布、苎麻布平整贴覆于木胎表面及接缝处，借植物纤维的双向拉结力抑制木材干缩湿胀，防止日后开裂脱漆。"
+      },
+      "zh-TW": {
+        "term": "裱布",
+        "definition": "又稱披麻或糊布。以生漆調糊將夏布、苧麻布平整貼覆於木胎表面及接縫處，借植物纖維的雙向拉結力抑制木材乾縮濕脹，防止日後開裂脫漆。"
+      },
+      "en": {
+        "term": "Linen Lining",
+        "definition": "The reinforcing step of bonding fine ramie or hemp cloth onto a wooden core and its joints with raw lacquer paste, restraining seasonal wood movement so the lacquer film will not split."
+      },
+      "ja": {
+        "term": "布着せ",
+        "definition": "木地の表面や継ぎ目に麻布を生漆糊で隙間なく貼り付ける補強工程。木材の伸縮を抑え、漆層の割れや剥落を防ぐ重要な下仕事である。"
+      },
+      "relatedTermIds": [
+        "term-wood-core",
+        "term-dry-lacquer-tuotai",
+        "term-ash-grounding"
+      ],
+      "relatedSchoolIds": [
+        "school-fuzhou",
+        "school-pingyao",
+        "school-yangzhou",
+        "school-chu"
+      ],
+      "relatedArticleSlugs": [
+        "wood-core-linen",
+        "dry-lacquer-ramie"
+      ],
+      "suggestedImageSlotId": "v2-slot-06"
+    },
+    {
+      "id": "term-ash-grounding",
+      "slug": "ash-grounding",
+      "groupId": "ground-layer",
+      "zh-CN": {
+        "term": "刮灰",
+        "definition": "又称批灰或披灰。用牛角刮刀或竹木刮板将生漆与瓦灰、猪血料或鹿角霜调成的腻子，按由粗至细的顺序分道批刮于胎面，每道阴干水磨，奠定平直坚固的器壁。"
+      },
+      "zh-TW": {
+        "term": "刮灰",
+        "definition": "又稱批灰或披灰。用牛角刮刀或竹木刮板將生漆與瓦灰、豬血料或鹿角霜調成的膩子，按由粗至細的順序分道批刮於胎面，每道陰乾水磨，奠定平直堅固的器壁。"
+      },
+      "en": {
+        "term": "Ash Grounding",
+        "definition": "Applying successive coats of lacquer-and-ash putty with horn or bamboo spatulas, progressing from coarse to fine grades with curing and wet-sanding between layers to establish a true, rigid body."
+      },
+      "ja": {
+        "term": "下地付け",
+        "definition": "生漆に地の粉などを混ぜた錆や下地を、箆で粗めから細かめへと段階的に塗り重ねる工程。各層の硬化と水研ぎを経て平滑で強固な器面を築く。"
+      },
+      "relatedTermIds": [
+        "term-tile-ash",
+        "term-antler-powder",
+        "term-charcoal-polishing"
+      ],
+      "relatedSchoolIds": [
+        "school-fuzhou",
+        "school-pingyao",
+        "school-yangzhou",
+        "school-chengdu"
+      ],
+      "relatedArticleSlugs": [
+        "tile-ash-antler",
+        "wood-core-linen"
+      ],
+      "suggestedImageSlotId": "v2-slot-09"
+    },
+    {
+      "id": "term-charcoal-polishing",
+      "slug": "charcoal-polishing",
+      "groupId": "ground-layer",
+      "zh-CN": {
+        "term": "水磨",
+        "definition": "以油石、细砂或桐木炭、椴木炭蘸水反复打磨已固化的灰地与漆层。水膜既能降温抑尘，又能帮助匠人凭手感判断器面的平顺度，消除刷痕与颗粒。"
+      },
+      "zh-TW": {
+        "term": "水磨",
+        "definition": "以油石、細砂或桐木炭、椴木炭蘸水反覆打磨已固化的灰地與漆層。水膜既能降溫抑塵，又能幫助匠人憑手感判斷器面的平順度，消除刷痕與顆粒。"
+      },
+      "en": {
+        "term": "Wet Charcoal Polishing",
+        "definition": "Abrading cured ground and lacquer layers with water and fine stones or paulownia charcoal blocks. Water cools the surface, carries away dust, and lets the artisan feel and level every brushstroke."
+      },
+      "ja": {
+        "term": "水研ぎ",
+        "definition": "硬化した下地や漆層を砥石や駿河炭などに水を付けて丁寧に研ぎ上げる工程。刷毛目や微細な凹凸を取り除き、次の塗りや磨きに備える。"
+      },
+      "relatedTermIds": [
+        "term-tuiguang-polishing",
+        "term-ash-grounding",
+        "term-xipi-marbled"
+      ],
+      "relatedSchoolIds": [
+        "school-pingyao",
+        "school-huizhou",
+        "school-fuzhou"
+      ],
+      "relatedArticleSlugs": [
+        "tuiguang-luster",
+        "xipi-marbled-lacquer"
+      ],
+      "suggestedImageSlotId": "v2-slot-16"
+    },
+    {
+      "id": "term-lacquer-primer",
+      "slug": "lacquer-primer",
+      "groupId": "ground-layer",
+      "zh-CN": {
+        "term": "糙漆",
+        "definition": "灰地打磨完成后施涂的过渡性底漆与中涂漆层。它渗入并封固多孔的灰层表面，增强漆层附着力，使后续面漆色泽饱满均匀而不出现发花吸漆。"
+      },
+      "zh-TW": {
+        "term": "糙漆",
+        "definition": "灰地打磨完成後施塗的過渡性底漆與中塗漆層。它滲入並封固多孔的灰層表面，增強漆層附著力，使後續面漆色澤飽滿均勻而不出現發花吸漆。"
+      },
+      "en": {
+        "term": "Primer Coat",
+        "definition": "The sealing undercoat and intermediate lacquer layers applied after polishing the ash ground. It penetrates and locks the porous foundation so final finish coats cure evenly with full color saturation."
+      },
+      "ja": {
+        "term": "固め漆",
+        "definition": "研ぎ終えた下地の細孔に浸透させて表面を締め固める下塗りおよび中塗り工程。上塗り漆の吸い込みを防ぎ、均一で艶やかな塗膜を支える。"
+      },
+      "relatedTermIds": [
+        "term-ash-grounding",
+        "term-refined-lacquer",
+        "term-zhaoming-glazing"
+      ],
+      "relatedSchoolIds": [
+        "school-fuzhou",
+        "school-chengdu",
+        "school-pingyao"
+      ],
+      "relatedArticleSlugs": [
+        "tile-ash-antler"
+      ],
+      "suggestedImageSlotId": "v2-slot-09"
+    },
+    {
+      "id": "term-tuiguang-polishing",
+      "slug": "tuiguang-polishing",
+      "groupId": "lacquering",
+      "zh-CN": {
+        "term": "推光",
+        "definition": "又称退光。面漆阴干后先以细炭水磨至平，再蘸极细砖灰、瓦灰或鹿角粉以绵纸及人手掌心反复推擦抛光，使漆面泛出含蓄深沉、手触生温的镜面宝光。"
+      },
+      "zh-TW": {
+        "term": "推光",
+        "definition": "又稱退光。面漆陰乾後先以細炭水磨至平，再蘸極細磚灰、瓦灰或鹿角粉以綿紙及人手掌心反覆推擦拋光，使漆面泛出含蓄深沉、手觸生溫的鏡面寶光。"
+      },
+      "en": {
+        "term": "Hand-Polished Mirror Finish",
+        "definition": "A signature finishing process in which cured top lacquer is wet-honed with fine charcoal and repeatedly burnished with ultra-fine ash powder and the bare palm, yielding a quiet, warm mirror sheen."
+      },
+      "ja": {
+        "term": "呂色仕上げ",
+        "definition": "上塗りした呂色漆を炭で研ぎ、砥の粉や鹿角粉を用いて掌で丹念に磨き上げる仕上げ法。鏡のような深みと温もりのある光沢を生み出す。"
+      },
+      "relatedTermIds": [
+        "term-tuiguang-lacquer",
+        "term-charcoal-polishing",
+        "term-raking-luster"
+      ],
+      "relatedSchoolIds": [
+        "school-pingyao",
+        "school-fuzhou",
+        "school-yangzhou"
+      ],
+      "relatedArticleSlugs": [
+        "tuiguang-luster"
+      ],
+      "suggestedImageSlotId": "v2-slot-16"
+    },
+    {
+      "id": "term-kaiqing-wiping",
+      "slug": "kaiqing-wiping",
+      "groupId": "lacquering",
+      "zh-CN": {
+        "term": "揩清",
+        "definition": "以软布或丝绵蘸极薄精制生漆反复擦拭木器或推光漆面，并随即拭去多余浮漆的工艺。既用于显现天然木纹的薄涂保护，也用于推光末尾的提亮固光。"
+      },
+      "zh-TW": {
+        "term": "揩清",
+        "definition": "以軟布或絲綿蘸極薄精製生漆反覆擦拭木器或推光漆面，並隨即拭去多餘浮漆的工藝。既用於顯現天然木紋的薄塗保護，也用於推光末尾的提亮固光。"
+      },
+      "en": {
+        "term": "Wiping Lacquer",
+        "definition": "Rubbing gossamer-thin coats of refined raw lacquer into wood grain or onto a polished lacquer surface with cloth or silk wadding and wiping away excess sap, either to reveal natural grain or to deepen final luster."
+      },
+      "ja": {
+        "term": "摺り漆",
+        "definition": "生漆を布や綿で木地や漆面に薄く摺り込み、余分を拭き取って硬化を繰り返す技法。木目を活かす仕上げや呂色磨きの艶上げに用いられる。"
+      },
+      "relatedTermIds": [
+        "term-tuiguang-polishing",
+        "term-raw-urushi",
+        "term-warm-tactility"
+      ],
+      "relatedSchoolIds": [
+        "school-pingyao",
+        "school-fuzhou"
+      ],
+      "relatedArticleSlugs": [
+        "tuiguang-luster",
+        "urushi-daily-vessel"
+      ],
+      "suggestedImageSlotId": "v2-slot-18"
+    },
+    {
+      "id": "term-zhaoming-glazing",
+      "slug": "zhaoming-glazing",
+      "groupId": "lacquering",
+      "zh-CN": {
+        "term": "罩明",
+        "definition": "又称罩漆。在色漆、彩绘、金银箔或赤宝砂装饰层之外，薄涂一层高透明度精制清漆并细磨推光。如同覆上一层琥珀玻璃，既保护纹饰，又令色彩更显深沉透亮。"
+      },
+      "zh-TW": {
+        "term": "罩明",
+        "definition": "又稱罩漆。在色漆、彩繪、金銀箔或赤寶砂裝飾層之外，薄塗一層高透明度精製清漆並細磨推光。如同覆上一層琥珀玻璃，既保護紋飾，又令色彩更顯深沉透亮。"
+      },
+      "en": {
+        "term": "Translucent Overglaze",
+        "definition": "Applying a thin, crystal-clear coat of refined translucent lacquer over painted, gilded, or metallic-powder decoration, acting like a veil of amber glass that protects the motif and enriches its depth."
+      },
+      "ja": {
+        "term": "透き漆上塗り",
+        "definition": "色漆や金箔、漆絵の上に透明度の高い透き漆を薄く塗り重ねて研ぎ出す技法。装飾を保護しつつ、琥珀のような奥行きと深みを与える。"
+      },
+      "relatedTermIds": [
+        "term-refined-lacquer",
+        "term-chibaosha-red-glitter",
+        "term-miaojin-gold-painting"
+      ],
+      "relatedSchoolIds": [
+        "school-fuzhou",
+        "school-pingyao",
+        "school-chengdu"
+      ],
+      "relatedArticleSlugs": [
+        "pingtuo-gold-glaze",
+        "tuiguang-luster"
+      ],
+      "suggestedImageSlotId": "v2-slot-03"
+    },
+    {
+      "id": "term-monochrome-lacquer",
+      "slug": "monochrome-lacquer",
+      "groupId": "lacquering",
+      "zh-CN": {
+        "term": "一色漆",
+        "definition": "又称素髹。全器不施繁复雕绘镶嵌，仅以单一纯色漆层（多为黑、朱、紫褐等）配合精炼的葵口、莲瓣或折沿造型取胜，是宋代文人漆器极简美学的巅峰。"
+      },
+      "zh-TW": {
+        "term": "一色漆",
+        "definition": "又稱素髹。全器不施繁複雕繪鑲嵌，僅以單一純色漆層（多為黑、朱、紫褐等）配合精煉的葵口、蓮瓣或折沿造型取勝，是宋代文人漆器極簡美學的巔峰。"
+      },
+      "en": {
+        "term": "Monochrome Lacquer",
+        "definition": "Unadorned single-color lacquerware—typically black, cinnabar, or chestnut brown—relying purely on refined lobed silhouettes, crisp rims, and luminous surface depth, epitomized by Song dynasty vessels."
+      },
+      "ja": {
+        "term": "一色塗り",
+        "definition": "文様や加飾を排し、黒・朱・溜など単色の漆と洗練された器形のみで美を体現する素髹の技法。宋代漆器の簡素で気品ある美意識を代表する。"
+      },
+      "relatedTermIds": [
+        "term-black-lacquer",
+        "term-cinnabar-lacquer",
+        "term-raking-luster"
+      ],
+      "relatedSchoolIds": [
+        "school-fuzhou",
+        "school-huizhou"
+      ],
+      "relatedArticleSlugs": [
+        "song-monochrome-rim"
+      ],
+      "suggestedImageSlotId": "v2-slot-15"
+    },
+    {
+      "id": "term-painted-lacquer",
+      "slug": "painted-lacquer",
+      "groupId": "lacquering",
+      "zh-CN": {
+        "term": "彩绘",
+        "definition": "以精制漆料或天然桐油调和朱砂、石黄、石绿、钛白等矿物颜料，直接以画笔在漆地描绘云气、凤鸟、人物或花卉纹样，是战国楚漆与西汉马王堆漆器的灵魂技法。"
+      },
+      "zh-TW": {
+        "term": "彩繪",
+        "definition": "以精製漆料或天然桐油調和朱砂、石黃、石綠、鈦白等礦物顏料，直接以畫筆在漆地描繪雲氣、鳳鳥、人物或花卉紋樣，是戰國楚漆與西漢馬王堆漆器的靈魂技法。"
+      },
+      "en": {
+        "term": "Painted Lacquer",
+        "definition": "Freehand brush decoration using mineral pigments ground into refined lacquer or natural tung oil. Flowing cloud scrolls, phoenixes, and narrative scenes in painted lacquer defined Warring States Chu and Han artistry."
+      },
+      "ja": {
+        "term": "漆絵",
+        "definition": "朱砂や石黄などの顔料を混ぜた色漆で漆地に直接文様や絵画を描く技法。戦国時代の楚漆器や漢代馬王堆漆器の流麗な雲気文を象徴する。"
+      },
+      "relatedTermIds": [
+        "term-cinnabar-lacquer",
+        "term-miaojin-gold-painting",
+        "term-lacquer-painting"
+      ],
+      "relatedSchoolIds": [
+        "school-chu",
+        "school-pingyao",
+        "school-chengdu"
+      ],
+      "relatedArticleSlugs": [
+        "cinnabar-hundred-coats"
+      ],
+      "suggestedImageSlotId": "v2-slot-17"
+    },
+    {
+      "id": "term-miaojin-gold-painting",
+      "slug": "miaojin-gold-painting",
+      "groupId": "lacquering",
+      "zh-CN": {
+        "term": "描金",
+        "definition": "在推光漆面上以细笔蘸漆液绘出纹样，趁漆膜将干未干之际敷贴金粉或金泥，并可结合堆漆识文形成微浮质感，呈现华贵含蓄的金漆辉映。"
+      },
+      "zh-TW": {
+        "term": "描金",
+        "definition": "在推光漆面上以細筆蘸漆液繪出紋樣，趁漆膜將乾未乾之際敷貼金粉或金泥，並可結合堆漆識文形成微浮質感，呈現華貴含蓄的金漆輝映。"
+      },
+      "en": {
+        "term": "Gold-Painted Lacquer",
+        "definition": "Drawing fine motifs in tacky lacquer on a polished ground and dusting or brushing gold powder onto the lines, sometimes over raised lacquer relief to create luminous metallic accents."
+      },
+      "ja": {
+        "term": "蒔絵",
+        "definition": "漆面上に漆で文様を描き、乾ききる前に金粉や銀粉を蒔き付けて定着させる加飾技法。中国の描金と東アジアの金漆文化で広く発展した。"
+      },
+      "relatedTermIds": [
+        "term-qiangjin-incised-gold",
+        "term-pingtuo-metal-inlay",
+        "term-zhaoming-glazing"
+      ],
+      "relatedSchoolIds": [
+        "school-pingyao",
+        "school-tianshui",
+        "school-fuzhou"
+      ],
+      "relatedArticleSlugs": [
+        "pingtuo-gold-glaze",
+        "qiangjin-incised-gold"
+      ],
+      "suggestedImageSlotId": "v2-slot-12"
+    },
+    {
+      "id": "term-xipi-marbled",
+      "slug": "xipi-marbled",
+      "groupId": "lacquering",
+      "zh-CN": {
+        "term": "犀皮漆",
+        "definition": "又称菠萝漆或虎皮漆，属变涂大类。先以稠漆在胎面点捻起高低不平的纹理，阴干后层层髹涂红、黄、黑、绿等异色漆填平，最后经细磨显露出如行云流水般变幻莫测的斑纹。"
+      },
+      "zh-TW": {
+        "term": "犀皮漆",
+        "definition": "又稱菠蘿漆或虎皮漆，屬變塗大類。先以稠漆在胎面點捻起高低不平的紋理，陰乾後層層髹塗紅、黃、黑、綠等異色漆填平，最後經細磨顯露出如行雲流水般變幻莫測的斑紋。"
+      },
+      "en": {
+        "term": "Marbled Lacquer",
+        "definition": "Known traditionally as xipi lacquer, a mottled technique created by texturing a bumpy base coat, burying it under alternating layers of contrasting colored lacquers, and grinding the surface flat to reveal organic swirling rings."
+      },
+      "ja": {
+        "term": "津軽塗・変わり塗り",
+        "definition": "凹凸を付けた下地に異なる色漆を幾重にも塗り重ね、平滑に研ぎ出すことで雲や波のような偶然の斑文を現す技法。中国では犀皮漆として徽州などで洗練された。"
+      },
+      "relatedTermIds": [
+        "term-charcoal-polishing",
+        "term-lacquer-sand-core",
+        "term-tixi-guri"
+      ],
+      "relatedSchoolIds": [
+        "school-huizhou"
+      ],
+      "relatedArticleSlugs": [
+        "xipi-marbled-lacquer"
+      ],
+      "suggestedImageSlotId": "v2-slot-04"
+    },
+    {
+      "id": "term-tihong-cinnabar",
+      "slug": "tihong-cinnabar",
+      "groupId": "carving-and-filling",
+      "zh-CN": {
+        "term": "剔红",
+        "definition": "雕漆中最具代表性的品种。在胎骨上反复髹涂数十至上百道朱漆，待漆层达到数毫米厚度且半干柔韧时，以雕刀精细雕刻花卉、山水、人物或龙凤浮雕，元代张成与明代果园厂尤称典范。"
+      },
+      "zh-TW": {
+        "term": "剔紅",
+        "definition": "雕漆中最具代表性的品種。在胎骨上反覆髹塗數十至上百道朱漆，待漆層達到數毫米厚度且半乾柔韌時，以雕刀精細雕刻花卉、山水、人物或龍鳳浮雕，元代張成與明代果園廠尤稱典範。"
+      },
+      "en": {
+        "term": "Carved Red Lacquer",
+        "definition": "Known as tihong, the flagship carved lacquer art built from dozens or hundreds of cinnabar coats until thick enough to sculpt into deep relief blossoms, landscapes, and imperial dragons."
+      },
+      "ja": {
+        "term": "堆朱",
+        "definition": "朱漆を数十回から百回以上も塗り重ねて厚い漆層を作り、彫刻刀で牡丹や山水、人物などを精緻な浮き彫りに仕立てる彫漆の代表技法。"
+      },
+      "relatedTermIds": [
+        "term-cinnabar-lacquer",
+        "term-tihei-black",
+        "term-ticai-polychrome",
+        "term-tixi-guri"
+      ],
+      "relatedSchoolIds": [
+        "school-beijing",
+        "school-yangzhou"
+      ],
+      "relatedArticleSlugs": [
+        "cinnabar-hundred-coats"
+      ],
+      "suggestedImageSlotId": "v2-slot-14"
+    },
+    {
+      "id": "term-tihei-black",
+      "slug": "tihei-black",
+      "groupId": "carving-and-filling",
+      "zh-CN": {
+        "term": "剔黑",
+        "definition": "工艺原理与剔红相同，但以黑漆反复髹涂成厚层再行雕刻。成品沉穆凝重，刀口转折处在侧光下显出峻峭立体的黑玉般质感，宋元以来深受文人藏家推重。"
+      },
+      "zh-TW": {
+        "term": "剔黑",
+        "definition": "工藝原理與剔紅相同，但以黑漆反覆髹塗成厚層再行雕刻。成品沉穆凝重，刀口轉折處在側光下顯出峻峭立體的黑玉般質感，宋元以來深受文人藏家推重。"
+      },
+      "en": {
+        "term": "Carved Black Lacquer",
+        "definition": "Built and sculpted like carved red lacquer but from thick layers of black urushi. Under grazing light its crisp beveled reliefs gleam with the restrained gravitas of dark jade."
+      },
+      "ja": {
+        "term": "堆黒",
+        "definition": "黒漆を厚く塗り重ねて文様を彫り出す彫漆技法。重厚で静謐な黒の陰影が側光のもとで際立ち、宋元以来文人にも愛された。"
+      },
+      "relatedTermIds": [
+        "term-black-lacquer",
+        "term-tihong-cinnabar",
+        "term-tixi-guri"
+      ],
+      "relatedSchoolIds": [
+        "school-beijing"
+      ],
+      "relatedArticleSlugs": [
+        "cinnabar-hundred-coats"
+      ],
+      "suggestedImageSlotId": "v2-slot-05"
+    },
+    {
+      "id": "term-ticai-polychrome",
+      "slug": "ticai-polychrome",
+      "groupId": "carving-and-filling",
+      "zh-CN": {
+        "term": "剔彩",
+        "definition": "预先按图案布局在不同深度分层髹涂红、黄、绿、黑等多色厚漆，雕刻时精准控制运刀深浅，使花朵、枝叶、云水各自显露出对应色层，构图绚丽而工艺难度极高。"
+      },
+      "zh-TW": {
+        "term": "剔彩",
+        "definition": "預先按圖案布局在不同深度分層髹塗紅、黃、綠、黑等多色厚漆，雕刻時精準控制運刀深淺，使花朵、枝葉、雲水各自顯露出對應色層，構圖絢麗而工藝難度極高。"
+      },
+      "en": {
+        "term": "Carved Polychrome Lacquer",
+        "definition": "A demanding carved lacquer technique in which red, yellow, green, and black layers are built in planned strata; the carver cuts to exact depths so each motif emerges in its intended color."
+      },
+      "ja": {
+        "term": "彫彩漆",
+        "definition": "赤・黄・緑・黒などの色漆を計画的に層状に塗り重ね、彫る深さを自在に制御して花葉や雲水を多色に彫り分ける高度な彫漆技法。"
+      },
+      "relatedTermIds": [
+        "term-tihong-cinnabar",
+        "term-tixi-guri",
+        "term-tianqi-filled-in"
+      ],
+      "relatedSchoolIds": [
+        "school-beijing"
+      ],
+      "relatedArticleSlugs": [
+        "cinnabar-hundred-coats"
+      ],
+      "suggestedImageSlotId": "v2-slot-05"
+    },
+    {
+      "id": "term-tixi-guri",
+      "slug": "tixi-guri",
+      "groupId": "carving-and-filling",
+      "zh-CN": {
+        "term": "剔犀",
+        "definition": "又称云雕。有规律地交替髹涂黑、朱等两三种色漆至相当厚度，再用斜刃刀呈坡面深剔出如意云头、卷草或回纹，使刀口斜壁上齐整排列出一道道明晰流畅的色层线条。"
+      },
+      "zh-TW": {
+        "term": "剔犀",
+        "definition": "又稱雲雕。有規律地交替髹塗黑、朱等兩三種色漆至相當厚度，再用斜刃刀呈坡面深剔出如意雲頭、卷草或回紋，使刀口斜壁上齊整排列出一道道明晰流暢的色層線條。"
+      },
+      "en": {
+        "term": "Carved Marbled Strata",
+        "definition": "Known as tixi, carved through alternating bands of black and cinnabar lacquer with a deep V-shaped bevel so rhythmic cloud-scroll channels reveal crisp parallel pinstripes of color along every cut slope."
+      },
+      "ja": {
+        "term": "屈輪",
+        "definition": "黒と朱などの色漆を規則正しく交互に塗り重ね、如意雲文や唐草を斜めに深く彫り込むことで断面に美しい縞模様を現す彫漆技法。"
+      },
+      "relatedTermIds": [
+        "term-tihong-cinnabar",
+        "term-tihei-black",
+        "term-xipi-marbled"
+      ],
+      "relatedSchoolIds": [
+        "school-beijing",
+        "school-huizhou"
+      ],
+      "relatedArticleSlugs": [
+        "tixi-cloud-strata"
+      ],
+      "suggestedImageSlotId": "v2-slot-13"
+    },
+    {
+      "id": "term-qiangjin-incised-gold",
+      "slug": "qiangjin-incised-gold",
+      "groupId": "carving-and-filling",
+      "zh-CN": {
+        "term": "戗金",
+        "definition": "又称炝金。在推光漆面上用特制细尖勾刀划刻出纤细流畅的阴文线条，于刻槽内填涂粘漆并贴敷金箔或金粉，再拭净漆面余金，令金色细线如游丝般嵌于漆地。"
+      },
+      "zh-TW": {
+        "term": "戧金",
+        "definition": "又稱熗金。在推光漆面上用特製細尖勾刀劃刻出纖細流暢的陰文線條，於刻槽內填塗黏漆並貼敷金箔或金粉，再拭淨漆面餘金，令金色細線如遊絲般嵌於漆地。"
+      },
+      "en": {
+        "term": "Incised Gold Lacquer",
+        "definition": "Known as qiangjin, engraving hair-fine lines into a polished lacquer surface with a hooked needle blade, dabbing lacquer into the grooves, pressing in gold leaf or dust, and wiping the surrounding ground clean."
+      },
+      "ja": {
+        "term": "沈金",
+        "definition": "研ぎ上げた漆面に極細の刀で文様を線刻し、彫り溝に漆を摺り込んで金箔や金粉を埋め込む繊細な線描加飾技法。"
+      },
+      "relatedTermIds": [
+        "term-miaojin-gold-painting",
+        "term-tianqi-filled-in",
+        "term-silver-silk-carving"
+      ],
+      "relatedSchoolIds": [
+        "school-chengdu",
+        "school-yangzhou"
+      ],
+      "relatedArticleSlugs": [
+        "qiangjin-incised-gold"
+      ],
+      "suggestedImageSlotId": "v2-slot-11"
+    },
+    {
+      "id": "term-tianqi-filled-in",
+      "slug": "tianqi-filled-in",
+      "groupId": "carving-and-filling",
+      "zh-CN": {
+        "term": "填漆",
+        "definition": "又称雕填。先在漆面上按纹样浅刻出凹槽，随后分别填入各色稠漆，阴干后打磨至与底漆完全齐平，常再以戗金勾勒轮廓筋脉，兼具工笔重彩之华美与漆面平整如镜之手感。"
+      },
+      "zh-TW": {
+        "term": "填漆",
+        "definition": "又稱雕填。先在漆面上按紋樣淺刻出凹槽，隨後分別填入各色稠漆，陰乾後打磨至與底漆完全齊平，常再以戧金勾勒輪廓筋脈，兼具工筆重彩之華美與漆面平整如鏡之手感。"
+      },
+      "en": {
+        "term": "Filled-In Lacquer",
+        "definition": "Carving shallow recesses into a lacquer ground, filling them with contrasting colored lacquers, polishing everything flush, and often outlining the motifs with incised gold—a hallmark of Ming court and Tianshui workshops."
+      },
+      "ja": {
+        "term": "存星・填漆",
+        "definition": "漆面に文様の輪郭を浅く彫り窪めて色漆を埋め込み、平滑に研ぎ出した後に沈金で輪郭を引き締める技法。明代宮廷や天水漆器で隆盛した。"
+      },
+      "relatedTermIds": [
+        "term-qiangjin-incised-gold",
+        "term-kuancai-coromandel",
+        "term-silver-silk-carving"
+      ],
+      "relatedSchoolIds": [
+        "school-tianshui",
+        "school-chengdu",
+        "school-beijing"
+      ],
+      "relatedArticleSlugs": [
+        "qiangjin-incised-gold"
+      ],
+      "suggestedImageSlotId": "v2-slot-11"
+    },
+    {
+      "id": "term-kuancai-coromandel",
+      "slug": "kuancai-coromandel",
+      "groupId": "carving-and-filling",
+      "zh-CN": {
+        "term": "款彩",
+        "definition": "又称大雕填或刻灰。在较厚的灰地与黑漆层上大刀阔斧地剔除纹样区域，露出灰地后再施以矿物质彩漆或贴金，凹刻轮廓保留清晰阶差，明清大型围屏尤为闻名海外。"
+      },
+      "zh-TW": {
+        "term": "款彩",
+        "definition": "又稱大雕填或刻灰。在較厚的灰地與黑漆層上大刀闊斧地剔除紋樣區域，露出灰地後再施以礦物質彩漆或貼金，凹刻輪廓保留清晰階差，明清大型圍屏尤為聞名海外。"
+      },
+      "en": {
+        "term": "Incised Polychrome Carving",
+        "definition": "Known as kuancai or Coromandel lacquer, cutting recessed motifs deep through thick black lacquer into the ash ground and coloring the sunken planes with mineral pigments and gold, famous in Ming and Qing folding screens."
+      },
+      "ja": {
+        "term": "款彩",
+        "definition": "厚い下地と黒漆の層を文様に沿って彫り下げ、窪んだ部分に多彩な顔料や金彩を施す技法。明清時代の大型衝立や屏風で国際的に名高い。"
+      },
+      "relatedTermIds": [
+        "term-tianqi-filled-in",
+        "term-ash-grounding"
+      ],
+      "relatedSchoolIds": [
+        "school-yangzhou",
+        "school-tianshui"
+      ],
+      "relatedArticleSlugs": [
+        "cinnabar-hundred-coats"
+      ],
+      "suggestedImageSlotId": "v2-slot-05"
+    },
+    {
+      "id": "term-luodian-mother-of-pearl",
+      "slug": "luodian-mother-of-pearl",
+      "groupId": "inlay",
+      "zh-CN": {
+        "term": "螺钿",
+        "definition": "甄选夜光贝、鲍鱼贝、河蚌等具有天然虹彩珍珠层的贝壳，打磨切片并锯刻成纹样镶嵌于漆器表面，依贝片厚薄可分为厚螺钿与薄螺钿两大传统。"
+      },
+      "zh-TW": {
+        "term": "螺鈿",
+        "definition": "甄選夜光貝、鮑魚貝、河蚌等具有天然虹彩珍珠層的貝殼，打磨切片並鋸刻成紋樣鑲嵌於漆器表面，依貝片厚薄可分為厚螺鈿與薄螺鈿兩大傳統。"
+      },
+      "en": {
+        "term": "Mother-of-Pearl Inlay",
+        "definition": "Decorative inlay using iridescent nacre cut from turban, abalone, or freshwater shells and set into lacquer grounds, branching into bold thick-shell and whisper-thin shell traditions."
+      },
+      "ja": {
+        "term": "螺鈿",
+        "definition": "夜光貝やアワビ貝の真珠層を薄く加工して文様を切り出し、漆面に嵌め込む加飾技法。貝の厚みにより厚貝螺鈿と薄貝螺鈿に大別される。"
+      },
+      "relatedTermIds": [
+        "term-dianluo-thin-shell",
+        "term-thick-luodian",
+        "term-baibaoqian-hundred-treasures"
+      ],
+      "relatedSchoolIds": [
+        "school-yangzhou",
+        "school-huizhou"
+      ],
+      "relatedArticleSlugs": [
+        "thin-mother-of-pearl"
+      ],
+      "suggestedImageSlotId": "v2-slot-01"
+    },
+    {
+      "id": "term-dianluo-thin-shell",
+      "slug": "dianluo-thin-shell",
+      "groupId": "inlay",
+      "zh-CN": {
+        "term": "点螺",
+        "definition": "薄螺钿工艺的极致形态。将青贝、鲍鱼壳打磨至薄如蝉翼，依天然青绿紫粉随色分片，借微细刻刀点缀拼贴于黑漆器面，经罩漆细磨与漆面完全平齐，以明末江千里及扬州点螺最具盛名。"
+      },
+      "zh-TW": {
+        "term": "點螺",
+        "definition": "薄螺鈿工藝的極致形態。將青貝、鮑魚殼打磨至薄如蟬翼，依天然青綠紫粉隨色分片，借微細刻刀點綴拼貼於黑漆器面，經罩漆細磨與漆面完全平齊，以明末江千里及揚州點螺最具盛名。"
+      },
+      "en": {
+        "term": "Ultra-Thin Mother-of-Pearl Inlay",
+        "definition": "Known as dianluo, the pinnacle of thin-shell inlay in which paper-thin iridescent abalone flakes are sorted by color, micro-composed onto black lacquer, glazed, and polished completely flush—celebrated in Yangzhou lacquerware."
+      },
+      "ja": {
+        "term": "青貝薄螺鈿",
+        "definition": "アワビなどの貝を極限まで薄く剥ぎ、色彩を見極めて黒漆地に微細に貼り詰めて研ぎ出す高度な薄螺鈿。明末の江千里や揚州漆器で頂点を極めた。"
+      },
+      "relatedTermIds": [
+        "term-luodian-mother-of-pearl",
+        "term-thick-luodian",
+        "term-zhaoming-glazing"
+      ],
+      "relatedSchoolIds": [
+        "school-yangzhou",
+        "school-huizhou"
+      ],
+      "relatedArticleSlugs": [
+        "thin-mother-of-pearl"
+      ],
+      "suggestedImageSlotId": "v2-slot-01"
+    },
+    {
+      "id": "term-thick-luodian",
+      "slug": "thick-luodian",
+      "groupId": "inlay",
+      "zh-CN": {
+        "term": "厚螺钿",
+        "definition": "又称硬螺钿。选用较厚的螺壳切片，经锯镂、毛雕细部纹路后，在漆胎上挖槽嵌入并与漆面磨平，盛行于唐代铜镜、乐器及清代漆木家具，质地温厚耐久。"
+      },
+      "zh-TW": {
+        "term": "厚螺鈿",
+        "definition": "又稱硬螺鈿。選用較厚的螺殼切片，經鋸鏤、毛雕細部紋路後，在漆胎上挖槽嵌入並與漆面磨平，盛行於唐代銅鏡、樂器及清代漆木家具，質地溫厚耐久。"
+      },
+      "en": {
+        "term": "Thick Mother-of-Pearl Inlay",
+        "definition": "Inlaying sturdier, thicker nacre plaques incised with interior detail into carved recesses flush with the lacquer surface, prominent on Tang dynasty mirrors, musical instruments, and Qing lacquer furniture."
+      },
+      "ja": {
+        "term": "厚貝螺鈿",
+        "definition": "厚みのある夜光貝などを切り抜いて線彫りを加え、素地や漆層に彫り嵌めて研ぎ出す技法。唐代の鏡背や楽器、清代の漆家具に多く見られる。"
+      },
+      "relatedTermIds": [
+        "term-luodian-mother-of-pearl",
+        "term-dianluo-thin-shell",
+        "term-pingtuo-metal-inlay"
+      ],
+      "relatedSchoolIds": [
+        "school-yangzhou"
+      ],
+      "relatedArticleSlugs": [
+        "thin-mother-of-pearl"
+      ],
+      "suggestedImageSlotId": "v2-slot-01"
+    },
+    {
+      "id": "term-pingtuo-metal-inlay",
+      "slug": "pingtuo-metal-inlay",
+      "groupId": "inlay",
+      "zh-CN": {
+        "term": "金银平脱",
+        "definition": "将锤揲极薄的金片、银片镂刻成瑞兽、团花或人物纹样，粘贴于漆胎后反复髹漆掩埋，再经细磨使金银纹片重新显露并与漆面绝对平齐，是盛唐宫廷漆艺与铜镜装饰的华彩巅峰。"
+      },
+      "zh-TW": {
+        "term": "金銀平脫",
+        "definition": "將錘揲極薄的金片、銀片鏤刻成瑞獸、團花或人物紋樣，黏貼於漆胎後反覆髹漆掩埋，再經細磨使金銀紋片重新顯露並與漆面絕對平齊，是盛唐宮廷漆藝與銅鏡裝飾的華彩巔峰。"
+      },
+      "en": {
+        "term": "Flush Gold and Silver Inlay",
+        "definition": "Known as pingtuo, adhering delicately cut sheets of gold and silver onto a lacquer body, burying them beneath successive coats of urushi, and grinding back until the gleaming metal motifs sit perfectly flush with the lacquer."
+      },
+      "ja": {
+        "term": "平脱",
+        "definition": "薄く打ち延ばした金銀板を文様に切り抜いて漆地に貼り、漆を塗り込めてから研ぎ出し、金属文様を漆面と平らに現す盛唐期の華麗な技法。"
+      },
+      "relatedTermIds": [
+        "term-miaojin-gold-painting",
+        "term-thick-luodian",
+        "term-charcoal-polishing"
+      ],
+      "relatedSchoolIds": [
+        "school-yangzhou",
+        "school-chengdu"
+      ],
+      "relatedArticleSlugs": [
+        "pingtuo-gold-glaze"
+      ],
+      "suggestedImageSlotId": "v2-slot-12"
+    },
+    {
+      "id": "term-baibaoqian-hundred-treasures",
+      "slug": "baibaoqian-hundred-treasures",
+      "groupId": "inlay",
+      "zh-CN": {
+        "term": "百宝嵌",
+        "definition": "又称周制。综合运用翡翠、白玉、玛瑙、珊瑚、松石、象牙、沉香与螺钿等多种珍稀材质，浮雕拼嵌于漆器或硬木器物之上，创兴于明代扬州周翥，清代扬州雕漆嵌玉蔚为大观。"
+      },
+      "zh-TW": {
+        "term": "百寶嵌",
+        "definition": "又稱周製。綜合運用翡翠、白玉、瑪瑙、珊瑚、松石、象牙、沉香與螺鈿等多種珍稀材質，浮雕拼嵌於漆器或硬木器物之上，創興於明代揚州周翥，清代揚州雕漆嵌玉蔚為大觀。"
+      },
+      "en": {
+        "term": "Hundred-Treasures Inlay",
+        "definition": "Known as baibaoqian, high-relief mosaic inlay combining jade, agate, coral, turquoise, mother-of-pearl, and fragrant woods on lacquer grounds, pioneered in Ming dynasty Yangzhou and flourishing in Qing court screens and boxes."
+      },
+      "ja": {
+        "term": "百宝嵌",
+        "definition": "翡翠、白玉、瑪瑙、珊瑚、螺鈿など多彩な貴石や素材を浮き彫り状に漆面へ嵌め込む豪華な象嵌技法。明代の揚州で興り清代に大成した。"
+      },
+      "relatedTermIds": [
+        "term-luodian-mother-of-pearl",
+        "term-tihong-cinnabar"
+      ],
+      "relatedSchoolIds": [
+        "school-yangzhou",
+        "school-beijing"
+      ],
+      "relatedArticleSlugs": [
+        "thin-mother-of-pearl"
+      ],
+      "suggestedImageSlotId": "v2-slot-05"
+    },
+    {
+      "id": "term-silver-silk-carving",
+      "slug": "silver-silk-carving",
+      "groupId": "inlay",
+      "zh-CN": {
+        "term": "雕银丝光",
+        "definition": "成都漆艺极具辨识度的绝技之一，旧称雕锡丝光。在漆面上贴覆极薄银箔或锡箔并覆以透明漆，随后以特制微刃刻刀在箔面上剔刻出千百道细密光丝，令纹样在侧光下如丝绸般流动闪烁。"
+      },
+      "zh-TW": {
+        "term": "雕銀絲光",
+        "definition": "成都漆藝極具辨識度的絕技之一，舊稱雕錫絲光。在漆面上貼覆極薄銀箔或錫箔並覆以透明漆，隨後以特製微刃刻刀在箔面上剔刻出千百道細密光絲，令紋樣在側光下如絲綢般流動閃爍。"
+      },
+      "en": {
+        "term": "Carved Silver-Thread Luster",
+        "definition": "A signature Chengdu lacquer technique in which thin silver or tin foil is bonded under translucent lacquer and incised with hundreds of hair-fine directional cuts that shimmer like woven silk under angled light."
+      },
+      "ja": {
+        "term": "彫銀糸光",
+        "definition": "成都漆芸を代表する技法。漆面に貼った極薄の銀箔や錫箔に透き漆を掛け、極細の刃で無数の線刻を施すことで絹糸のような光の揺らぎを生む。"
+      },
+      "relatedTermIds": [
+        "term-qiangjin-incised-gold",
+        "term-tianqi-filled-in",
+        "term-raking-luster"
+      ],
+      "relatedSchoolIds": [
+        "school-chengdu"
+      ],
+      "relatedArticleSlugs": [
+        "qiangjin-incised-gold"
+      ],
+      "suggestedImageSlotId": "v2-slot-11"
+    },
+    {
+      "id": "term-lacquer-painting",
+      "slug": "lacquer-painting",
+      "groupId": "aesthetics",
+      "zh-CN": {
+        "term": "漆画",
+        "definition": "以天然大漆为主要媒介，融合髹涂、研磨、镶嵌蛋壳与螺钿、贴金银箔、罩明等传统漆艺技法，转向独立平面视觉创作的现代画种。二十世纪中后期经乔十光等开拓者确立独立艺术语言。"
+      },
+      "zh-TW": {
+        "term": "漆畫",
+        "definition": "以天然大漆為主要媒介，融合髹塗、研磨、鑲嵌蛋殼與螺鈿、貼金銀箔、罩明等傳統漆藝技法，轉向獨立平面視覺創作的現代畫種。二十世紀中後期經喬十光等開拓者確立獨立藝術語言。"
+      },
+      "en": {
+        "term": "Lacquer Painting",
+        "definition": "An independent modern pictorial art form using natural urushi together with grinding, eggshell and shell inlay, metallic foils, and translucent glazes, pioneered in twentieth-century China by masters such as Qiao Shiguang."
+      },
+      "ja": {
+        "term": "漆画",
+        "definition": "天然漆を主媒体とし、塗り、研ぎ出し、卵殻や螺鈿の象嵌、金属箔などの伝統技法を絵画表現へと昇華させた現代の独立した平面芸術。"
+      },
+      "relatedTermIds": [
+        "term-painted-lacquer",
+        "term-luodian-mother-of-pearl",
+        "term-raking-luster"
+      ],
+      "relatedSchoolIds": [
+        "school-fuzhou",
+        "school-beijing",
+        "school-chengdu"
+      ],
+      "relatedArticleSlugs": [
+        "urushi-daily-vessel"
+      ],
+      "suggestedImageSlotId": "v2-slot-19"
+    },
+    {
+      "id": "term-patina-baojiang",
+      "slug": "patina-baojiang",
+      "groupId": "aesthetics",
+      "zh-CN": {
+        "term": "包浆",
+        "definition": "漆器历经长年使用、摩挲与自然氧化后，表层褪去新制时的浮燥火气，逐渐凝聚出的一层内敛柔润、深邃古雅的时间光泽，是衡量老漆器品相与气韵的重要标尺。"
+      },
+      "zh-TW": {
+        "term": "包漿",
+        "definition": "漆器歷經長年使用、摩挲與自然氧化後，表層褪去新製時的浮躁火氣，逐漸凝聚出的一層內斂柔潤、深邃古雅的時間光澤，是衡量老漆器品相與氣韻的重要標尺。"
+      },
+      "en": {
+        "term": "Aged Patina",
+        "definition": "The mellow, inward-glowing surface luster that develops on lacquerware through decades of gentle handling and slow natural oxidation, replacing fresh brightness with quiet historic depth."
+      },
+      "ja": {
+        "term": "時代艶",
+        "definition": "長年の使用や手擦れ、緩やかな経年変化によって新漆の強い光沢が落ち着き、器面にしっとりと宿る奥深い古色の艶。"
+      },
+      "relatedTermIds": [
+        "term-raking-luster",
+        "term-warm-tactility",
+        "term-craquelure-duanwen"
+      ],
+      "relatedSchoolIds": [
+        "school-pingyao",
+        "school-huizhou",
+        "school-beijing"
+      ],
+      "relatedArticleSlugs": [
+        "craquelure-time-scale",
+        "song-monochrome-rim"
+      ],
+      "suggestedImageSlotId": "v2-slot-02"
+    },
+    {
+      "id": "term-raking-luster",
+      "slug": "raking-luster",
+      "groupId": "aesthetics",
+      "zh-CN": {
+        "term": "幽光",
+        "definition": "大漆在斜射侧光而非刺目正光下呈现的独特光学质感：漆膜并非死白反光，而是光线穿透透明面漆后经底层折射返出的柔暗光泽，静谧、深邃而富有层次。"
+      },
+      "zh-TW": {
+        "term": "幽光",
+        "definition": "大漆在斜射側光而非刺目正光下呈現的獨特光學質感：漆膜並非死白反光，而是光線穿透透明面漆後經底層折射返出的柔暗光澤，靜謐、深邃而富有層次。"
+      },
+      "en": {
+        "term": "Grazing Hidden Luster",
+        "definition": "The quiet optical depth unique to natural lacquer under raking side light rather than harsh frontal glare, where light enters the translucent film and returns softly from the layers beneath."
+      },
+      "ja": {
+        "term": "幽光",
+        "definition": "強い正面光ではなく斜めからの側光を受けたとき、透き通った漆層の奥から静かに浮かび上がる含蓄ある柔らかな光沢。"
+      },
+      "relatedTermIds": [
+        "term-tuiguang-polishing",
+        "term-patina-baojiang",
+        "term-monochrome-lacquer"
+      ],
+      "relatedSchoolIds": [
+        "school-pingyao",
+        "school-fuzhou"
+      ],
+      "relatedArticleSlugs": [
+        "tuiguang-luster",
+        "song-monochrome-rim"
+      ],
+      "suggestedImageSlotId": "v2-slot-03"
+    },
+    {
+      "id": "term-warm-tactility",
+      "slug": "warm-tactility",
+      "groupId": "aesthetics",
+      "zh-CN": {
+        "term": "温润",
+        "definition": "天然大漆器物接触肌肤时所独具的亲和触感。因高分子漆膜导热率低且表面致密微润，执握之际不似金属瓷器般冰冷，也不似化学塑料般涩滑，如抚古玉而贴近人体体温。"
+      },
+      "zh-TW": {
+        "term": "溫潤",
+        "definition": "天然大漆器物接觸肌膚時所獨具的親和觸感。因高分子漆膜導熱率低且表面緻密微潤，執握之際不似金屬瓷器般冰冷，也不似化學塑膠般澀滑，如撫古玉而貼近人體體溫。"
+      },
+      "en": {
+        "term": "Warm Tactile Depth",
+        "definition": "The jade-like warmth of natural lacquer against the hand and lips. Thanks to low thermal conductivity and a dense organic film, urushi feels neither cold like porcelain and metal nor slick like synthetic resin."
+      },
+      "ja": {
+        "term": "温潤",
+        "definition": "天然漆器を手に取ったときに感じる玉のように穏やかな温もり。熱伝導が低く緻密な有機被膜ゆえ、磁器や金属の冷たさとは異なる親密な手触りを持つ。"
+      },
+      "relatedTermIds": [
+        "term-patina-baojiang",
+        "term-kaiqing-wiping",
+        "term-monochrome-lacquer"
+      ],
+      "relatedSchoolIds": [
+        "school-fuzhou",
+        "school-pingyao",
+        "school-huizhou"
+      ],
+      "relatedArticleSlugs": [
+        "urushi-daily-vessel",
+        "song-monochrome-rim"
+      ],
+      "suggestedImageSlotId": "v2-slot-17"
+    },
+    {
+      "id": "term-craquelure-duanwen",
+      "slug": "craquelure-duanwen",
+      "groupId": "aesthetics",
+      "zh-CN": {
+        "term": "断纹",
+        "definition": "古漆器及古琴历经百年以上干湿伸缩与漆膜自然老化后，在灰胎与漆面形成的细密裂纹，常见蛇腹断、冰裂断、牛毛断、梅花断等形态，是岁月沉淀与断代鉴定的重要实证。"
+      },
+      "zh-TW": {
+        "term": "斷紋",
+        "definition": "古漆器及古琴歷經百年以上乾濕伸縮與漆膜自然老化後，在灰胎與漆面形成的細密裂紋，常見蛇腹斷、冰裂斷、牛毛斷、梅花斷等形態，是歲月沉澱與斷代鑑定的重要實證。"
+      },
+      "en": {
+        "term": "Aged Craquelure",
+        "definition": "Fine networks of age cracks—classified traditionally as snake-belly, ice-crackle, ox-hair, or plum-blossom patterns—that form across lacquer and ash grounds over centuries of slow seasonal movement."
+      },
+      "ja": {
+        "term": "断紋",
+        "definition": "古漆器や古琴が数百年の歳月と乾湿変化を経て漆面と下地に生じる繊細なひび割れ。蛇腹断や氷裂断などがあり、時代鑑定と古美の証となる。"
+      },
+      "relatedTermIds": [
+        "term-patina-baojiang",
+        "term-antler-powder",
+        "term-curing-chamber"
+      ],
+      "relatedSchoolIds": [
+        "school-huizhou",
+        "school-beijing"
+      ],
+      "relatedArticleSlugs": [
+        "craquelure-time-scale"
+      ],
+      "suggestedImageSlotId": "v2-slot-02"
+    },
+    {
+      "id": "term-chibaosha-red-glitter",
+      "slug": "chibaosha-red-glitter",
+      "groupId": "aesthetics",
+      "zh-CN": {
+        "term": "赤宝砂",
+        "definition": "福州脱胎漆器极具代表性的闪光髹饰风貌。在漆层间撒布细碎金银箔片或铝粉，再覆以多层半透明朱红推光漆细磨显影，令器面在幽暗朱色深处透出如星砂流转的宝石微光。"
+      },
+      "zh-TW": {
+        "term": "赤寶砂",
+        "definition": "福州脫胎漆器極具代表性的閃光髹飾風貌。在漆層間撒布細碎金銀箔片或鋁粉，再覆以多層半透明朱紅推光漆細磨顯影，令器面在幽暗朱色深處透出如星砂流轉的寶石微光。"
+      },
+      "en": {
+        "term": "Crimson Glitter Lacquer",
+        "definition": "Known as chibaosha, a celebrated Fuzhou bodiless-lacquer finish in which fine metallic flakes are suspended beneath multiple coats of translucent crimson lacquer and polished to glow like stardust inside dark ruby glass."
+      },
+      "ja": {
+        "term": "赤宝砂",
+        "definition": "福州脱胎漆器を代表する華やかな仕上げ。微細な金属箔粉を蒔いた上から半透明の朱漆を塗り重ねて研ぎ出し、深い紅の奥に宝石のような微光を宿らせる。"
+      },
+      "relatedTermIds": [
+        "term-dry-lacquer-tuotai",
+        "term-zhaoming-glazing",
+        "term-cinnabar-lacquer"
+      ],
+      "relatedSchoolIds": [
+        "school-fuzhou"
+      ],
+      "relatedArticleSlugs": [
+        "dry-lacquer-ramie",
+        "pingtuo-gold-glaze"
+      ],
+      "suggestedImageSlotId": "v2-slot-06"
+    }
+  ]
+}

@@ -3,9 +3,11 @@
 import Link from "next/link";
 import { COLUMNS, SITE, TOPICS } from "@/lib/site";
 import { useLocale } from "./LocaleProvider";
+import { V2_UI } from "@/lib/v2Content";
 
 export function SiteFooter() {
-  const { messages, href } = useLocale();
+  const { locale, messages, href } = useLocale();
+  const v2Nav = V2_UI[locale].nav;
   const f = messages.footer;
   return (
     <footer className="site-foot">
@@ -37,6 +39,10 @@ export function SiteFooter() {
 
         <div className="foot-col">
           <h4>{f.publication}</h4>
+          <Link href={href("/timeline")}>{v2Nav.timeline}</Link>
+          <Link href={href("/schools")}>{v2Nav.schools}</Link>
+          <Link href={href("/glossary")}>{v2Nav.glossary}</Link>
+          <Link href={href("/gallery")}>{v2Nav.gallery}</Link>
           <Link href={href("/masters")}>{f.masters}</Link>
           <Link href={href("/archive")}>{f.archive}</Link>
           <Link href={href("/search")}>{f.search}</Link>
