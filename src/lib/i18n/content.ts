@@ -5,6 +5,7 @@ import { CRAFT_TEXT, type CraftText } from "./content/craft.i18n";
 import { MASTERS_TEXT } from "./content/masters.i18n";
 import { HANT_HK } from "./content/hant.zh-HK";
 import { HANT_TW } from "./content/hant.zh-TW";
+import { TAG_TEXT, HEADING_TEXT } from "./content/tags-headings.i18n";
 
 export type HantLocale = "zh-HK" | "zh-TW";
 
@@ -72,6 +73,15 @@ export function localizePostBody(
     const p = (hant(locale).posts as Record<string, { html: string; toc: readonly { id: string; text: string; level: number }[] }>)[slug];
     if (p) return { html: p.html, toc: p.toc.map((t) => ({ id: t.id, text: t.text, level: t.level === 3 ? 3 : 2 })) };
   }
+  if (isForeignLocale(locale)) {
+    const tr = (text: string) => HEADING_TEXT[text.trim()]?.[locale] ?? text;
+    const outHtml = html.replace(/(<h([23])\b[^>]*>)([\s\S]*?)(<\/h\2>)/g, (_m, open: string, _lvl: string, inner: string, close: string) => {
+      const plain = inner.replace(/<[^>]+>/g, "").trim();
+      const t = HEADING_TEXT[plain]?.[locale];
+      return t ? open + t + close : open + inner + close;
+    });
+    return { html: outHtml, toc: toc.map((t) => ({ ...t, text: tr(t.text) })) };
+  }
   return { html, toc };
 }
 
@@ -96,6 +106,7 @@ export function localizeTags(slug: string, tags: string[], locale: Locale): stri
     const p = (hant(locale).posts as Record<string, { tags: readonly string[] }>)[slug];
     return p ? [...p.tags] : tags;
   }
+  if (isForeignLocale(locale)) return tags.map((tag) => TAG_TEXT[tag]?.[locale] ?? tag);
   return tags;
 }
 
@@ -129,12 +140,19 @@ const ZH_CRAFT_BY_SLUG: Record<string, Partial<CraftText>> = {
 
 // OpenCC converters are generated server-side; for craft specs we precompute HK/TW below at module load
 // using the same converted strings stored in HANT craft table (generated alongside posts).
+const RH_ZH: Record<string, string> = { "zh-CN": "相对湿度 ", "zh-HK": "相對濕度 ", "zh-TW": "相對濕度 " };
+function localizeRh(text: CraftText, locale: Locale): CraftText {
+  const rh = RH_ZH[locale];
+  if (!rh) return text;
+  return { ...text, curing: text.curing.replace(/(\d+–\d+)% RH/g, rh + "$1%") };
+}
+
 export function localizeCraft(slug: string, column: string, locale: Locale, fallback: CraftText): CraftText {
-  if (locale === "zh-CN") return fallback;
+  if (locale === "zh-CN") return localizeRh(fallback, locale);
   if (locale === "zh-HK" || locale === "zh-TW") {
     const table = HANT_CRAFT[locale];
     const base = { ...(table.defaults[column] ?? fallback), ...(table.bySlug[slug] ?? {}) };
-    return base;
+    return localizeRh(base, locale);
   }
   const data = CRAFT_TEXT[locale];
   return { ...(data.defaults[column as keyof typeof data.defaults] ?? fallback), ...(data.bySlug[slug] ?? {}) };

@@ -24,6 +24,27 @@ function splitSections(html: string): string[] {
   return html.split(/(?=<h2[\s>])/);
 }
 
+/**
+ * Language purity inside article bodies:
+ * - Chinese locales drop the English epigraph (<p class="p-en">) and English-only quote lines.
+ * - Non-Chinese locales keep their own text; the English epigraph stays only for English.
+ */
+function purifyBodyHtml(html: string, locale: string): string {
+  const han = /[\u3400-\u9fff]/;
+  if (locale.startsWith("zh")) {
+    let out = html.replace(/<p class="p-en">[\s\S]*?<\/p>\n?/g, "");
+    out = out.replace(/<blockquote class="pull">([\s\S]*?)<\/blockquote>/g, (_m, inner: string) => {
+      const kept = inner.replace(/<p[^>]*>([\s\S]*?)<\/p>\n?/g, (pm: string, txt: string) => (han.test(txt) ? pm : ""));
+      return `<blockquote class="pull">${kept}</blockquote>`;
+    });
+    return out;
+  }
+  if (locale !== "en") {
+    return html.replace(/<p class="p-en">[\s\S]*?<\/p>\n?/g, "");
+  }
+  return html;
+}
+
 type ReadingTheme = "light" | "sepia" | "dark";
 type FontSize = "sm" | "md" | "lg";
 
@@ -49,7 +70,8 @@ export function ArticleReader({
   const a = messages.article;
   const foreign = isForeignLocale(locale);
   const lp = localizePost(post, locale);
-  const body = localizePostBody(post.slug, post.html, post.toc, locale);
+  const localizedBody = localizePostBody(post.slug, post.html, post.toc, locale);
+  const body = { ...localizedBody, html: purifyBodyHtml(localizedBody.html, locale) };
   const tags = localizeTags(post.slug, post.tags, locale);
   const specL = spec ? localizeCraft(post.slug, post.column, locale, spec) : undefined;
   const titleOf = (x: PostSummary) => localizePost(x, locale).title;
@@ -160,7 +182,7 @@ export function ArticleReader({
                   className={`seg-btn ${fontSize === sz ? "is-active" : ""}`}
                   onClick={() => setFontSize(sz)}
                 >
-                  {sz === "sm" ? "S" : sz === "md" ? "M" : "L"}
+                  {sz === "sm" ? messages.ui.sizeSmall : sz === "md" ? messages.ui.sizeMedium : messages.ui.sizeLarge}
                 </button>
               ))}
             </div>
@@ -196,7 +218,7 @@ export function ArticleReader({
             <header>
               <div className="article-kicker">
                 <Link href={`/columns/${post.column}`}>
-                  {post.columnEn} · {columnName(messages, post.column)}
+                  {columnName(messages, post.column)}
                 </Link>
                 {topicLabel && (
                   <>
@@ -205,8 +227,7 @@ export function ArticleReader({
                   </>
                 )}
               </div>
-              <h1 className="article-h1">{foreign ? lp.title : post.enTitle}</h1>
-              <div className="article-zh-title">{foreign ? post.title : lp.title}</div>
+              <h1 className="article-h1">{foreign ? lp.title : lp.title}</h1>
               <p className="article-deck">{lp.subtitle}</p>
 
               <div className="article-meta">
@@ -266,7 +287,7 @@ export function ArticleReader({
 
             <div className="article-plate-wrap">
               {POST_HEROES[post.slug] ? (
-                <PackPlate image={POST_HEROES[post.slug]} aspect="wide" lightbox eager code={"PLATE · " + post.columnEn.toUpperCase()} />
+                <PackPlate image={POST_HEROES[post.slug]} aspect="wide" lightbox eager code={messages.ui.plate + " · " + columnName(messages, post.column)} />
               ) : null}
             </div>
 
@@ -344,7 +365,7 @@ export function ArticleReader({
                     <Link key={item.slug} href={`/articles/${item.slug}`} className="related-card">
                       <div>
                         <div className="rc-meta">
-                          {item.columnEn} · {columnName(messages, item.column)}
+                          {columnName(messages, item.column)}
                         </div>
                         <div className="rc-title">{localizePost(item, locale).title}</div>
                         <p className="rc-sub">{localizePost(item, locale).subtitle}</p>

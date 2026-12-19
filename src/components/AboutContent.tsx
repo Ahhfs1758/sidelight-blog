@@ -16,18 +16,14 @@ export function AboutContent({ totalPosts }: { totalPosts: number }) {
   return (
     <div className="page-shell">
       <div className="page-header">
-        <div className="page-kicker">About · Colophon</div>
+        <div className="page-kicker">{messages.ui.aboutKicker}</div>
         <h1 className="page-title">
-          Reading lacquer in oblique light
-          <span className="cjk">{a.cjk}</span>
+          {a.cjk}
         </h1>
       </div>
 
       <div className="about-grid">
         <div className="prose" style={{ marginTop: 0 }}>
-          <p className="p-en">
-            Direct light flattens lacquer into a mirror. Oblique light reveals its depth, its strata, and the quiet patience of the curing room.
-          </p>
           <p className="p-zh">{a.intro}</p>
           <h2 className="prose-h2">{a.whyTitle}</h2>
           <p className="p-zh">
@@ -36,7 +32,7 @@ export function AboutContent({ totalPosts }: { totalPosts: number }) {
               <span key={c.en}>
                 <strong>
                   {c.zh}
-                  {cjkParens ? "（" + c.en + "）" : " (" + c.en + ")"}
+                  
                 </strong>
                 {i < cols.length - 2 ? (SEP[locale] ?? ", ") : i === cols.length - 2 ? AND[locale] : ""}
               </span>
@@ -58,7 +54,7 @@ export function AboutContent({ totalPosts }: { totalPosts: number }) {
         </div>
 
         <aside className="about-side">
-          <h3>Publication Info</h3>
+          <h3>{messages.ui.aboutPub}</h3>
           <dl>
             <div>
               <dt>{a.author}</dt>

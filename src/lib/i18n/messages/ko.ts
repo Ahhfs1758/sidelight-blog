@@ -1,6 +1,6 @@
 import type { Messages } from "./zh-CN";
 
-export const ko: Messages = {
+export const ko = {
   "nav": {
     "index": "목차",
     "columns": "연재",
@@ -45,10 +45,10 @@ export const ko: Messages = {
     "tagline": "정면광의 화려함을 좇지 않고——비스듬히 드는 측광 속에서 중국 전통 옻칠의 태골, 적층, 그윽한 빛을 살핀다."
   },
   "home": {
-    "masthead": "VOL. 01 · 중국 칠예 저널 · 글 {author}",
+    "masthead": "제1권 · 중국 칠예 저널 · 글 {author}",
     "essays": "{n}편",
     "kicker": "옻칠 아카이브 · {n}편 · 05 기법",
-    "brandZh": "대칠인생",
+    "brandZh": "URUSHI LIFE",
     "readLead": "머리 기사 읽기",
     "allNotes": "전체 {n}편 노트",
     "scrollAria": "아래로 스크롤하여 읽기",
@@ -340,8 +340,11 @@ export const ko: Messages = {
     "words": "{n}자",
     "bodyAria": "Markdown 본문 편집기",
     "previewThemeAria": "미리보기 배경",
+    "minutesShort": "분",
     "untitled": "제목 없는 글",
-    "preview": "칠인생 실시간 미리보기"
+    "preview": "칠인생 실시간 미리보기",
+    "enTitleLabel": "영어 표시 제목",
+    "ready": "준비됨"
   },
   "notFound": {
     "cjk": "이 페이지는 잠시 그림자 속으로 물러났습니다",
@@ -440,5 +443,47 @@ export const ko: Messages = {
     "searchDocSuffix": " · 중국 옻칠 명장 작품록",
     "searchColumn": "명장록",
     "originalNote": "아래 명장 자료, 작품 목록, 출처는 중국어 원문 그대로 제공합니다."
+  },
+  "ui": {
+    "brand": "URUSHI LIFE",
+    "scroll": "스크롤",
+    "topicNo": "특집",
+    "fig": "그림",
+    "plate": "도판",
+    "plateNo": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5"
+    ],
+    "active": "선택됨",
+    "stratum": "층",
+    "surface": "표면",
+    "core": "태골",
+    "chapter": "제",
+    "rssFeed": "RSS 2.0 피드",
+    "kbdEsc": "Esc",
+    "sizeSmall": "소",
+    "sizeMedium": "중",
+    "sizeLarge": "대",
+    "untitled": "제목 없음",
+    "optical": "광학",
+    "pages": {
+      "archive": "연대순 색인",
+      "search": "노트 검색",
+      "columns": "공예로 들어가는 다섯 갈래",
+      "topics": "기획된 공예 읽기 경로",
+      "notFound": "이 페이지는 잠시 그림자 속으로 물러났습니다"
+    },
+    "kicker404": "404 · 페이지를 찾을 수 없음",
+    "aboutKicker": "소개 · 판권",
+    "aboutPub": "발행 정보",
+    "studioTitle": "Markdown 편집 데스크",
+    "strataTitle": "옻칠 적층 단면",
+    "strataEm": "과 공정",
+    "mastersTitle": "중국 옻칠",
+    "mastersEm": "명장",
+    "mastersKicker": "제1권 · 명장 작품록"
   }
-};
+} as unknown as Messages;

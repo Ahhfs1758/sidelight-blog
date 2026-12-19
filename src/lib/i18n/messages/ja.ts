@@ -1,6 +1,6 @@
 import type { Messages } from "./zh-CN";
 
-export const ja: Messages = {
+export const ja = {
   "nav": {
     "index": "目次",
     "columns": "連載",
@@ -15,7 +15,7 @@ export const ja: Messages = {
     "openSearch": "サイト内クイック検索を開く（⌘K）",
     "openMenu": "メニューを開く",
     "closeMenu": "メニューを閉じる",
-    "drawerKicker": "URUSHI LIFE · ナビゲーション",
+    "drawerKicker": "漆人生 · ナビゲーション",
     "quickSearch": "クイック検索（⌘K）"
   },
   "lang": {
@@ -45,10 +45,10 @@ export const ja: Messages = {
     "tagline": "正面光の華やかさを追わず——斜めから差し込む側光のなかで、中国伝統漆芸の胎、積層、そして幽かな光を見つめる。"
   },
   "home": {
-    "masthead": "VOL. 01 · 中国漆芸ジャーナル · 文 {author}",
+    "masthead": "第一巻 · 中国漆芸ジャーナル · 文 {author}",
     "essays": "{n} 編",
     "kicker": "漆アーカイブ · {n} 編 · 05 技法",
-    "brandZh": "大漆人生",
+    "brandZh": "URUSHI LIFE",
     "readLead": "巻頭記事を読む",
     "allNotes": "全 {n} 編のノート",
     "scrollAria": "下へスクロールして読む",
@@ -340,8 +340,11 @@ export const ja: Messages = {
     "words": "{n} 字",
     "bodyAria": "Markdown 本文エディタ",
     "previewThemeAria": "プレビューの背景",
+    "minutesShort": "分",
     "untitled": "無題の記事",
-    "preview": "漆人生ライブプレビュー"
+    "preview": "漆人生ライブプレビュー",
+    "enTitleLabel": "英語表示タイトル",
+    "ready": "準備完了"
   },
   "notFound": {
     "cjk": "このページはひとまず影の中へ退きました",
@@ -440,5 +443,47 @@ export const ja: Messages = {
     "searchDocSuffix": " · 中国漆芸名匠作品録",
     "searchColumn": "名匠録",
     "originalNote": "以下の名匠資料、作品一覧、出典は中国語の原文のまま掲載しています。"
+  },
+  "ui": {
+    "brand": "URUSHI LIFE",
+    "scroll": "スクロール",
+    "topicNo": "特集",
+    "fig": "図",
+    "plate": "図版",
+    "plateNo": [
+      "一",
+      "二",
+      "三",
+      "四",
+      "五"
+    ],
+    "active": "選択中",
+    "stratum": "層",
+    "surface": "表面",
+    "core": "胎",
+    "chapter": "第",
+    "rssFeed": "RSS 2.0 フィード",
+    "kbdEsc": "Esc",
+    "sizeSmall": "小",
+    "sizeMedium": "中",
+    "sizeLarge": "大",
+    "untitled": "無題",
+    "optical": "光学",
+    "pages": {
+      "archive": "年月順インデックス",
+      "search": "ノートを検索",
+      "columns": "工芸へ入る五つの道",
+      "topics": "企画された工芸の読み筋",
+      "notFound": "このページはひとまず影の中へ退きました"
+    },
+    "kicker404": "404 · ページが見つかりません",
+    "aboutKicker": "当サイトについて · 奥付",
+    "aboutPub": "刊行情報",
+    "studioTitle": "Markdown 編集デスク",
+    "strataTitle": "漆の積層断面",
+    "strataEm": "と工程",
+    "mastersTitle": "中国漆芸",
+    "mastersEm": "名匠",
+    "mastersKicker": "第一巻 · 名匠作品録"
   }
-};
+} as unknown as Messages;

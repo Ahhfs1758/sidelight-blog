@@ -23,7 +23,7 @@ const INITIAL_BODY = [
 ].join("\n");
 
 export function StudioClient() {
-  const { messages, fmt } = useLocale();
+  const { locale, messages, fmt } = useLocale();
   const st = messages.studio;
   const [title, setTitle] = useState("荫房出漆后的第一道细炭推磨");
   const [enTitle, setEnTitle] = useState("First charcoal polish out of the curing room");
@@ -112,7 +112,7 @@ export function StudioClient() {
             {st.kicker}
           </div>
           <h1 style={{ fontFamily: "var(--display)", fontSize: "2.05rem", fontWeight: 600, letterSpacing: "-0.025em" }}>
-            Markdown Editorial Desk
+            {messages.ui.studioTitle}
           </h1>
         </div>
         <div className="utility-actions">
@@ -134,7 +134,7 @@ export function StudioClient() {
             <input id="st-title" value={title} onChange={(e) => setTitle(e.target.value)} />
           </div>
           <div className="field-box">
-            <label htmlFor="st-entitle">English Display Title</label>
+            <label htmlFor="st-entitle">{st.enTitleLabel}</label>
             <input id="st-entitle" value={enTitle} onChange={(e) => setEnTitle(e.target.value)} />
           </div>
           <div className="field-box">
@@ -150,7 +150,7 @@ export function StudioClient() {
             <select id="st-col" value={column} onChange={(e) => setColumn(e.target.value as ColumnId)}>
               {COLUMNS.map((c) => (
                 <option key={c.id} value={c.id}>
-                  {messages.columns[c.id].zh} · {c.en}
+                  {messages.columns[c.id].zh}
                 </option>
               ))}
             </select>
@@ -161,7 +161,7 @@ export function StudioClient() {
               <option value="">{st.noTopic}</option>
               {TOPICS.map((t) => (
                 <option key={t.id} value={t.id}>
-                  {messages.topics[t.id].zh} · {t.en}
+                  {messages.topics[t.id].zh}
                 </option>
               ))}
             </select>
@@ -200,10 +200,10 @@ export function StudioClient() {
             </div>
             <span className="studio-counter">
               <span className="status-dot" aria-hidden="true" />
-              <span className="studio-counter-label">READY</span>
+              <span className="studio-counter-label">{st.ready}</span>
               <span>{fmt(st.words, { n: String(stats.words).padStart(4, "0") })}</span>
               <span className="studio-counter-sep">/</span>
-              <span>≈ {String(stats.readingMinutes).padStart(2, "0")} MIN</span>
+              <span>≈ {String(stats.readingMinutes).padStart(2, "0")} {st.minutesShort}</span>
             </span>
           </div>
           <textarea
@@ -239,14 +239,11 @@ export function StudioClient() {
           </div>
           <div className="studio-preview">
             <div className="article-kicker">
-              {colMeta?.en} · {colMeta?.zh} · {date}
+              {colMeta ? messages.columns[colMeta.id].zh : ""} · {date}
             </div>
             <h2 className="article-h1" style={{ fontSize: "clamp(1.7rem, 2.8vw, 2.35rem)" }}>
-              {enTitle || "Untitled"}
+              {locale.startsWith("zh") ? title || st.untitled : enTitle || messages.ui.untitled}
             </h2>
-            <div className="article-zh-title" style={{ fontSize: "1.35rem" }}>
-              {title || st.untitled}
-            </div>
             <p className="article-deck" style={{ fontSize: "0.95rem" }}>
               {subtitle}
             </p>

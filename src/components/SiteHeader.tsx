@@ -140,7 +140,7 @@ export function SiteHeader({ searchDocs }: { searchDocs: SiteSearchDocument[] })
     <>
       <header className={`nav ${navIsCover ? "is-cover" : ""}`}>
         <Link href="/" className="nav-brand" aria-label={t.homeAria}>
-          <em>{messages.home.brandZh}</em>URUSHI LIFE
+          {messages.ui.brand}
         </Link>
 
         <div className="nav-right">
@@ -234,7 +234,7 @@ export function SiteHeader({ searchDocs }: { searchDocs: SiteSearchDocument[] })
                 onChange={(e) => setQuery(e.target.value)}
                 placeholder={messages.cmdk.placeholder}
               />
-              <span className="cmdk-kbd">ESC</span>
+              <span className="cmdk-kbd">{messages.ui.kbdEsc}</span>
             </div>
             <div className="cmdk-list">
               {results.length === 0 ? (
@@ -254,11 +254,10 @@ export function SiteHeader({ searchDocs }: { searchDocs: SiteSearchDocument[] })
                     }}
                   >
                     <div className="sr-meta">
-                      {doc.kind === "master" ? messages.cmdk.masters : `${doc.columnEn} · ${columnName(messages, doc.column)}`}{doc.date ? " · " + doc.date : ""}
+                      {doc.kind === "master" ? messages.cmdk.masters : columnName(messages, doc.column)}{doc.date ? " · " + doc.date : ""}
                     </div>
                     <div className="sr-title" style={{ fontSize: "1rem" }}>
                       {docLabel(doc).title}
-                      <span className="sr-en">{docLabel(doc).secondary}</span>
                     </div>
                     <div style={{ fontSize: "0.84rem", color: "var(--mute)", fontFamily: "var(--cjk)", marginTop: "0.2rem" }}>
                       {docLabel(doc).subtitle}

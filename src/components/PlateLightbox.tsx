@@ -68,7 +68,7 @@ export function PlateLightbox({
           }}
         >
           <div className="lightbox-bar">
-            <span className="lightbox-code">{code ?? "DARKROOM"} · {lb.darkroom}</span>
+            <span className="lightbox-code">{code ?? lb.darkroom} · {lb.darkroom}</span>
             <div className="lightbox-actions">
               <button type="button" className="lightbox-btn" onClick={() => setZoomed((z) => !z)}>
                 {zoomed ? lb.reset : lb.zoom}

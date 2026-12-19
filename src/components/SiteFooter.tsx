@@ -12,8 +12,7 @@ export function SiteFooter() {
       <div className="foot-grid">
         <div>
           <div className="foot-brand">
-            <em>{messages.home.brandZh}</em>
-            {SITE.enName}
+            {messages.ui.brand}
           </div>
           <p className="blurb">{f.tagline}</p>
         </div>
@@ -22,7 +21,7 @@ export function SiteFooter() {
           <h4>{f.columns}</h4>
           {COLUMNS.map((col) => (
             <Link key={col.id} href={`/columns/${col.id}`}>
-              {messages.columns[col.id].zh} · {col.en}
+              {messages.columns[col.id].zh}
             </Link>
           ))}
         </div>
@@ -48,7 +47,7 @@ export function SiteFooter() {
       </div>
 
       <div className="foot-note">
-        <span>© {new Date().getFullYear()} {SITE.title} · {f.writtenBy} {SITE.author}</span>
+        <span>© {new Date().getFullYear()} {messages.ui.brand} · {f.writtenBy} {SITE.author}</span>
         <span>{f.disclaimer}</span>
       </div>
     </footer>

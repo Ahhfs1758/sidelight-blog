@@ -1,6 +1,6 @@
 import type { Messages } from "./zh-CN";
 
-export const es: Messages = {
+export const es = {
   "nav": {
     "index": "Índice",
     "columns": "Secciones",
@@ -45,10 +45,10 @@ export const es: Messages = {
     "tagline": "No el brillo de la luz frontal: bajo la luz lateral oblicua contemplamos el soporte, los estratos y el resplandor sereno de la laca tradicional china."
   },
   "home": {
-    "masthead": "VOL. 01 · REVISTA DE LACA CHINA · POR {author}",
+    "masthead": "Vol. 01 · REVISTA DE LACA CHINA · POR {author}",
     "essays": "{n} ENSAYOS",
     "kicker": "ARCHIVO DE LACA · {n} ENSAYOS · 05 TÉCNICAS",
-    "brandZh": "Urushi Life",
+    "brandZh": "URUSHI LIFE",
     "readLead": "Leer el ensayo principal",
     "allNotes": "Las {n} notas",
     "scrollAria": "Desplazarse hacia abajo para leer",
@@ -340,8 +340,11 @@ export const es: Messages = {
     "words": "{n} caracteres",
     "bodyAria": "Editor del cuerpo en Markdown",
     "previewThemeAria": "Fondo de vista previa",
+    "minutesShort": "MIN",
     "untitled": "Ensayo sin título",
-    "preview": "Vista previa en vivo de Urushi Life"
+    "preview": "Vista previa en vivo de Urushi Life",
+    "enTitleLabel": "Título en inglés",
+    "ready": "Listo"
   },
   "notFound": {
     "cjk": "Esta página se ha retirado a la sombra",
@@ -440,5 +443,47 @@ export const es: Messages = {
     "searchDocSuffix": " · Maestros de la laca china",
     "searchColumn": "Maestros",
     "originalNote": "Los expedientes de los maestros, las listas de obras y las fuentes que siguen se mantienen en chino original."
+  },
+  "ui": {
+    "brand": "URUSHI LIFE",
+    "scroll": "Desplazar",
+    "topicNo": "Tema",
+    "fig": "Fig.",
+    "plate": "Lámina",
+    "plateNo": [
+      "I",
+      "II",
+      "III",
+      "IV",
+      "V"
+    ],
+    "active": "Activa",
+    "stratum": "Estrato",
+    "surface": "Superficie",
+    "core": "Núcleo",
+    "chapter": "Capítulo",
+    "rssFeed": "Fuente RSS 2.0",
+    "kbdEsc": "Esc",
+    "sizeSmall": "S",
+    "sizeMedium": "M",
+    "sizeLarge": "L",
+    "untitled": "Sin título",
+    "optical": "Ópt.",
+    "pages": {
+      "archive": "Índice cronológico",
+      "search": "Buscar en las notas",
+      "columns": "Cinco vías hacia el oficio",
+      "topics": "Rutas artesanales seleccionadas",
+      "notFound": "Esta página se ha retirado a la sombra"
+    },
+    "kicker404": "404 · Página no encontrada",
+    "aboutKicker": "Acerca de · Colofón",
+    "aboutPub": "Datos de la publicación",
+    "studioTitle": "Mesa editorial Markdown",
+    "strataTitle": "Estratos de laca",
+    "strataEm": "y proceso",
+    "mastersTitle": "Maestros de la laca",
+    "mastersEm": "china",
+    "mastersKicker": "Vol. 01 · Monografía de maestros"
   }
-};
+} as unknown as Messages;

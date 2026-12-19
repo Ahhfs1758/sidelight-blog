@@ -1,6 +1,6 @@
 import type { Messages } from "./zh-CN";
 
-export const it: Messages = {
+export const it = {
   "nav": {
     "index": "Indice",
     "columns": "Rubriche",
@@ -45,10 +45,10 @@ export const it: Messages = {
     "tagline": "Non il bagliore della luce frontale: nella luce radente obliqua osserviamo il supporto, gli strati e il chiarore quieto della lacca tradizionale cinese."
   },
   "home": {
-    "masthead": "VOL. 01 · RIVISTA DI LACCA CINESE · DI {author}",
+    "masthead": "Vol. 01 · RIVISTA DI LACCA CINESE · DI {author}",
     "essays": "{n} SAGGI",
     "kicker": "ARCHIVIO DELLA LACCA · {n} SAGGI · 05 TECNICHE",
-    "brandZh": "Urushi Life",
+    "brandZh": "URUSHI LIFE",
     "readLead": "Leggi il saggio d'apertura",
     "allNotes": "Tutte le {n} note",
     "scrollAria": "Scorri verso il basso per leggere",
@@ -340,8 +340,11 @@ export const it: Messages = {
     "words": "{n} caratteri",
     "bodyAria": "Editor del testo in Markdown",
     "previewThemeAria": "Sfondo dell'anteprima",
+    "minutesShort": "MIN",
     "untitled": "Saggio senza titolo",
-    "preview": "Anteprima live Urushi Life"
+    "preview": "Anteprima live Urushi Life",
+    "enTitleLabel": "Titolo in inglese",
+    "ready": "Pronto"
   },
   "notFound": {
     "cjk": "Questa pagina si è ritirata nell'ombra",
@@ -440,5 +443,47 @@ export const it: Messages = {
     "searchDocSuffix": " · Maestri della lacca cinese",
     "searchColumn": "Maestri",
     "originalNote": "Le schede dei maestri, gli elenchi delle opere e le fonti che seguono sono mantenuti nell'originale cinese."
+  },
+  "ui": {
+    "brand": "URUSHI LIFE",
+    "scroll": "Scorri",
+    "topicNo": "Tema",
+    "fig": "Fig.",
+    "plate": "Tavola",
+    "plateNo": [
+      "I",
+      "II",
+      "III",
+      "IV",
+      "V"
+    ],
+    "active": "Attivo",
+    "stratum": "Strato",
+    "surface": "Superficie",
+    "core": "Anima",
+    "chapter": "Capitolo",
+    "rssFeed": "Feed RSS 2.0",
+    "kbdEsc": "Esc",
+    "sizeSmall": "S",
+    "sizeMedium": "M",
+    "sizeLarge": "L",
+    "untitled": "Senza titolo",
+    "optical": "Ott.",
+    "pages": {
+      "archive": "Indice cronologico",
+      "search": "Cerca nelle note",
+      "columns": "Cinque vie verso l'arte",
+      "topics": "Percorsi artigianali curati",
+      "notFound": "Questa pagina si è ritirata nell'ombra"
+    },
+    "kicker404": "404 · Pagina non trovata",
+    "aboutKicker": "Chi siamo · Colophon",
+    "aboutPub": "Informazioni sulla pubblicazione",
+    "studioTitle": "Scrivania editoriale Markdown",
+    "strataTitle": "Strati di lacca",
+    "strataEm": "e procedimento",
+    "mastersTitle": "Maestri della lacca",
+    "mastersEm": "cinese",
+    "mastersKicker": "Vol. 01 · Monografia dei maestri"
   }
-};
+} as unknown as Messages;

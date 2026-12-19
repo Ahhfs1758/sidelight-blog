@@ -35,12 +35,12 @@ export function HomeBody({
         <div className="feature-grid">
           <div className="feature-copy">
             <div className="feature-label">
-              {h.leadEssay} · {lead.columnEn} · {columnName(messages, lead.column)} · {lead.date}
+              {h.leadEssay} · {columnName(messages, lead.column)} · {lead.date}
             </div>
             <Link href={`/articles/${lead.slug}`} className="feature-title-link">
               <h2 className="feature-title">
-                {foreign ? leadL.title : lead.enTitle}
-                <span className="cjk">{foreign ? lead.title : leadL.subtitle}</span>
+                {leadL.title}
+                {!foreign && <span className="cjk">{leadL.subtitle}</span>}
               </h2>
             </Link>
             <p className="feature-deck">{h.leadDeck}</p>
@@ -79,11 +79,10 @@ export function HomeBody({
                 <div className="story-num">{num}</div>
                 <div className="story-body">
                   <div className="story-cat">
-                    {post.columnEn} · {columnName(messages, post.column)} · {post.date}
+                    {columnName(messages, post.column)} · {post.date}
                   </div>
                   <div className="story-title">
-                    {foreign ? lp.title : post.enTitle}
-                    <span className="cjk-t">{foreign ? post.title : lp.title}</span>
+                    {lp.title}
                   </div>
                   <p className="story-deck">{lp.subtitle}</p>
                 </div>
@@ -105,7 +104,6 @@ export function HomeBody({
               <Link key={col.id} href={`/columns/${col.id}`} className="col-card">
                 <div>
                   <div className="col-index">0{idx + 1}</div>
-                  <div className="en">{col.en}</div>
                   <div className="zh">{cm.zh}</div>
                   <p className="deck">{cm.deck}</p>
                 </div>
@@ -137,12 +135,11 @@ export function HomeBody({
               return (
                 <div key={topic.id} className="dark-topic-card">
                   <div className="dark-topic-head">
-                    <span className="dark-topic-num">TOPIC // 0{idx + 1}</span>
+                    <span className="dark-topic-num">{messages.ui.topicNo} 0{idx + 1}</span>
                     <span className="dark-topic-count">{fmt(h.pieces, { n: list.length })}</span>
                   </div>
                   <Link href={`/topics/${topic.id}`} className="dark-topic-title">
-                    {topic.en}
-                    <span className="cjk">{tm.zh}</span>
+                    {tm.zh}
                   </Link>
                   <p className="dark-topic-deck">{tm.deck}</p>
                   <ul className="dark-topic-list">
@@ -178,7 +175,6 @@ export function HomeBody({
                 <span className="c">{columnName(messages, post.column)}</span>
                 <span className="lt">
                   {lp.title}
-                  <span className="en-sub">{foreign ? post.title : post.enTitle}</span>
                 </span>
                 <span className="rt">{fmt(h.min, { n: post.readingMinutes })}</span>
               </Link>
@@ -196,7 +192,7 @@ export function HomeBody({
           </div>
           <div className="utility-actions">
             <a href="/rss.xml" className="btn btn-ghost">
-              RSS 2.0 Feed
+              {messages.footer.rss}
             </a>
             <Link href="/studio" className="btn btn-primary">
               {h.openStudio}

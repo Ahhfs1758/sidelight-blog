@@ -116,7 +116,7 @@ export function ArchiveClient({
                   <span className="c">{columnName(messages, post.column)}</span>
                   <span className="lt">
                     {localizePost(post, locale).title}
-                    <span className="en-sub">{foreign ? post.title : post.enTitle}</span>
+
                   </span>
                   <span className="rt">{fmt(messages.home.min, { n: post.readingMinutes })}</span>
                 </Link>

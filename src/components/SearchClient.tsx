@@ -112,7 +112,7 @@ export function SearchClient({ docs, initialQuery = "" }: { docs: SiteSearchDocu
               className={`pill ${column === col.id ? "is-active" : ""}`}
               onClick={() => setColumn(col.id)}
             >
-              {messages.columns[col.id].zh} · {col.en} ({count})
+              {messages.columns[col.id].zh} ({count})
             </button>
           );
         })}
@@ -129,15 +129,22 @@ export function SearchClient({ docs, initialQuery = "" }: { docs: SiteSearchDocu
           </div>
         ) : (
           matches.map((doc) => {
-            const snippet = buildSnippet(doc.plainText, trimmed);
+            const rawSnippet = buildSnippet(doc.plainText, trimmed);
+            // Language purity: drop snippets whose excerpt is written in the other language.
+            const snippetText = rawSnippet ? rawSnippet.before + rawSnippet.match + rawSnippet.after : "";
+            const hanRe = /[\u3400-\u9fff]/;
+            const latinRe = /[A-Za-z]{3,}/;
+            const snippet =
+              rawSnippet && (foreign ? !hanRe.test(snippetText) : !latinRe.test(snippetText))
+                ? rawSnippet
+                : null;
             return (
               <Link key={doc.slug} href={doc.href} className="search-result-card">
                 <div className="sr-meta">
-                  {doc.kind === "master" ? t.mastersMeta : doc.columnEn + " · " + columnName(messages, doc.column) + " · " + doc.date + " · " + fmt(messages.home.min, { n: doc.readingMinutes })}
+                  {doc.kind === "master" ? t.mastersMeta : columnName(messages, doc.column) + " · " + doc.date + " · " + fmt(messages.home.min, { n: doc.readingMinutes })}
                 </div>
                 <div className="sr-title">
                   {label(doc).title}
-                  <span className="sr-en">{label(doc).secondary}</span>
                 </div>
                 <p className="sr-snippet">
                   {snippet ? (

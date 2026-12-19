@@ -1,6 +1,6 @@
 import type { Messages } from "./zh-CN";
 
-export const ar: Messages = {
+export const ar = {
   "nav": {
     "index": "الفهرس",
     "columns": "الأبواب",
@@ -45,10 +45,10 @@ export const ar: Messages = {
     "tagline": "ليس بريق الضوء الأمامي — بل في الضوء الجانبي المائل نتأمل جسم الورنيش الصيني التقليدي وطبقاته وتوهّجه الهادئ."
   },
   "home": {
-    "masthead": "VOL. 01 · مجلة الورنيش الصيني · بقلم {author}",
+    "masthead": "المجلد ٠١ · مجلة الورنيش الصيني · بقلم {author}",
     "essays": "{n} مقالات",
     "kicker": "أرشيف الورنيش · {n} مقالات · 05 حرف",
-    "brandZh": "حياة الورنيش",
+    "brandZh": "URUSHI LIFE",
     "readLead": "قراءة المقال الرئيسي",
     "allNotes": "كل الملاحظات ({n})",
     "scrollAria": "مرّر للأسفل للقراءة",
@@ -340,8 +340,11 @@ export const ar: Messages = {
     "words": "{n} حرفًا",
     "bodyAria": "محرر نص Markdown",
     "previewThemeAria": "خلفية المعاينة",
+    "minutesShort": "دقيقة",
     "untitled": "مقالة بلا عنوان",
-    "preview": "معاينة مباشرة لحياة الورنيش"
+    "preview": "معاينة مباشرة لحياة الورنيش",
+    "enTitleLabel": "العنوان الإنجليزي المعروض",
+    "ready": "جاهز"
   },
   "notFound": {
     "cjk": "انسحبت هذه الصفحة مؤقتًا إلى الظل",
@@ -440,5 +443,47 @@ export const ar: Messages = {
     "searchDocSuffix": " · أساتذة الورنيش الصيني",
     "searchColumn": "الأساتذة",
     "originalNote": "ملفات الأساتذة وقوائم الأعمال والمصادر أدناه معروضة بالصينية الأصلية."
+  },
+  "ui": {
+    "brand": "URUSHI LIFE",
+    "scroll": "مرّر",
+    "topicNo": "المحور",
+    "fig": "شكل",
+    "plate": "لوحة",
+    "plateNo": [
+      "١",
+      "٢",
+      "٣",
+      "٤",
+      "٥"
+    ],
+    "active": "محدد",
+    "stratum": "طبقة",
+    "surface": "السطح",
+    "core": "الجسم",
+    "chapter": "الفصل",
+    "rssFeed": "تغذية RSS 2.0",
+    "kbdEsc": "Esc",
+    "sizeSmall": "ص",
+    "sizeMedium": "م",
+    "sizeLarge": "ك",
+    "untitled": "بدون عنوان",
+    "optical": "بصري",
+    "pages": {
+      "archive": "فهرس زمني",
+      "search": "البحث في الملاحظات",
+      "columns": "خمسة مداخل إلى الحرفة",
+      "topics": "مسارات حرفية مختارة",
+      "notFound": "انسحبت هذه الصفحة مؤقتًا إلى الظل"
+    },
+    "kicker404": "٤٠٤ · الصفحة غير موجودة",
+    "aboutKicker": "حول · بيانات النشر",
+    "aboutPub": "معلومات النشر",
+    "studioTitle": "مكتب تحرير Markdown",
+    "strataTitle": "طبقات الورنيش",
+    "strataEm": "والعملية",
+    "mastersTitle": "أساتذة الورنيش",
+    "mastersEm": "الصيني",
+    "mastersKicker": "المجلد ٠١ · موسوعة الأساتذة"
   }
-};
+} as unknown as Messages;

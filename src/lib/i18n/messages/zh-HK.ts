@@ -1,22 +1,22 @@
 import type { Messages } from "./zh-CN";
 
-export const zh_HK: Messages = {
+export const zh_HK = {
   "nav": {
-    "index": "Index",
-    "columns": "Columns",
-    "topics": "Topics",
+    "index": "首頁",
+    "columns": "欄目",
+    "topics": "專題",
     "masters": "名家冊",
-    "archive": "Archive",
-    "search": "Search",
-    "studio": "Studio",
-    "about": "About",
-    "homeAria": "大漆人生 URUSHI LIFE 首頁",
+    "archive": "歸檔",
+    "search": "檢索",
+    "studio": "寫作台",
+    "about": "關於",
+    "homeAria": "大漆人生首頁",
     "mainAria": "主導航",
     "openSearch": "打開全站快速檢索 (⌘K)",
     "openMenu": "打開菜單",
     "closeMenu": "關閉菜單",
-    "drawerKicker": "URUSHI LIFE · NAVIGATION",
-    "quickSearch": "Quick Search (⌘K)"
+    "drawerKicker": "大漆人生 · 導航",
+    "quickSearch": "快速檢索 (⌘K)"
   },
   "lang": {
     "label": "語言",
@@ -26,56 +26,56 @@ export const zh_HK: Messages = {
     "label": "全站快速檢索",
     "placeholder": "檢索文章、名家、作品或工藝關鍵詞…",
     "empty": "沒有找到匹配「{q}」的文章。",
-    "foot": "↑↓ 切換 · ↵ 打開 · ESC 關閉",
+    "foot": "↑↓ 切換 · ↵ 打開 · 退出鍵關閉",
     "goto": "前往全文搜索頁 →",
     "masters": "名家冊"
   },
   "footer": {
-    "columns": "Columns",
-    "topics": "Topics",
-    "publication": "Publication",
-    "masters": "名家作品冊 Masters",
-    "archive": "年月歸檔 Archive",
-    "search": "全文檢索 Search",
-    "studio": "寫作台 Studio",
-    "about": "關於與版權 About",
-    "rss": "RSS 2.0 訂閲",
-    "writtenBy": "Written by",
+    "columns": "欄目",
+    "topics": "專題",
+    "publication": "刊物",
+    "masters": "名家作品冊",
+    "archive": "年月歸檔",
+    "search": "全文檢索",
+    "studio": "寫作台",
+    "about": "關於與版權",
+    "rss": "RSS 2.0 訂閱",
+    "writtenBy": "撰文",
     "disclaimer": "獨立工藝研究出版物，所有田野筆記、器物觀察與技法拆解均為原創整理。",
     "tagline": "不在正光裏看浮豔——在斜射的側光裏，端詳中國傳統大漆的胎骨、層疊與幽光。"
   },
   "home": {
-    "masthead": "VOL. 01 · CHINESE LACQUER JOURNAL · BY {author}",
-    "essays": "{n} ESSAYS",
-    "kicker": "LACQUER ARCHIVE · {n} ESSAYS · 05 CRAFTS",
+    "masthead": "卷壹 · 中國傳統漆器工藝誌 · {author} 著",
+    "essays": "{n} 篇",
+    "kicker": "大漆文庫 · {n} 篇 · 05 門工藝",
     "brandZh": "大漆人生",
-    "readLead": "Read the lead",
-    "allNotes": "All {n} Notes",
+    "readLead": "閱讀卷首文章",
+    "allNotes": "全部 {n} 篇筆記",
     "scrollAria": "向下滾動閲讀",
     "coverAlt": "深黑暗室中，宋式推光黑漆器物邊緣在斜射暖香檳側光下浮現温潤幽光與隱約朱漆唇沿",
-    "leadEssay": "Lead Essay",
+    "leadEssay": "卷首文章",
     "leadDeck": "不談浮豔高光。寫漆膜在蔭房濕熱裏凝成温潤，又在掌心與細炭的反覆推拭間，慢慢沉出入木三分的幽光。",
-    "readEssay": "Read Essay",
+    "readEssay": "閱讀全文",
     "wordsMinutes": "{words} 字 · 約 {min} 分鐘閲讀",
-    "inThisIssue": "In this issue",
-    "sevenNotes": "SEVEN SELECTED NOTES",
-    "columns": "Columns",
-    "allColumns": "All columns →",
-    "notes": "{n} notes →",
-    "topicsKicker": "CURATED READING PATHS",
-    "topicsTitle": "Topics in Shadow",
-    "allTopics": "All topics →",
+    "inThisIssue": "本期目錄",
+    "sevenNotes": "七篇精選筆記",
+    "columns": "欄目",
+    "allColumns": "全部欄目 →",
+    "notes": "{n} 篇 →",
+    "topicsKicker": "策展閱讀路徑",
+    "topicsTitle": "側影中的專題",
+    "allTopics": "全部專題 →",
     "pieces": "{n} 篇",
-    "completeIndex": "Complete Index",
-    "fullArchive": "Full archive ({n}) →",
-    "min": "{n} min",
-    "subscribeKicker": "SUBSCRIBE & AUTHORING",
+    "completeIndex": "完整目錄",
+    "fullArchive": "全部歸檔（{n}）→",
+    "min": "{n} 分鐘",
+    "subscribeKicker": "訂閱與寫作",
     "subscribeTitle": "訂閲大漆人生，或直接起草下一篇筆記",
     "subscribeDeck": "支持標準 RSS 2.0 閲讀器訂閲，也內置了與本站排版一致的 Markdown 寫作台。",
-    "openStudio": "Open Writing Studio →"
+    "openStudio": "打開寫作台 →"
   },
   "strata": {
-    "kicker": "OPTICAL LAB · CROSS-SECTION",
+    "kicker": "光學實驗室 · 剖面",
     "titleZh": "大漆層疊剖面與工序圖譜",
     "intro": "從掌心推光的面漆，到木胎與夾紵的胎骨——點擊或懸停任一層，查看這一層的蔭房條件、打磨目數與對應工藝筆記。",
     "svgAria": "大漆層疊剖面示意圖，自上而下為推光面漆、朱漆雕漆鑲嵌層、中塗糙漆、灰胎與胎骨",
@@ -88,7 +88,7 @@ export const zh_HK: Messages = {
         "params": [
           [
             "蔭房温濕度",
-            "24–28°C · 75–85% RH"
+            "24–28°C · 相對濕度 75–85%"
           ],
           [
             "打磨目數",
@@ -111,7 +111,7 @@ export const zh_HK: Messages = {
         "params": [
           [
             "蔭房温濕度",
-            "24–28°C · 75–85% RH"
+            "24–28°C · 相對濕度 75–85%"
           ],
           [
             "堆漆道數",
@@ -134,7 +134,7 @@ export const zh_HK: Messages = {
         "params": [
           [
             "蔭房温濕度",
-            "25–28°C · 80–85% RH"
+            "25–28°C · 相對濕度 80–85%"
           ],
           [
             "打磨目數",
@@ -157,7 +157,7 @@ export const zh_HK: Messages = {
         "params": [
           [
             "蔭房温濕度",
-            "20–26°C · 70–80% RH"
+            "20–26°C · 相對濕度 70–80%"
           ],
           [
             "打磨目數",
@@ -260,75 +260,75 @@ export const zh_HK: Messages = {
     "close": "關閉 ✕"
   },
   "columnsPage": {
-    "kicker": "Columns · 欄目總覽",
+    "kicker": "欄目 · 欄目總覽",
     "cjk": "五個欄目，五道進入大漆工藝的切口",
     "deck": "按一件傳統漆器從樹汁、胎骨到飾面與經年包漿的真實工序歸檔：大漆、胎骨、雕漆、鑲嵌與器韻。",
     "enterAria": "進入 {name} 欄目",
     "pieces": "{n} 篇",
-    "back": "← All Columns",
-    "detailKicker": "Column · {en} · {n} 篇"
+    "back": "← 全部欄目",
+    "detailKicker": "欄目 · {name} · {n} 篇"
   },
   "topicsPage": {
-    "kicker": "Topics · 專題策展",
+    "kicker": "專題 · 專題策展",
     "cjk": "把跨工序的連續觀察，收進同一張案頭",
     "deck": "每個專題串聯來自不同欄目的長文，方便圍繞時間、光線或層疊結構連續閲讀。",
     "enterAria": "進入專題 {name}",
     "pieces": "{n} 篇",
-    "detailKicker": "Curated Topic · {n} 篇"
+    "detailKicker": "策展專題 · {n} 篇"
   },
   "archive": {
-    "kicker": "Archive · 全部歸檔",
+    "kicker": "歸檔 · 全部歸檔",
     "cjk": "按時間與標籤回看全部 {n} 篇筆記",
     "deck": "每一篇都標註了發佈日期、所屬欄目與關鍵詞標籤，可按欄目或標籤即時篩選。",
-    "byColumn": "Filter by Column 欄目篩選",
+    "byColumn": "按欄目篩選",
     "all": "全部 ({n})",
-    "byTag": "Filter by Tag 標籤篩選",
+    "byTag": "按標籤篩選",
     "empty": "當前篩選條件下暫無文章，可點擊上方按鈕重置篩選。",
     "count": "{n} 篇"
   },
   "search": {
-    "kicker": "Full-Text Search · 全站檢索",
+    "kicker": "全文檢索 · 全站檢索",
     "cjk": "在標題、標籤與正文中即時查找",
-    "deck": "支持中英文關鍵詞匹配，自動摘錄命中上下文，也可在任意頁面按 ⌘K（或 Ctrl+K）快速呼出檢索窗。",
+    "deck": "支持關鍵詞匹配，自動摘錄命中上下文，也可在任意頁面按 ⌘K（或 Ctrl+K）快速呼出檢索窗。",
     "placeholder": "輸入關鍵詞檢索標題、副標題、標籤或全文內容（如：蔭房、脱胎夾紵、剔紅、薄螺鈿、蛇腹斷）…",
     "aria": "全文搜索",
     "allColumns": "全部欄目 ({n})",
-    "masters": "名家冊 · Masters ({n})",
+    "masters": "名家冊（{n}）",
     "matched": "匹配到 {n} 篇文章",
     "total": "共 {n} 篇文章 · 支持按 ⌘K 隨時呼出快速檢索",
     "empty": "沒有找到包含「{q}」的文章，可以嘗試切換欄目篩選或更換關鍵詞。",
-    "mastersMeta": "Masters · 名家冊"
+    "mastersMeta": "名家冊"
   },
   "about": {
     "cjk": "關於「大漆人生」與大漆工藝筆記",
-    "intro": "「大漆人生 URUSHI LIFE」是 IVAN 主理的中國傳統漆器工藝獨立研究專欄。這裏不把漆器簡化為展櫃裏的華麗裝飾，而是用偏心打光的方式，把版面留給真正決定一件器物壽命與氣質的底層工序：割漆與漆酶固化、蔭房裏的温濕度控制、脱胎夾紵與木胎防裂、瓦灰與鹿角霜的粗細梯度、剔紅百層與剔犀斷面、薄螺鈿的微光色散，以及宋代一色漆器的素雅比例。",
+    "intro": "「大漆人生」是 IVAN 主理的中國傳統漆器工藝獨立研究專欄。這裏不把漆器簡化為展櫃裏的華麗裝飾，而是用偏心打光的方式，把版面留給真正決定一件器物壽命與氣質的底層工序：割漆與漆酶固化、蔭房裏的温濕度控制、脱胎夾紵與木胎防裂、瓦灰與鹿角霜的粗細梯度、剔紅百層與剔犀斷面、薄螺鈿的微光色散，以及宋代一色漆器的素雅比例。",
     "whyTitle": "為什麼這樣分欄目",
     "whyBefore": "全站圍繞五個固定欄目展開：",
     "whyAfter": "，並以跨欄目的三個專題串聯長期研究。所有文章均以純 Markdown 文件存放在代碼倉庫的 content/posts/ 目錄中，結構清晰、便於長期歸檔與修訂。",
     "readTitle": "閲讀與訂閲",
-    "readBefore": "每篇長文頁都內置了閲讀進度條、交互目錄、字號切換（S / M / L）以及冷白 / 紙暖 / 夜讀三種底色，偏好保存在本地瀏覽器。如果你習慣使用 RSS 閲讀器，可以直接訂閲 ",
+    "readBefore": "每篇長文頁都內置了閲讀進度條、交互目錄、字號切換（小 / 中 / 大）以及冷白 / 紙暖 / 夜讀三種底色，偏好保存在本地瀏覽器。如果你習慣使用 RSS 閲讀器，可以直接訂閲 ",
     "readAfter": "。",
     "statementTitle": "獨立聲明",
     "statement": "本站文字結合文獻研讀、博物館器物觀摩與作坊工藝梳理而成，旨在為中國傳統漆器建立一份清晰可讀的中文技術筆記。",
-    "author": "Author 作者",
-    "focus": "Focus 關注領域",
+    "author": "作者",
+    "focus": "關注領域",
     "focusValue": "中國傳統漆器工藝、生漆固化、脱胎夾紵、雕漆鑲嵌與宋元素漆",
-    "catalog": "Catalog 當前收錄",
+    "catalog": "目前收錄",
     "catalogValue": "{posts} 篇長文 · {columns} 個欄目 · {topics} 個專題",
-    "feed": "Feed 訂閲",
-    "authoring": "Authoring 寫作台",
+    "feed": "訂閱",
+    "authoring": "寫作台",
     "openStudio": "打開 Markdown 寫作台 →"
   },
   "studio": {
-    "kicker": "Writing Studio · 大漆人生寫作台",
+    "kicker": "寫作台 · 大漆人生寫作台",
     "copied": "已複製 Markdown",
     "copy": "複製全文",
     "export": "導出 .md 文件",
     "title": "中文標題",
     "subtitle": "副標題 / 導語",
-    "slug": "文件名 Slug",
-    "column": "欄目 Column",
-    "topic": "專題 Topic（可選）",
+    "slug": "檔案名稱",
+    "column": "欄目",
+    "topic": "專題（可選）",
     "noTopic": "不歸入專題",
     "tags": "標籤（逗號分隔）",
     "date": "發佈日期",
@@ -340,17 +340,20 @@ export const zh_HK: Messages = {
     "words": "{n} 字",
     "bodyAria": "Markdown 正文編輯區",
     "previewThemeAria": "預覽底色",
+    "minutesShort": "分鐘",
     "untitled": "未命名文章",
-    "preview": "Live Urushi Life Preview"
+    "preview": "大漆人生即時預覽",
+    "enTitleLabel": "英文展示標題",
+    "ready": "就緒"
   },
   "notFound": {
     "cjk": "這一頁暫時退進了陰影裏",
     "deck": "你訪問的路徑不存在或已經歸檔，可以回到首頁索引，或使用 ⌘K 在全站檢索。",
-    "home": "回到首頁 Index",
-    "search": "全文檢索 Search"
+    "home": "回到首頁",
+    "search": "全文檢索"
   },
   "article": {
-    "back": "← Index",
+    "back": "← 首頁",
     "prefsAria": "閲讀偏好設置",
     "sizeAria": "字號",
     "themeAria": "閲讀底色",
@@ -360,9 +363,9 @@ export const zh_HK: Messages = {
     "copied": "已複製",
     "copy": "複製鏈接",
     "topicPrefix": "專題：",
-    "by": "By",
+    "by": "作者",
     "wordsMinutes": "{words} 字 · 約 {min} 分鐘閲讀",
-    "specTitle": "CRAFT SPEC · 工藝參數箋註",
+    "specTitle": "工藝參數箋注",
     "specCraft": "工藝門類",
     "specCuring": "參考蔭房温濕度",
     "specProcess": "關鍵工序 / 目數",
@@ -371,17 +374,17 @@ export const zh_HK: Messages = {
     "prev": "← 上一篇",
     "next": "下一篇 →",
     "navAria": "上下篇導航",
-    "shareKicker": "SHARE · 分享本篇",
+    "shareKicker": "分享本篇",
     "shareText": "若這篇工藝筆記對你有所啓發，歡迎把鏈接轉給同樣關心大漆的朋友。",
     "copyArticle": "複製文章鏈接",
     "copiedLink": "已複製鏈接",
     "copyFailed": "複製失敗，請手動複製地址欄",
     "relatedAria": "相關閲讀",
-    "related": "Related Notes",
+    "related": "相關筆記",
     "relatedMeta": "延伸閲讀 · 相關工藝筆記",
     "tocAria": "文章目錄",
-    "toc": "Contents 目錄",
-    "abstractKicker": "CURATORIAL ABSTRACT · 導讀",
+    "toc": "目錄",
+    "abstractKicker": "導讀",
     "originalNote": "以下為中文原文。本文研究正文以中文呈現，標題、導語與工藝參數已譯為當前語言。",
     "translatedBrief": "導讀摘要"
   },
@@ -399,14 +402,14 @@ export const zh_HK: Messages = {
     "mastersCount": "{n} 位名家",
     "workHits": "{n} 條作品命中",
     "empty": "沒有找到匹配的名家或作品，換個關鍵詞或清除工藝篩選試試。",
-    "featured": "FEATURED CHAPTER · 重點章節 · 01",
+    "featured": "重點章節 · 01",
     "hits": "命中作品：",
     "hitsMore": " 等",
     "worksCount": "{n} 條可查作品",
     "readChapter": "閲讀本章 →",
     "worksShort": "{n} 條作品",
     "back": "← 中國大漆名家作品冊",
-    "featuredChapter": "FEATURED CHAPTER · 重點章節",
+    "featuredChapter": "重點章節",
     "era": "時代 / 世代",
     "region": "地域 / 機構",
     "craft": "工藝方向",
@@ -434,11 +437,53 @@ export const zh_HK: Messages = {
     "bandText": "依據公開資料整理的名家專章：生平師承、代表作品與逐條來源。{artists} 位大漆名家 · {works} 條可查作品 · {sources} 處權威來源。",
     "bandEnter": "進入名家冊 →",
     "bandDownload": "下載作品冊 (.md)",
-    "bandFeatured": "FEATURED · 重點章節",
+    "bandFeatured": "重點章節",
     "bandWorks": "{n} 條可查作品 →",
     "bandItems": "{n} 條 →",
     "searchDocSuffix": " · 中國大漆名家作品冊",
     "searchColumn": "名家冊",
     "originalNote": "以下名家資料、作品名錄與來源為中文原文。"
+  },
+  "ui": {
+    "brand": "大漆人生",
+    "scroll": "向下捲動",
+    "topicNo": "專題",
+    "fig": "圖",
+    "plate": "圖版",
+    "plateNo": [
+      "壹",
+      "貳",
+      "叁",
+      "肆",
+      "伍"
+    ],
+    "active": "當前",
+    "stratum": "層",
+    "surface": "表面",
+    "core": "胎骨",
+    "chapter": "第",
+    "rssFeed": "RSS 2.0 訂閱",
+    "kbdEsc": "退出鍵",
+    "sizeSmall": "小",
+    "sizeMedium": "中",
+    "sizeLarge": "大",
+    "untitled": "未命名",
+    "optical": "光學",
+    "pages": {
+      "archive": "按年月歸檔",
+      "search": "檢索筆記",
+      "columns": "五條進入工藝的路徑",
+      "topics": "策展工藝路徑",
+      "notFound": "這一頁暫時退進了陰影裡"
+    },
+    "kicker404": "404 · 頁面未找到",
+    "aboutKicker": "關於 · 版權說明",
+    "aboutPub": "出版資訊",
+    "studioTitle": "Markdown 編輯台",
+    "strataTitle": "大漆層疊剖面",
+    "strataEm": "與工序",
+    "mastersTitle": "中國大漆",
+    "mastersEm": "名家",
+    "mastersKicker": "卷壹 · 名家作品冊"
   }
-};
+} as unknown as Messages;

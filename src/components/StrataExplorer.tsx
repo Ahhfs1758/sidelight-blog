@@ -159,8 +159,7 @@ export function StrataExplorer() {
               {st.kicker}
             </div>
             <h2 id="strata-title" className="strata-title">
-              Lacquer Strata <em>&amp; Process</em>
-              <span className="cjk">{st.titleZh}</span>
+              {messages.ui.strataTitle} <em>{messages.ui.strataEm}</em>
             </h2>
           </div>
           <p className="strata-intro">
@@ -213,10 +212,10 @@ export function StrataExplorer() {
                 <line x1="34" y1={bottom} x2="40" y2={bottom} />
               </g>
               <text x="26" y={TOP - 14} fill="#E8D7B8" fillOpacity="0.55" fontSize="11" fontFamily="ui-monospace, Menlo, monospace" letterSpacing="2">
-                SURFACE
+                {messages.ui.surface}
               </text>
               <text x="26" y={bottom + 26} fill="#E8D7B8" fillOpacity="0.55" fontSize="11" fontFamily="ui-monospace, Menlo, monospace" letterSpacing="2">
-                CORE
+                {messages.ui.core}
               </text>
 
               {bands.map((b, i) => {
@@ -293,10 +292,10 @@ export function StrataExplorer() {
                       <line x1={X1 + 8} y1={b.mid} x2="520" y2={b.mid} stroke={b.accent} strokeWidth="1" />
                       <circle cx={X1 + 8} cy={b.mid} r="2.5" fill={b.accent} />
                       <text x="526" y={b.mid - 4} fill="#F6F6F4" fontSize="12" fontFamily="ui-monospace, Menlo, monospace" letterSpacing="1.5">
-                        {b.no} · ACTIVE
+                        {b.no} · {messages.ui.active}
                       </text>
                       <text x="526" y={b.mid + 13} fill={b.accent} fontSize="11" fontFamily="ui-monospace, Menlo, monospace">
-                        {b.en.split(",")[0].toUpperCase()}
+                        {layerText(b.id).short}
                       </text>
                     </g>
                   </g>
@@ -325,11 +324,10 @@ export function StrataExplorer() {
 
             <div className="strata-detail" role="tabpanel" aria-live="polite">
               <div className="strata-detail-no" style={{ color: cur.accent }}>
-                {cur.no} / 05 · STRATUM
+                {cur.no} / 05 · {messages.ui.stratum}
               </div>
               <h3 className="strata-detail-title">
                 {curText.zh}
-                <span>{cur.en}</span>
               </h3>
               <p className="strata-note">{curText.note}</p>
               <dl className="strata-params">

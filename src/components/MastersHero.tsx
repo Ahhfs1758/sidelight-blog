@@ -12,11 +12,10 @@ export function MastersHero() {
       <div className="masters-hero-inner">
         <div className="masters-hero-kicker">
           <span className="master-seal-dot" aria-hidden="true" />
-          VOL. 01 · MASTERS MONOGRAPH
+          {t && messages.ui.mastersKicker}
         </div>
         <h1 className="masters-hero-title">
-          Masters of Chinese Lacquer
-          <span className="cjk">{t.monograph}</span>
+          {t.monograph}
         </h1>
         <p className="masters-hero-preface">{t.preface}</p>
         {isForeignLocale(locale) && (

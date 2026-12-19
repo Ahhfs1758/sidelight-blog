@@ -38,11 +38,10 @@ export function ColumnsIndex({ lists }: { lists: Record<string, PostSummary[]> }
           <section key={col.id} className="topic-band">
             <div>
               <div className="topic-kicker">
-                {col.en} · {fmt(messages.columnsPage.pieces, { n: list.length })}
+                {cm.zh} · {fmt(messages.columnsPage.pieces, { n: list.length })}
               </div>
               <Link href={`/columns/${col.id}`} className="topic-title">
-                {col.en}
-                <span className="cjk">{cm.zh}</span>
+                {cm.zh}
               </Link>
               <p className="topic-deck">{cm.longDeck}</p>
               <div style={{ marginTop: "1.35rem", maxWidth: "24rem" }}>
@@ -55,9 +54,9 @@ export function ColumnsIndex({ lists }: { lists: Record<string, PostSummary[]> }
               {list.map((post) => (
                 <li key={post.slug}>
                   <Link href={`/articles/${post.slug}`}>
-                    {foreign ? L(post).title : post.enTitle}
+                    {L(post).title}
                     <span className="sm">
-                      {foreign ? post.title : L(post).title} · {post.date}
+                      {post.date}
                     </span>
                   </Link>
                 </li>
@@ -81,9 +80,9 @@ export function TopicsIndex({ lists }: { lists: Record<string, PostSummary[]> })
         return (
           <section key={topic.id} className="topic-band">
             <div>
-              <div className="topic-kicker">Topic · {fmt(messages.topicsPage.pieces, { n: list.length })}</div>
+              <div className="topic-kicker">{messages.ui.topicNo} · {fmt(messages.topicsPage.pieces, { n: list.length })}</div>
               <Link href={`/topics/${topic.id}`} className="topic-title">
-                {topic.en}
+                {tm.zh}
                 <span className="cjk">{tm.zh}</span>
               </Link>
               <p className="topic-deck">{tm.longDeck}</p>
@@ -97,9 +96,9 @@ export function TopicsIndex({ lists }: { lists: Record<string, PostSummary[]> })
               {list.map((post) => (
                 <li key={post.slug}>
                   <Link href={`/articles/${post.slug}`}>
-                    {foreign ? L(post).title : post.enTitle}
+                    {L(post).title}
                     <span className="sm">
-                      {foreign ? post.title : L(post).title} · {columnName(messages, post.column)} · {post.date}
+                      {columnName(messages, post.column)} · {post.date}
                     </span>
                   </Link>
                 </li>
@@ -122,10 +121,9 @@ export function ColumnDetail({ colId, colEn, posts }: { colId: ColumnId; colEn: 
       </Link>
       <div className="page-header column-header-grid">
         <div>
-          <div className="page-kicker">{fmt(messages.columnsPage.detailKicker, { en: colEn, n: posts.length })}</div>
+          <div className="page-kicker">{fmt(messages.columnsPage.detailKicker, { en: cm.zh, name: cm.zh, n: posts.length })}</div>
           <h1 className="page-title">
-            {colEn}
-            <span className="cjk">{cm.zh}</span>
+            {cm.zh}
           </h1>
           <p className="page-deck">{cm.longDeck}</p>
         </div>
@@ -143,8 +141,7 @@ export function ColumnDetail({ colId, colEn, posts }: { colId: ColumnId; colEn: 
                 {post.date} · {fmt(messages.home.min, { n: post.readingMinutes })}
               </div>
               <div className="story-title">
-                {foreign ? L(post).title : post.enTitle}
-                <span className="cjk-t">{foreign ? post.title : L(post).title}</span>
+                {L(post).title}
               </div>
               <p className="story-deck">{L(post).subtitle}</p>
             </div>
@@ -166,15 +163,14 @@ export function TopicDetail({ topicId, topicEn, posts }: { topicId: string; topi
       <div className="page-header">
         <div className="page-kicker">{fmt(messages.topicsPage.detailKicker, { n: posts.length })}</div>
         <h1 className="page-title">
-          {topicEn}
-          <span className="cjk">{tm.zh}</span>
+          {tm.zh}
         </h1>
         <p className="page-deck">{tm.longDeck}</p>
       </div>
 
       {TOPIC_PLATES[topicId] && (
         <div className="topic-detail-plate">
-          <PackPlate image={TOPIC_PLATES[topicId]} aspect="wide" lightbox code={"TOPIC · " + topicEn.toUpperCase()} />
+          <PackPlate image={TOPIC_PLATES[topicId]} aspect="wide" lightbox code={messages.ui.topicNo + " · " + tm.zh} />
         </div>
       )}
 
@@ -185,7 +181,6 @@ export function TopicDetail({ topicId, topicEn, posts }: { topicId: string; topi
             <span className="c">{columnName(messages, post.column)}</span>
             <span className="lt">
               {L(post).title}
-              <span className="en-sub">{foreign ? post.title : post.enTitle}</span>
             </span>
             <span className="rt">{fmt(messages.home.min, { n: post.readingMinutes })}</span>
           </Link>

@@ -1,6 +1,6 @@
 import type { Messages } from "./zh-CN";
 
-export const en: Messages = {
+export const en = {
   "nav": {
     "index": "Index",
     "columns": "Columns",
@@ -45,10 +45,10 @@ export const en: Messages = {
     "tagline": "Not the glare of frontal light—in oblique sidelight, we study the substrate, strata and quiet glow of traditional Chinese lacquer."
   },
   "home": {
-    "masthead": "VOL. 01 · CHINESE LACQUER JOURNAL · BY {author}",
+    "masthead": "Vol. 01 · CHINESE LACQUER JOURNAL · BY {author}",
     "essays": "{n} ESSAYS",
     "kicker": "LACQUER ARCHIVE · {n} ESSAYS · 05 CRAFTS",
-    "brandZh": "Urushi Life",
+    "brandZh": "URUSHI LIFE",
     "readLead": "Read the lead",
     "allNotes": "All {n} Notes",
     "scrollAria": "Scroll down to read",
@@ -340,8 +340,11 @@ export const en: Messages = {
     "words": "{n} words",
     "bodyAria": "Markdown body editor",
     "previewThemeAria": "Preview background",
+    "minutesShort": "MIN",
     "untitled": "Untitled essay",
-    "preview": "Live Urushi Life Preview"
+    "preview": "Live Urushi Life Preview",
+    "enTitleLabel": "English display title",
+    "ready": "Ready"
   },
   "notFound": {
     "cjk": "This page has slipped into the shadow",
@@ -440,5 +443,47 @@ export const en: Messages = {
     "searchDocSuffix": " · Masters of Chinese Lacquer",
     "searchColumn": "Masters",
     "originalNote": "The artist dossiers, work lists and sources below are kept in the original Chinese."
+  },
+  "ui": {
+    "brand": "URUSHI LIFE",
+    "scroll": "Scroll",
+    "topicNo": "Topic",
+    "fig": "Fig.",
+    "plate": "Plate",
+    "plateNo": [
+      "I",
+      "II",
+      "III",
+      "IV",
+      "V"
+    ],
+    "active": "Active",
+    "stratum": "Stratum",
+    "surface": "Surface",
+    "core": "Core",
+    "chapter": "Chapter",
+    "rssFeed": "RSS 2.0 Feed",
+    "kbdEsc": "Esc",
+    "sizeSmall": "S",
+    "sizeMedium": "M",
+    "sizeLarge": "L",
+    "untitled": "Untitled",
+    "optical": "Opt.",
+    "pages": {
+      "archive": "Chronological index",
+      "search": "Search the notes",
+      "columns": "Five ways into the craft",
+      "topics": "Curated craft paths",
+      "notFound": "This page stepped into the shadow"
+    },
+    "kicker404": "404 · Not Found",
+    "aboutKicker": "About · Colophon",
+    "aboutPub": "Publication Info",
+    "studioTitle": "Markdown Editorial Desk",
+    "strataTitle": "Lacquer Strata",
+    "strataEm": "& Process",
+    "mastersTitle": "Masters of Chinese",
+    "mastersEm": "Lacquer",
+    "mastersKicker": "Vol. 01 · Masters Monograph"
   }
-};
+} as unknown as Messages;

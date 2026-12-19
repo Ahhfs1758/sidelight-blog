@@ -1,6 +1,6 @@
 import type { Messages } from "./zh-CN";
 
-export const de: Messages = {
+export const de = {
   "nav": {
     "index": "Index",
     "columns": "Rubriken",
@@ -45,10 +45,10 @@ export const de: Messages = {
     "tagline": "Nicht der grelle Glanz des Frontal­lichts – im schräg einfallenden Streiflicht betrachten wir Träger, Schichten und das stille Leuchten des traditionellen chinesischen Lacks."
   },
   "home": {
-    "masthead": "VOL. 01 · JOURNAL FÜR CHINESISCHEN LACK · VON {author}",
+    "masthead": "Bd. 01 · JOURNAL FÜR CHINESISCHEN LACK · VON {author}",
     "essays": "{n} ESSAYS",
     "kicker": "LACKARCHIV · {n} ESSAYS · 05 HANDWERKE",
-    "brandZh": "Urushi Life",
+    "brandZh": "URUSHI LIFE",
     "readLead": "Leitessay lesen",
     "allNotes": "Alle {n} Notizen",
     "scrollAria": "Nach unten scrollen zum Lesen",
@@ -340,8 +340,11 @@ export const de: Messages = {
     "words": "{n} Zeichen",
     "bodyAria": "Markdown-Texteditor",
     "previewThemeAria": "Hintergrund der Vorschau",
+    "minutesShort": "MIN",
     "untitled": "Unbenannter Essay",
-    "preview": "Live-Vorschau Urushi Life"
+    "preview": "Live-Vorschau Urushi Life",
+    "enTitleLabel": "Englischer Anzeigetitel",
+    "ready": "Bereit"
   },
   "notFound": {
     "cjk": "Diese Seite ist vorerst in den Schatten getreten",
@@ -440,5 +443,47 @@ export const de: Messages = {
     "searchDocSuffix": " · Meister des chinesischen Lacks",
     "searchColumn": "Meister",
     "originalNote": "Die folgenden Meisterdossiers, Werklisten und Quellen bleiben im chinesischen Original."
+  },
+  "ui": {
+    "brand": "URUSHI LIFE",
+    "scroll": "Scrollen",
+    "topicNo": "Thema",
+    "fig": "Abb.",
+    "plate": "Tafel",
+    "plateNo": [
+      "I",
+      "II",
+      "III",
+      "IV",
+      "V"
+    ],
+    "active": "Aktiv",
+    "stratum": "Schicht",
+    "surface": "Oberfläche",
+    "core": "Kern",
+    "chapter": "Kapitel",
+    "rssFeed": "RSS-2.0-Feed",
+    "kbdEsc": "Esc",
+    "sizeSmall": "S",
+    "sizeMedium": "M",
+    "sizeLarge": "L",
+    "untitled": "Ohne Titel",
+    "optical": "Opt.",
+    "pages": {
+      "archive": "Chronologischer Index",
+      "search": "Notizen durchsuchen",
+      "columns": "Fünf Wege ins Handwerk",
+      "topics": "Kuratierte Wege durch das Handwerk",
+      "notFound": "Diese Seite ist in den Schatten getreten"
+    },
+    "kicker404": "404 · Seite nicht gefunden",
+    "aboutKicker": "Über uns · Impressum",
+    "aboutPub": "Angaben zur Publikation",
+    "studioTitle": "Markdown-Redaktionstisch",
+    "strataTitle": "Lackschichten",
+    "strataEm": "und Verfahren",
+    "mastersTitle": "Meister des chinesischen",
+    "mastersEm": "Lacks",
+    "mastersKicker": "Bd. 01 · Meistermonografie"
   }
-};
+} as unknown as Messages;

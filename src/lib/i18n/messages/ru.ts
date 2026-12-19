@@ -1,6 +1,6 @@
 import type { Messages } from "./zh-CN";
 
-export const ru: Messages = {
+export const ru = {
   "nav": {
     "index": "Оглавление",
     "columns": "Рубрики",
@@ -45,10 +45,10 @@ export const ru: Messages = {
     "tagline": "Не показной блеск прямого света — в косом боковом свете мы рассматриваем основу, слои и тихое свечение традиционного китайского лака."
   },
   "home": {
-    "masthead": "VOL. 01 · ЖУРНАЛ О КИТАЙСКОМ ЛАКЕ · {author}",
+    "masthead": "Том 01 · ЖУРНАЛ О КИТАЙСКОМ ЛАКЕ · {author}",
     "essays": "{n} СТАТЕЙ",
     "kicker": "АРХИВ ЛАКА · {n} СТАТЕЙ · 05 РЕМЁСЕЛ",
-    "brandZh": "Urushi Life",
+    "brandZh": "URUSHI LIFE",
     "readLead": "Читать главную статью",
     "allNotes": "Все {n} заметок",
     "scrollAria": "Прокрутить вниз для чтения",
@@ -340,8 +340,11 @@ export const ru: Messages = {
     "words": "{n} знаков",
     "bodyAria": "Редактор текста Markdown",
     "previewThemeAria": "Фон предпросмотра",
+    "minutesShort": "МИН",
     "untitled": "Статья без названия",
-    "preview": "Живой предпросмотр Urushi Life"
+    "preview": "Живой предпросмотр Urushi Life",
+    "enTitleLabel": "Английский заголовок",
+    "ready": "Готово"
   },
   "notFound": {
     "cjk": "Эта страница пока ушла в тень",
@@ -440,5 +443,47 @@ export const ru: Messages = {
     "searchDocSuffix": " · Мастера китайского лака",
     "searchColumn": "Мастера",
     "originalNote": "Досье мастеров, списки работ и источники ниже приведены на языке оригинала — китайском."
+  },
+  "ui": {
+    "brand": "URUSHI LIFE",
+    "scroll": "Листать",
+    "topicNo": "Тема",
+    "fig": "Рис.",
+    "plate": "Таблица",
+    "plateNo": [
+      "I",
+      "II",
+      "III",
+      "IV",
+      "V"
+    ],
+    "active": "Выбрано",
+    "stratum": "Слой",
+    "surface": "Поверхность",
+    "core": "Основа",
+    "chapter": "Глава",
+    "rssFeed": "Лента RSS 2.0",
+    "kbdEsc": "Esc",
+    "sizeSmall": "Мал.",
+    "sizeMedium": "Сред.",
+    "sizeLarge": "Бол.",
+    "untitled": "Без названия",
+    "optical": "Опт.",
+    "pages": {
+      "archive": "Хронологический указатель",
+      "search": "Поиск по заметкам",
+      "columns": "Пять путей в ремесло",
+      "topics": "Подобранные маршруты по ремеслу",
+      "notFound": "Эта страница пока ушла в тень"
+    },
+    "kicker404": "404 · Страница не найдена",
+    "aboutKicker": "О проекте · Выходные данные",
+    "aboutPub": "Сведения об издании",
+    "studioTitle": "Редакторский стол Markdown",
+    "strataTitle": "Слои лака",
+    "strataEm": "и процесс",
+    "mastersTitle": "Мастера китайского",
+    "mastersEm": "лака",
+    "mastersKicker": "Том 01 · Монография о мастерах"
   }
-};
+} as unknown as Messages;

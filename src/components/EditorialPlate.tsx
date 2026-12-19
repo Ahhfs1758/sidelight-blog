@@ -64,7 +64,7 @@ export function EditorialPlate({
             <path d="M812 48 V60 M812 84 V96 M788 72 H800 M824 72 H836" />
           </g>
           <text x="52" y="40" fill="#E8D7B8" fillOpacity="0.58" fontFamily="ui-monospace, Menlo, monospace" fontSize="11" letterSpacing="2">
-            {"OPT // " + caption.code}
+            {messages.ui.optical + " " + caption.code}
           </text>
         </svg>
         <span className="plate-sweep" aria-hidden="true" />
@@ -82,7 +82,7 @@ export function EditorialPlate({
 
       {showCaption && (
         <figcaption className="editorial-plate-caption">
-          <span className="plate-code">{caption.en}</span>
+          <span className="plate-code">{messages.ui.plate + " " + messages.ui.plateNo[Math.max(0, Number(caption.code) - 1)] + " · " + (messages.columns[column] ?? messages.columns.lacquer).zh}</span>
           <span>{customCaption ?? captionZh}</span>
         </figcaption>
       )}
@@ -95,7 +95,7 @@ export function EditorialPlate({
     <PlateLightbox
       src={"/images/plate-" + column + ".webp"}
       caption={customCaption ?? captionZh}
-      code={caption.en}
+      code={messages.ui.plate + " " + messages.ui.plateNo[Math.max(0, Number(caption.code) - 1)]}
     >
       {figure}
     </PlateLightbox>

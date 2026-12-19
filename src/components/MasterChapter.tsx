@@ -42,7 +42,7 @@ export function MasterChapter({
               {t.back}
             </Link>
             <span className="master-hero-no">
-              CHAPTER {String(idx + 1).padStart(2, "0")} / {String(total).padStart(2, "0")}
+              {messages.ui.chapter} {String(idx + 1).padStart(2, "0")} / {String(total).padStart(2, "0")}
             </span>
           </div>
           <div className="master-hero-grid">
@@ -55,7 +55,6 @@ export function MasterChapter({
               )}
               <h1 className="master-hero-name">
                 {lm.name}
-                <span>{lm.secondaryName}</span>
               </h1>
               <p className="master-hero-summary">{lm.summary}</p>
             </div>
@@ -93,16 +92,14 @@ export function MasterChapter({
         )}
         <section className="master-bio">
           <div className="master-sec-head">
-            <h2>Biography &amp; Lineage</h2>
-            <span>{t.bio}</span>
+            <h2>{t.bio}</h2>
           </div>
           <p>{lm.bio}</p>
         </section>
 
         <section className="master-works" aria-labelledby="works-title">
           <div className="master-sec-head">
-            <h2 id="works-title">Selected Works</h2>
-            <span>{fmt(t.worksTitle, { n: m.works.length })}</span>
+            <h2 id="works-title">{fmt(t.worksTitle, { n: m.works.length })}</h2>
           </div>
           <ol className="master-work-list">
             {works.map((w, i) => (
@@ -154,8 +151,7 @@ export function MasterChapter({
 
         <section className="master-sources" aria-labelledby="sources-title">
           <div className="master-sec-head">
-            <h2 id="sources-title">Sources</h2>
-            <span id="sources-title-zh">{t.sourcesTitle}</span>
+            <h2 id="sources-title">{t.sourcesTitle}</h2>
           </div>
           <ol className="master-source-list">
             {m.sources.map((s, i) => (

@@ -118,10 +118,7 @@ export function CoverHero({
             {fmt(h.kicker, { n: String(totalPosts).padStart(2, "0") })}
           </div>
           <div className="cover-titles">
-            <h1 className="cover-zh">{h.brandZh}</h1>
-            <div className="cover-en">
-              URUSHI <em>LIFE</em>
-            </div>
+            <h1 className="cover-zh">{messages.ui.brand}</h1>
           </div>
           <p className="cover-deck">{messages.footer.tagline}</p>
           <div className="cover-actions">
@@ -146,7 +143,7 @@ export function CoverHero({
         </div>
 
         <a href="#lead-feature" className="cover-scroll-cue" aria-label={h.scrollAria}>
-          <span>SCROLL</span>
+          <span>{messages.ui.scroll}</span>
           <span className="scroll-arrow">↓</span>
         </a>
       </div>

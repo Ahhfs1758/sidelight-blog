@@ -1,6 +1,6 @@
 import type { Messages } from "./zh-CN";
 
-export const fr: Messages = {
+export const fr = {
   "nav": {
     "index": "Sommaire",
     "columns": "Rubriques",
@@ -45,10 +45,10 @@ export const fr: Messages = {
     "tagline": "Non l'éclat de la lumière frontale : sous la lumière rasante oblique, nous contemplons le support, les strates et la lueur paisible de la laque traditionnelle chinoise."
   },
   "home": {
-    "masthead": "VOL. 01 · REVUE DE LA LAQUE CHINOISE · PAR {author}",
+    "masthead": "Vol. 01 · REVUE DE LA LAQUE CHINOISE · PAR {author}",
     "essays": "{n} ESSAIS",
     "kicker": "ARCHIVES DE LA LAQUE · {n} ESSAIS · 05 TECHNIQUES",
-    "brandZh": "Urushi Life",
+    "brandZh": "URUSHI LIFE",
     "readLead": "Lire l'essai principal",
     "allNotes": "Les {n} notes",
     "scrollAria": "Faire défiler vers le bas pour lire",
@@ -340,8 +340,11 @@ export const fr: Messages = {
     "words": "{n} caractères",
     "bodyAria": "Éditeur du texte en Markdown",
     "previewThemeAria": "Fond de l'aperçu",
+    "minutesShort": "MIN",
     "untitled": "Essai sans titre",
-    "preview": "Aperçu en direct Urushi Life"
+    "preview": "Aperçu en direct Urushi Life",
+    "enTitleLabel": "Titre anglais affiché",
+    "ready": "Prêt"
   },
   "notFound": {
     "cjk": "Cette page s'est retirée dans l'ombre",
@@ -440,5 +443,47 @@ export const fr: Messages = {
     "searchDocSuffix": " · Maîtres de la laque chinoise",
     "searchColumn": "Maîtres",
     "originalNote": "Les dossiers des maîtres, les listes d'œuvres et les sources ci-dessous sont conservés dans le chinois d'origine."
+  },
+  "ui": {
+    "brand": "URUSHI LIFE",
+    "scroll": "Défiler",
+    "topicNo": "Thème",
+    "fig": "Fig.",
+    "plate": "Planche",
+    "plateNo": [
+      "I",
+      "II",
+      "III",
+      "IV",
+      "V"
+    ],
+    "active": "Actif",
+    "stratum": "Strate",
+    "surface": "Surface",
+    "core": "Âme",
+    "chapter": "Chapitre",
+    "rssFeed": "Flux RSS 2.0",
+    "kbdEsc": "Échap",
+    "sizeSmall": "S",
+    "sizeMedium": "M",
+    "sizeLarge": "L",
+    "untitled": "Sans titre",
+    "optical": "Opt.",
+    "pages": {
+      "archive": "Index chronologique",
+      "search": "Rechercher dans les notes",
+      "columns": "Cinq voies vers le métier",
+      "topics": "Parcours artisanaux choisis",
+      "notFound": "Cette page s'est retirée dans l'ombre"
+    },
+    "kicker404": "404 · Page introuvable",
+    "aboutKicker": "À propos · Colophon",
+    "aboutPub": "Informations de publication",
+    "studioTitle": "Bureau éditorial Markdown",
+    "strataTitle": "Strates de laque",
+    "strataEm": "et procédé",
+    "mastersTitle": "Maîtres de la laque",
+    "mastersEm": "chinoise",
+    "mastersKicker": "Vol. 01 · Monographie des maîtres"
   }
-};
+} as unknown as Messages;

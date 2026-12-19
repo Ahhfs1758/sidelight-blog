@@ -88,7 +88,7 @@ export function MastersCatalog({ masters, tags }: { masters: Master[]; tags: { t
       {lead && (
         <Link href={"/masters/" + lead.m.slug} className="master-lead">
           <div className="master-lead-seal" aria-hidden="true">
-            {lead.m.name.slice(0, 1)}
+            {localizeMaster(lead.m, locale).name.slice(0, 1)}
           </div>
           <div className="master-lead-body">
             <div className="master-kicker">
@@ -97,7 +97,6 @@ export function MastersCatalog({ masters, tags }: { masters: Master[]; tags: { t
             </div>
             <h2 className="master-lead-name">
               {localizeMaster(lead.m, locale).name}
-              <span>{localizeMaster(lead.m, locale).secondaryName}</span>
             </h2>
             <div className="master-meta">
               {localizeMaster(lead.m, locale).era} · {localizeMaster(lead.m, locale).region}
@@ -131,7 +130,6 @@ export function MastersCatalog({ masters, tags }: { masters: Master[]; tags: { t
                 </div>
                 <h3 className="master-card-name">
                   {localizeMaster(m, locale).name}
-                  <span>{localizeMaster(m, locale).secondaryName}</span>
                 </h3>
                 <div className="master-meta">{localizeMaster(m, locale).region}</div>
                 <p className="master-summary">{localizeMaster(m, locale).summary}</p>

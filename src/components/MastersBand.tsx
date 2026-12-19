@@ -21,11 +21,10 @@ export function MastersBand() {
           <div>
             <div className="masters-hero-kicker">
               <span className="master-seal-dot" aria-hidden="true" />
-              VOL. 01 · MASTERS MONOGRAPH
+              {messages.ui.mastersKicker}
             </div>
             <h2 id="masters-band-title" className="masters-band-title">
-              Chinese Lacquer <em>Masters</em>
-              <span className="cjk">{t.bandTitle}</span>
+              {t.bandTitle}
             </h2>
           </div>
           <div className="masters-band-side">
@@ -49,11 +48,10 @@ export function MastersBand() {
 
         <div className="masters-band-grid">
           <Link href={"/masters/" + lead.slug} className="mb-lead">
-            <div className="mb-seal" aria-hidden="true">{lead.name.slice(0, 1)}</div>
+            <div className="mb-seal" aria-hidden="true">{lead.l.name.slice(0, 1)}</div>
             <div className="mb-kicker">{t.bandFeatured}</div>
             <div className="mb-name">
               {lead.l.name}
-              <span>{lead.l.secondaryName}</span>
             </div>
             <div className="mb-meta">{lead.l.region}</div>
             <p className="mb-summary">{lead.l.summary}</p>
@@ -65,7 +63,6 @@ export function MastersBand() {
                 <div>
                   <div className="mb-item-name">
                     {m.l.name}
-                    <span>{m.l.secondaryName}</span>
                   </div>
                   <div className="mb-item-tags">{m.l.craftFocus.slice(0, 3).join(" · ")}</div>
                 </div>

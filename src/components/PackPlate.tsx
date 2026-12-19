@@ -55,7 +55,7 @@ export function PackPlate({
       {showCaption && (
         <figcaption className="editorial-plate-caption pack-plate-caption">
           {code && <span className="plate-code">{code}</span>}
-          {index !== undefined && <span className="plate-code">FIG. {String(index).padStart(2, "0")}</span>}
+          {index !== undefined && <span className="plate-code">{messages.ui.fig} {String(index).padStart(2, "0")}</span>}
           <span>{caption}</span>
         </figcaption>
       )}
