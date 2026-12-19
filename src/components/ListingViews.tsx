@@ -27,7 +27,7 @@ function useL() {
 }
 
 export function ColumnsIndex({ lists }: { lists: Record<string, PostSummary[]> }) {
-  const { messages, fmt, foreign, L } = useL();
+  const { messages, fmt, foreign, L, href } = useL();
   return (
     <div className="page-shell">
       <LocalizedPageHeader kind="columns" />
@@ -40,12 +40,12 @@ export function ColumnsIndex({ lists }: { lists: Record<string, PostSummary[]> }
               <div className="topic-kicker">
                 {cm.zh} · {fmt(messages.columnsPage.pieces, { n: list.length })}
               </div>
-              <Link href={`/columns/${col.id}`} className="topic-title">
+              <Link href={href(`/columns/${col.id}`)} className="topic-title">
                 {cm.zh}
               </Link>
               <p className="topic-deck">{cm.longDeck}</p>
               <div style={{ marginTop: "1.35rem", maxWidth: "24rem" }}>
-                <Link href={`/columns/${col.id}`} aria-label={fmt(messages.columnsPage.enterAria, { name: cm.zh })}>
+                <Link href={href(`/columns/${col.id}`)} aria-label={fmt(messages.columnsPage.enterAria, { name: cm.zh })}>
                   <EditorialPlate column={col.id} aspect="compact" />
                 </Link>
               </div>
@@ -53,7 +53,7 @@ export function ColumnsIndex({ lists }: { lists: Record<string, PostSummary[]> }
             <ul className="topic-list">
               {list.map((post) => (
                 <li key={post.slug}>
-                  <Link href={`/articles/${post.slug}`}>
+                  <Link href={href(`/articles/${post.slug}`)}>
                     {L(post).title}
                     <span className="sm">
                       {post.date}
@@ -70,7 +70,7 @@ export function ColumnsIndex({ lists }: { lists: Record<string, PostSummary[]> }
 }
 
 export function TopicsIndex({ lists }: { lists: Record<string, PostSummary[]> }) {
-  const { messages, fmt, foreign, L } = useL();
+  const { messages, fmt, foreign, L, href } = useL();
   return (
     <div className="page-shell">
       <LocalizedPageHeader kind="topics" />
@@ -81,13 +81,13 @@ export function TopicsIndex({ lists }: { lists: Record<string, PostSummary[]> })
           <section key={topic.id} className="topic-band">
             <div>
               <div className="topic-kicker">{messages.ui.topicNo} · {fmt(messages.topicsPage.pieces, { n: list.length })}</div>
-              <Link href={`/topics/${topic.id}`} className="topic-title">
+              <Link href={href(`/topics/${topic.id}`)} className="topic-title">
                 {tm.zh}
                 <span className="cjk">{tm.zh}</span>
               </Link>
               <p className="topic-deck">{tm.longDeck}</p>
               <div style={{ marginTop: "1.35rem", maxWidth: "24rem" }}>
-                <Link href={`/topics/${topic.id}`} aria-label={fmt(messages.topicsPage.enterAria, { name: tm.zh })}>
+                <Link href={href(`/topics/${topic.id}`)} aria-label={fmt(messages.topicsPage.enterAria, { name: tm.zh })}>
                   {TOPIC_PLATES[topic.id] ? <PackPlate image={TOPIC_PLATES[topic.id]} aspect="compact" showCaption={false} /> : <EditorialPlate column={TOPIC_PLATE[topic.id] ?? "connoisseur"} aspect="compact" />}
                 </Link>
               </div>
@@ -95,7 +95,7 @@ export function TopicsIndex({ lists }: { lists: Record<string, PostSummary[]> })
             <ul className="topic-list">
               {list.map((post) => (
                 <li key={post.slug}>
-                  <Link href={`/articles/${post.slug}`}>
+                  <Link href={href(`/articles/${post.slug}`)}>
                     {L(post).title}
                     <span className="sm">
                       {columnName(messages, post.column)} · {post.date}
@@ -112,11 +112,11 @@ export function TopicsIndex({ lists }: { lists: Record<string, PostSummary[]> })
 }
 
 export function ColumnDetail({ colId, colEn, posts }: { colId: ColumnId; colEn: string; posts: PostSummary[] }) {
-  const { messages, fmt, foreign, L } = useL();
+  const { messages, fmt, foreign, L, href } = useL();
   const cm = messages.columns[colId as ColKey];
   return (
     <div className="page-shell">
-      <Link href="/columns" className="back-link">
+      <Link href={href("/columns")} className="back-link">
         {messages.columnsPage.back}
       </Link>
       <div className="page-header column-header-grid">
@@ -134,7 +134,7 @@ export function ColumnDetail({ colId, colEn, posts }: { colId: ColumnId; colEn: 
 
       <div className="stories">
         {posts.map((post, idx) => (
-          <Link key={post.slug} href={`/articles/${post.slug}`} className={`story ${idx === 0 ? "wide" : ""}`}>
+          <Link key={post.slug} href={href(`/articles/${post.slug}`)} className={`story ${idx === 0 ? "wide" : ""}`}>
             <div className="story-num">{String(idx + 1).padStart(2, "0")}</div>
             <div className="story-body">
               <div className="story-cat">
@@ -153,11 +153,11 @@ export function ColumnDetail({ colId, colEn, posts }: { colId: ColumnId; colEn: 
 }
 
 export function TopicDetail({ topicId, topicEn, posts }: { topicId: string; topicEn: string; posts: PostSummary[] }) {
-  const { messages, fmt, foreign, L } = useL();
+  const { messages, fmt, foreign, L, href } = useL();
   const tm = messages.topics[topicId as TopKey];
   return (
     <div className="page-shell">
-      <Link href="/topics" className="back-link">
+      <Link href={href("/topics")} className="back-link">
         {messages.home.allTopics.replace(" →", "").replace(/^/, "← ")}
       </Link>
       <div className="page-header">
@@ -176,7 +176,7 @@ export function TopicDetail({ topicId, topicEn, posts }: { topicId: string; topi
 
       <div className="latest">
         {posts.map((post) => (
-          <Link key={post.slug} href={`/articles/${post.slug}`} className="latest-row">
+          <Link key={post.slug} href={href(`/articles/${post.slug}`)} className="latest-row">
             <span className="d">{post.date}</span>
             <span className="c">{columnName(messages, post.column)}</span>
             <span className="lt">

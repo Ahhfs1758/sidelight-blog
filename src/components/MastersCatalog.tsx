@@ -8,7 +8,7 @@ import { useLocale } from "./LocaleProvider";
 import { localizeCraftTag, localizeMaster, localizeWork } from "@/lib/i18n/content";
 
 export function MastersCatalog({ masters, tags }: { masters: Master[]; tags: { tag: string; count: number }[] }) {
-  const { locale, messages, fmt } = useLocale();
+  const { locale, messages, fmt, href } = useLocale();
   const t = messages.masters;
   const hitTitle = (m: Master, title: string) => {
     const i = m.works.findIndex((w) => w.title === title);
@@ -86,7 +86,7 @@ export function MastersCatalog({ masters, tags }: { masters: Master[]; tags: { t
       )}
 
       {lead && (
-        <Link href={"/masters/" + lead.m.slug} className="master-lead">
+        <Link href={href("/masters/" + lead.m.slug)} className="master-lead">
           <div className="master-lead-seal" aria-hidden="true">
             {localizeMaster(lead.m, locale).name.slice(0, 1)}
           </div>
@@ -123,7 +123,7 @@ export function MastersCatalog({ masters, tags }: { masters: Master[]; tags: { t
           {rest.map(({ m, hits }) => {
             const idx = masters.findIndex((x) => x.slug === m.slug) + 1;
             return (
-              <Link key={m.slug} href={"/masters/" + m.slug} className="master-card">
+              <Link key={m.slug} href={href("/masters/" + m.slug)} className="master-card">
                 <div className="master-card-top">
                   <span className="master-card-no">{String(idx).padStart(2, "0")}</span>
                   <span className="master-card-count">{fmt(t.worksShort, { n: m.works.length })}</span>

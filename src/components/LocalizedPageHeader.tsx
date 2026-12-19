@@ -6,7 +6,7 @@ import { useLocale } from "./LocaleProvider";
 type HeaderKind = "archive" | "search" | "notFound" | "columns" | "topics";
 
 export function LocalizedPageHeader({ kind, count }: { kind: HeaderKind; count?: number }) {
-  const { messages, fmt } = useLocale();
+  const { messages, fmt, href } = useLocale();
 
   if (kind === "notFound") {
     const t = messages.notFound;
@@ -18,10 +18,10 @@ export function LocalizedPageHeader({ kind, count }: { kind: HeaderKind; count?:
         </h1>
         <p className="page-deck">{t.deck}</p>
         <div className="utility-actions" style={{ marginTop: "2rem" }}>
-          <Link href="/" className="btn btn-primary">
+          <Link href={href("/")} className="btn btn-primary">
             {t.home}
           </Link>
-          <Link href="/search" className="btn btn-ghost">
+          <Link href={href("/search")} className="btn btn-ghost">
             {t.search}
           </Link>
         </div>

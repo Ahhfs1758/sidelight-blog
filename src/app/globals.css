@@ -45,8 +45,8 @@
   --line: rgba(18, 18, 17, 0.11);
   --line-strong: rgba(18, 18, 17, 0.24);
   --sidelight: #E8D7B8;
-  --ember: #B8956A;
-  --ember-soft: rgba(184, 149, 106, 0.08);
+  --ember: #75542B;
+  --ember-soft: rgba(117, 84, 43, 0.09);
   --display: "Bodoni Moda", "Noto Serif SC", Georgia, serif;
   --serif: "Instrument Serif", "Noto Serif SC", Georgia, serif;
   --sans: "Geist", -apple-system, BlinkMacSystemFont, "Helvetica Neue", Helvetica, Arial, sans-serif;
@@ -64,8 +64,8 @@ html[data-reading-theme="sepia"] {
   --mute: #6B6156;
   --line: rgba(31, 27, 22, 0.13);
   --line-strong: rgba(31, 27, 22, 0.26);
-  --ember: #9D7447;
-  --ember-soft: rgba(157, 116, 71, 0.09);
+  --ember: #704E26;
+  --ember-soft: rgba(112, 78, 38, 0.10);
 }
 html[data-reading-theme="dark"] {
   --paper: #121210;
@@ -1614,8 +1614,8 @@ html[data-reading-theme="dark"] .editorial-plate-frame {
   --ink: #121211;
   --mute: #5A5A54;
   --line: rgba(18, 18, 17, 0.11);
-  --ember: #B8956A;
-  --ember-soft: rgba(184, 149, 106, 0.08);
+  --ember: #75542B;
+  --ember-soft: rgba(117, 84, 43, 0.09);
   background: var(--paper);
   color: var(--ink);
 }
@@ -1625,8 +1625,8 @@ html[data-reading-theme="dark"] .editorial-plate-frame {
   --ink: #1F1B16;
   --mute: #6B6156;
   --line: rgba(31, 27, 22, 0.13);
-  --ember: #9D7447;
-  --ember-soft: rgba(157, 116, 71, 0.09);
+  --ember: #704E26;
+  --ember-soft: rgba(112, 78, 38, 0.10);
   background: var(--paper);
   color: var(--ink);
 }
@@ -2362,10 +2362,12 @@ html[data-reading-theme="dark"] .article-sticky-bar {
 .strata-tab .st-no { font-family: var(--mono); font-size: 0.72rem; letter-spacing: 0.12em; }
 .strata-tab .st-zh {
   font-family: var(--cjk);
-  font-size: 0.7rem;
-  white-space: nowrap;
-  overflow: hidden;
-  text-overflow: ellipsis;
+  font-size: 0.68rem;
+  line-height: 1.25;
+  text-align: center;
+  white-space: normal;
+  word-break: break-word;
+  overflow-wrap: anywhere;
   max-width: 100%;
 }
 .strata-tab:hover { color: #F6F5F0; background: #181715; }
@@ -3587,3 +3589,57 @@ html[data-locale="ar"] .prose, html[data-locale="ar"] .prose .p-zh { line-height
 .topic-detail-plate { margin: 0 0 2.6rem; }
 [dir="rtl"] .pack-plate-hint { right: auto; left: 0.8rem; }
 
+
+/* v2.0: 390px mobile language switcher — never overflow viewport */
+@media (max-width: 640px) {
+  .lang-switcher { position: static; }
+  .lang-menu {
+    position: fixed;
+    top: 3.6rem;
+    inset-inline-start: 0.75rem;
+    inset-inline-end: 0.75rem;
+    width: auto;
+    max-width: calc(100vw - 1.5rem);
+  }
+}
+
+/* v2.0: Multi-image DarkroomLightbox navigation & counter */
+.lightbox-counter {
+  font-family: var(--mono);
+  font-size: 11px;
+  letter-spacing: 0.14em;
+  color: rgba(232, 215, 184, 0.78);
+  padding-inline-end: 0.4rem;
+}
+.lightbox-nav {
+  position: fixed;
+  top: 50%;
+  transform: translateY(-50%);
+  z-index: 120;
+  width: 2.6rem;
+  height: 2.6rem;
+  border-radius: 999px;
+  border: 1px solid rgba(232, 215, 184, 0.3);
+  background: rgba(12, 12, 11, 0.72);
+  color: #F4F3EF;
+  font-size: 1.15rem;
+  line-height: 1;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  transition: border-color 0.18s ease, background-color 0.18s ease, color 0.18s ease;
+}
+.lightbox-nav:hover, .lightbox-nav:focus-visible {
+  border-color: #E8D7B8;
+  background: rgba(26, 24, 21, 0.92);
+  color: #E8D7B8;
+  outline: none;
+}
+.lightbox-nav.is-prev { inset-inline-start: 1rem; }
+.lightbox-nav.is-next { inset-inline-end: 1rem; }
+@media (max-width: 640px) {
+  .lightbox-nav { width: 2.2rem; height: 2.2rem; font-size: 1rem; }
+  .lightbox-nav.is-prev { inset-inline-start: 0.5rem; }
+  .lightbox-nav.is-next { inset-inline-end: 0.5rem; }
+}

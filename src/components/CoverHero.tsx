@@ -12,7 +12,7 @@ export function CoverHero({
   leadSlug: string;
   totalPosts: number;
 }) {
-  const { messages, fmt } = useLocale();
+  const { messages, fmt, href } = useLocale();
   const h = messages.home;
   const [tilt, setTilt] = useState({ x: 0, y: 0 });
   const [angle, setAngle] = useState(24);
@@ -122,11 +122,11 @@ export function CoverHero({
           </div>
           <p className="cover-deck">{messages.footer.tagline}</p>
           <div className="cover-actions">
-            <Link href={`/articles/${leadSlug}`} className="cover-glass-btn is-primary">
+            <Link href={href(`/articles/${leadSlug}`)} className="cover-glass-btn is-primary">
               <span>{h.readLead}</span>
               <span aria-hidden="true">→</span>
             </Link>
-            <Link href="/archive" className="cover-glass-btn">
+            <Link href={href("/archive")} className="cover-glass-btn">
               <span>{fmt(h.allNotes, { n: totalPosts })}</span>
             </Link>
           </div>

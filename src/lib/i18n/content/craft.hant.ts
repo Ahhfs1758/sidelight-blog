@@ -24,7 +24,7 @@ export const HANT_CRAFT: Record<"zh-HK" | "zh-TW", { defaults: Record<string, Cr
    "inlay": {
     "craft": "鑲嵌 · 螺鈿與金銀",
     "curing": "22–27°C · 75–85% RH",
-    "process": "平脱鑲嵌 · 罩明磨顯",
+    "process": "平脫鑲嵌 · 罩明磨顯",
     "stratum": "鑲嵌與罩明層"
    },
    "connoisseur": {
@@ -46,13 +46,13 @@ export const HANT_CRAFT: Record<"zh-HK" | "zh-TW", { defaults: Record<string, Cr
     "stratum": "生漆原料"
    },
    "shadow-room-humidity": {
-    "craft": "蔭房 · 温濕度控制",
-    "process": "逐道蔭乾 · 温濕平衡",
+    "craft": "蔭房 · 溫濕度控制",
+    "process": "逐道蔭乾 · 溫濕平衡",
     "stratum": "全層固化"
    },
    "dry-lacquer-ramie": {
-    "craft": "乾漆夾紵 · 脱胎",
-    "process": "夏布夾紵 · 脱胎成形",
+    "craft": "乾漆夾紵 · 脫胎",
+    "process": "夏布夾紵 · 脫胎成形",
     "stratum": "L5 夾紵胎骨"
    },
    "wood-core-linen": {
@@ -86,8 +86,8 @@ export const HANT_CRAFT: Record<"zh-HK" | "zh-TW", { defaults: Record<string, Cr
     "stratum": "L2 鑲嵌層"
    },
    "pingtuo-gold-glaze": {
-    "craft": "平脱 · 描金罩明",
-    "process": "金銀片平脱 · 透明漆罩明",
+    "craft": "平脫 · 描金罩明",
+    "process": "金銀片平脫 · 透明漆罩明",
     "stratum": "L2 鑲嵌層"
    },
    "xipi-marbled-lacquer": {
@@ -241,7 +241,7 @@ export const TAG_HANT: Record<"zh-HK" | "zh-TW", Record<string, string>> = {
   "犀皮漆": "犀皮漆",
   "漆砂砚": "漆砂硯",
   "刻漆": "刻漆",
-  "脱胎漆器": "脱胎漆器",
+  "脱胎漆器": "脫胎漆器",
   "漆画": "漆畫",
   "断纹": "斷紋",
   "漆立体": "漆立體",

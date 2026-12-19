@@ -2,37 +2,39 @@ import type { MetadataRoute } from "next";
 import { getAllPosts } from "@/lib/posts";
 import { COLUMNS, SITE, TOPICS } from "@/lib/site";
 import { MASTERS } from "@/lib/masters";
+import { DEFAULT_LOCALE, LOCALES } from "@/lib/i18n/locales";
 
 export default function sitemap(): MetadataRoute.Sitemap {
   const baseUrl = SITE.url.replace(/\/$/, "");
   const posts = getAllPosts();
 
-  const staticRoutes = ["", "/columns", "/topics", "/masters", "/archive", "/search", "/studio", "/about"].map(
-    (route) => ({
-      url: `${baseUrl}${route}`,
-      lastModified: new Date("2026-12-18"),
-    })
-  );
+  const routeDefs: { path: string; lastModified: Date }[] = [
+    ...["", "/columns", "/topics", "/masters", "/archive", "/search", "/studio", "/about"].map((path) => ({
+      path,
+      lastModified: new Date("2026-12-20"),
+    })),
+    ...COLUMNS.map((c) => ({ path: `/columns/${c.id}`, lastModified: new Date("2026-12-20") })),
+    ...TOPICS.map((t) => ({ path: `/topics/${t.id}`, lastModified: new Date("2026-12-20") })),
+    ...posts.map((p) => ({ path: `/articles/${p.slug}`, lastModified: new Date(p.date) })),
+    ...MASTERS.map((m) => ({ path: `/masters/${m.slug}`, lastModified: new Date("2026-12-20") })),
+  ];
 
-  const columnRoutes = COLUMNS.map((c) => ({
-    url: `${baseUrl}/columns/${c.id}`,
-    lastModified: new Date("2026-12-18"),
-  }));
+  const entries: MetadataRoute.Sitemap = [];
+  for (const { path, lastModified } of routeDefs) {
+    const languages: Record<string, string> = {};
+    for (const l of LOCALES) {
+      languages[l.code] = `${baseUrl}/${l.code}${path}`;
+    }
+    languages["x-default"] = `${baseUrl}/${DEFAULT_LOCALE}${path}`;
 
-  const topicRoutes = TOPICS.map((t) => ({
-    url: `${baseUrl}/topics/${t.id}`,
-    lastModified: new Date("2026-12-18"),
-  }));
+    for (const l of LOCALES) {
+      entries.push({
+        url: `${baseUrl}/${l.code}${path}`,
+        lastModified,
+        alternates: { languages },
+      });
+    }
+  }
 
-  const postRoutes = posts.map((p) => ({
-    url: `${baseUrl}/articles/${p.slug}`,
-    lastModified: new Date(p.date),
-  }));
-
-  const masterRoutes = MASTERS.map((m) => ({
-    url: baseUrl + "/masters/" + m.slug,
-    lastModified: new Date("2026-12-19"),
-  }));
-
-  return [...masterRoutes, ...staticRoutes, ...columnRoutes, ...topicRoutes, ...postRoutes];
+  return entries;
 }

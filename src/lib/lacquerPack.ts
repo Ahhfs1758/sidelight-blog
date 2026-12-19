@@ -8,7 +8,7 @@ export const POST_HEROES: Record<string, PackImage> = {
   "src": "/images/lacquer-pack/post-tuiguang-luster.webp",
   "caption": {
    "zh": "侧光掠过刚推光的黑漆器面，镜面之下藏着温润的暗光",
-   "hk": "側光掠過剛推光的黑漆器面，鏡面之下藏着温潤的暗光",
+   "hk": "側光掠過剛推光的黑漆器面，鏡面之下藏着溫潤的暗光",
    "tw": "側光掠過剛推光的黑漆器面，鏡面之下藏著溫潤的暗光",
    "en": "Raking light across a freshly polished black tuiguang surface, with a warm hidden luster beneath the mirror film"
   }
@@ -35,7 +35,7 @@ export const POST_HEROES: Record<string, PackImage> = {
   "src": "/images/lacquer-pack/post-dry-lacquer-ramie.webp",
   "caption": {
    "zh": "脱胎夹纻器壁断面，可见层层麻布与深色大漆粘结的肌理",
-   "hk": "脱胎夾紵器壁斷面，可見層層麻布與深色大漆粘結的肌理",
+   "hk": "脫胎夾紵器壁斷面，可見層層麻布與深色大漆粘結的肌理",
    "tw": "脫胎夾紵器壁斷面，可見層層麻布與深色大漆粘結的肌理",
    "en": "Cross-section of a dry-lacquer vessel wall, showing layers of ramie cloth bonded with dark urushi"
   }
@@ -98,7 +98,7 @@ export const POST_HEROES: Record<string, PackImage> = {
   "src": "/images/lacquer-pack/post-pingtuo-gold-glaze.webp",
   "caption": {
    "zh": "琥珀色罩漆之下，平脱金花团纹柔和发光",
-   "hk": "琥珀色罩漆之下，平脱金花團紋柔和發光",
+   "hk": "琥珀色罩漆之下，平脫金花團紋柔和發光",
    "tw": "琥珀色罩漆之下，平脫金花團紋柔和發光",
    "en": "A flush-inlaid gold floral medallion glowing softly beneath an amber lacquer overcoat"
   }

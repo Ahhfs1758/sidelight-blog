@@ -23,7 +23,7 @@ export function HomeBody({
   columnCounts: Record<string, number>;
   topicPosts: Record<string, PostSummary[]>;
 }) {
-  const { locale, messages, fmt } = useLocale();
+  const { locale, messages, fmt, href } = useLocale();
   const h = messages.home;
   const foreign = isForeignLocale(locale);
   const L = (p: PostSummary) => localizePost(p, locale);
@@ -37,7 +37,7 @@ export function HomeBody({
             <div className="feature-label">
               {h.leadEssay} · {columnName(messages, lead.column)} · {lead.date}
             </div>
-            <Link href={`/articles/${lead.slug}`} className="feature-title-link">
+            <Link href={href(`/articles/${lead.slug}`)} className="feature-title-link">
               <h2 className="feature-title">
                 {leadL.title}
                 {!foreign && <span className="cjk">{leadL.subtitle}</span>}
@@ -45,7 +45,7 @@ export function HomeBody({
             </Link>
             <p className="feature-deck">{h.leadDeck}</p>
             <div className="feature-meta-row">
-              <Link href={`/articles/${lead.slug}`} className="feature-go">
+              <Link href={href(`/articles/${lead.slug}`)} className="feature-go">
                 {h.readEssay} <span />
               </Link>
               <span className="feature-stats">
@@ -54,7 +54,7 @@ export function HomeBody({
             </div>
           </div>
 
-          <Link href={`/articles/${lead.slug}`} className="feature-plate-link" aria-label={leadL.title}>
+          <Link href={href(`/articles/${lead.slug}`)} className="feature-plate-link" aria-label={leadL.title}>
             {POST_HEROES[lead.slug] ? <PackPlate image={POST_HEROES[lead.slug]} aspect="card" showCaption /> : null}
           </Link>
         </div>
@@ -73,7 +73,7 @@ export function HomeBody({
             return (
               <Link
                 key={post.slug}
-                href={`/articles/${post.slug}`}
+                href={href(`/articles/${post.slug}`)}
                 className={`story ${isWide ? "wide" : ""}`}
               >
                 <div className="story-num">{num}</div>
@@ -95,13 +95,13 @@ export function HomeBody({
       <section className="sec">
         <div className="sec-head">
           <h2>{h.columns}</h2>
-          <Link href="/columns">{h.allColumns}</Link>
+          <Link href={href("/columns")}>{h.allColumns}</Link>
         </div>
         <div className="col-strip">
           {COLUMNS.map((col, idx) => {
             const cm = messages.columns[col.id];
             return (
-              <Link key={col.id} href={`/columns/${col.id}`} className="col-card">
+              <Link key={col.id} href={href(`/columns/${col.id}`)} className="col-card">
                 <div>
                   <div className="col-index">0{idx + 1}</div>
                   <div className="zh">{cm.zh}</div>
@@ -125,7 +125,7 @@ export function HomeBody({
               </div>
               <h2>{h.topicsTitle}</h2>
             </div>
-            <Link href="/topics">{h.allTopics}</Link>
+            <Link href={href("/topics")}>{h.allTopics}</Link>
           </div>
 
           <div className="dark-topics-grid">
@@ -138,14 +138,14 @@ export function HomeBody({
                     <span className="dark-topic-num">{messages.ui.topicNo} 0{idx + 1}</span>
                     <span className="dark-topic-count">{fmt(h.pieces, { n: list.length })}</span>
                   </div>
-                  <Link href={`/topics/${topic.id}`} className="dark-topic-title">
+                  <Link href={href(`/topics/${topic.id}`)} className="dark-topic-title">
                     {tm.zh}
                   </Link>
                   <p className="dark-topic-deck">{tm.deck}</p>
                   <ul className="dark-topic-list">
                     {list.slice(0, 4).map((post) => (
                       <li key={post.slug}>
-                        <Link href={`/articles/${post.slug}`}>
+                        <Link href={href(`/articles/${post.slug}`)}>
                           <span className="dt-zh">{L(post).title}</span>
                           <span className="dt-date">{post.date}</span>
                         </Link>
@@ -164,13 +164,13 @@ export function HomeBody({
       <section className="sec">
         <div className="sec-head">
           <h2>{h.completeIndex}</h2>
-          <Link href="/archive">{fmt(h.fullArchive, { n: posts.length })}</Link>
+          <Link href={href("/archive")}>{fmt(h.fullArchive, { n: posts.length })}</Link>
         </div>
         <div className="latest">
           {posts.slice(0, 8).map((post) => {
             const lp = L(post);
             return (
-              <Link key={post.slug} href={`/articles/${post.slug}`} className="latest-row">
+              <Link key={post.slug} href={href(`/articles/${post.slug}`)} className="latest-row">
                 <span className="d">{post.date}</span>
                 <span className="c">{columnName(messages, post.column)}</span>
                 <span className="lt">
@@ -194,7 +194,7 @@ export function HomeBody({
             <a href="/rss.xml" className="btn btn-ghost">
               {messages.footer.rss}
             </a>
-            <Link href="/studio" className="btn btn-primary">
+            <Link href={href("/studio")} className="btn btn-primary">
               {h.openStudio}
             </Link>
           </div>

@@ -1,6 +1,6 @@
 "use client";
 
-import { PlateLightbox } from "./PlateLightbox";
+import { PlateLightbox, type LightboxSlide } from "./PlateLightbox";
 import { useLocale } from "./LocaleProvider";
 import { DARK_PLATES, type PackImage } from "@/lib/lacquerPack";
 import type { Locale } from "@/lib/i18n/locales";
@@ -20,6 +20,8 @@ export function PackPlate({
   eager = false,
   code,
   index,
+  gallery,
+  galleryIndex,
 }: {
   image: PackImage;
   aspect?: "wide" | "card" | "compact" | "inline";
@@ -28,6 +30,8 @@ export function PackPlate({
   eager?: boolean;
   code?: string;
   index?: number;
+  gallery?: LightboxSlide[];
+  galleryIndex?: number;
 }) {
   const { locale, messages } = useLocale();
   const caption = packCaption(image, locale);
@@ -64,7 +68,13 @@ export function PackPlate({
 
   if (!lightbox) return figure;
   return (
-    <PlateLightbox src={image.src} caption={caption} code={code}>
+    <PlateLightbox
+      src={image.src}
+      caption={caption}
+      code={code ?? (index !== undefined ? `${messages.ui.fig} ${String(index).padStart(2, "0")}` : undefined)}
+      gallery={gallery}
+      initialIndex={galleryIndex}
+    >
       {figure}
     </PlateLightbox>
   );

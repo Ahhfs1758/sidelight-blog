@@ -1,14 +1,14 @@
 "use client";
 
-import { createContext, useCallback, useContext, useEffect, useMemo, useState } from "react";
+import { createContext, useCallback, useContext, useEffect, useMemo } from "react";
+import { usePathname, useRouter } from "next/navigation";
 import {
   DEFAULT_LOCALE,
   LOCALE_STORAGE_KEY,
   getLocaleMeta,
-  isLocale,
-  matchBrowserLanguage,
   type Locale,
 } from "@/lib/i18n/locales";
+import { LOCALE_COOKIE, localePath, stripLocale } from "@/lib/i18n/routing";
 import { MESSAGES, type Messages } from "@/lib/i18n/messages";
 
 interface LocaleContextValue {
@@ -16,6 +16,8 @@ interface LocaleContextValue {
   messages: Messages;
   dir: "ltr" | "rtl";
   setLocale: (locale: Locale) => void;
+  /** Prefix an internal path with the active locale. */
+  href: (path: string) => string;
   /** Fill {placeholders} in a message template. */
   fmt: (template: string, vars?: Record<string, string | number>) => string;
 }
@@ -30,70 +32,68 @@ function applyDocumentLocale(locale: Locale) {
   root.setAttribute("data-locale", locale);
 }
 
-function resolveInitialLocale(): Locale {
-  try {
-    const param = new URLSearchParams(window.location.search).get("lang");
-    if (isLocale(param)) {
-      window.localStorage.setItem(LOCALE_STORAGE_KEY, param);
-      return param;
-    }
-  } catch {
-    /* ignore */
-  }
-  try {
-    const saved = window.localStorage.getItem(LOCALE_STORAGE_KEY);
-    if (isLocale(saved)) return saved;
-  } catch {
-    /* ignore */
-  }
-  const langs = navigator.languages && navigator.languages.length ? navigator.languages : [navigator.language];
-  for (const l of langs) {
-    const m = matchBrowserLanguage(l);
-    if (m) return m;
-  }
-  return DEFAULT_LOCALE;
-}
-
-export function LocaleProvider({ children }: { children: React.ReactNode }) {
-  // SSR and the first client render always use zh-CN, so hydration never mismatches.
-  const [locale, setLocaleState] = useState<Locale>(DEFAULT_LOCALE);
+export function LocaleProvider({
+  initialLocale = DEFAULT_LOCALE,
+  children,
+}: {
+  initialLocale?: Locale;
+  children: React.ReactNode;
+}) {
+  const router = useRouter();
+  const pathname = usePathname() || "/";
+  const locale = initialLocale;
 
   useEffect(() => {
-    const initial = resolveInitialLocale();
-    if (initial !== DEFAULT_LOCALE) setLocaleState(initial);
-    applyDocumentLocale(initial);
-  }, []);
-
-  const setLocale = useCallback((next: Locale) => {
-    setLocaleState(next);
-    applyDocumentLocale(next);
+    applyDocumentLocale(locale);
     try {
-      window.localStorage.setItem(LOCALE_STORAGE_KEY, next);
+      window.localStorage.setItem(LOCALE_STORAGE_KEY, locale);
+      document.cookie = `${LOCALE_COOKIE}=${locale}; path=/; max-age=31536000; samesite=lax`;
     } catch {
       /* ignore */
     }
-    try {
-      const url = new URL(window.location.href);
-      if (url.searchParams.has("lang")) {
-        url.searchParams.set("lang", next);
-        window.history.replaceState(window.history.state, "", url.toString());
+  }, [locale]);
+
+  const setLocale = useCallback(
+    (next: Locale) => {
+      if (next === locale) return;
+      applyDocumentLocale(next);
+      try {
+        window.localStorage.setItem(LOCALE_STORAGE_KEY, next);
+        document.cookie = `${LOCALE_COOKIE}=${next}; path=/; max-age=31536000; samesite=lax`;
+      } catch {
+        /* ignore */
       }
-    } catch {
-      /* ignore */
-    }
+      const rest = stripLocale(pathname);
+      const search = typeof window !== "undefined" ? window.location.search : "";
+      const hash = typeof window !== "undefined" ? window.location.hash : "";
+      // Remove any legacy ?lang= param when switching via path
+      const sp = new URLSearchParams(search);
+      sp.delete("lang");
+      const qs = sp.toString();
+      const target = localePath(next, rest) + (qs ? "?" + qs : "") + hash;
+      router.push(target);
+    },
+    [locale, pathname, router]
+  );
+
+  const href = useCallback((path: string) => localePath(locale, path), [locale]);
+
+  const fmt = useCallback((template: string, vars?: Record<string, string | number>) => {
+    if (!vars) return template;
+    return template.replace(/\{(\w+)\}/g, (_, k) => (k in vars ? String(vars[k]) : `{${k}}`));
   }, []);
 
-  const value = useMemo<LocaleContextValue>(
-    () => ({
+  const value = useMemo<LocaleContextValue>(() => {
+    const meta = getLocaleMeta(locale);
+    return {
       locale,
       messages: MESSAGES[locale],
-      dir: getLocaleMeta(locale).dir,
+      dir: meta.dir,
       setLocale,
-      fmt: (template, vars) =>
-        vars ? template.replace(/\{(\w+)\}/g, (m, k) => (k in vars ? String(vars[k]) : m)) : template,
-    }),
-    [locale, setLocale]
-  );
+      href,
+      fmt,
+    };
+  }, [locale, setLocale, href, fmt]);
 
   return <LocaleContext.Provider value={value}>{children}</LocaleContext.Provider>;
 }

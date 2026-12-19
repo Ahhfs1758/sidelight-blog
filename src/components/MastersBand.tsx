@@ -6,7 +6,7 @@ import { localizeMaster } from "@/lib/i18n/content";
 import { useLocale } from "./LocaleProvider";
 
 export function MastersBand() {
-  const { locale, messages, fmt } = useLocale();
+  const { locale, messages, fmt, href } = useLocale();
   const t = messages.masters;
   const leadRaw = MASTERS.find((m) => m.featured) ?? MASTERS[0];
   const lead = { ...leadRaw, l: localizeMaster(leadRaw, locale) };
@@ -36,7 +36,7 @@ export function MastersBand() {
               })}
             </p>
             <div className="masters-band-actions">
-              <Link href="/masters" className="masters-band-btn">
+              <Link href={href("/masters")} className="masters-band-btn">
                 {t.bandEnter}
               </Link>
               <a href="/downloads/urushi-life-masters-vol1.md" download className="masters-band-link">
@@ -47,7 +47,7 @@ export function MastersBand() {
         </div>
 
         <div className="masters-band-grid">
-          <Link href={"/masters/" + lead.slug} className="mb-lead">
+          <Link href={href("/masters/" + lead.slug)} className="mb-lead">
             <div className="mb-seal" aria-hidden="true">{lead.l.name.slice(0, 1)}</div>
             <div className="mb-kicker">{t.bandFeatured}</div>
             <div className="mb-name">
@@ -59,7 +59,7 @@ export function MastersBand() {
           </Link>
           <div className="mb-list">
             {others.map((m) => (
-              <Link key={m.slug} href={"/masters/" + m.slug} className="mb-item">
+              <Link key={m.slug} href={href("/masters/" + m.slug)} className="mb-item">
                 <div>
                   <div className="mb-item-name">
                     {m.l.name}

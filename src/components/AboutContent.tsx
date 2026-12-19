@@ -8,7 +8,7 @@ const AND: Record<string, string> = { "zh-CN": "与", "zh-HK": "與", "zh-TW": "
 const SEP: Record<string, string> = { "zh-CN": "、", "zh-HK": "、", "zh-TW": "、", ja: "、", ko: ", ", ar: "، " };
 
 export function AboutContent({ totalPosts }: { totalPosts: number }) {
-  const { locale, messages, fmt } = useLocale();
+  const { locale, messages, fmt, href } = useLocale();
   const a = messages.about;
   const cols = COLUMNS.map((c) => ({ zh: messages.columns[c.id].zh, en: c.en }));
   const cjkParens = locale.startsWith("zh") || locale === "ja";
@@ -79,7 +79,7 @@ export function AboutContent({ totalPosts }: { totalPosts: number }) {
             <div>
               <dt>{a.authoring}</dt>
               <dd>
-                <Link href="/studio" style={{ color: "var(--ember)" }}>
+                <Link href={href("/studio")} style={{ color: "var(--ember)" }}>
                   {a.openStudio}
                 </Link>
               </dd>

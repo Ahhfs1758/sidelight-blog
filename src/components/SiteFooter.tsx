@@ -5,7 +5,7 @@ import { COLUMNS, SITE, TOPICS } from "@/lib/site";
 import { useLocale } from "./LocaleProvider";
 
 export function SiteFooter() {
-  const { messages } = useLocale();
+  const { messages, href } = useLocale();
   const f = messages.footer;
   return (
     <footer className="site-foot">
@@ -20,7 +20,7 @@ export function SiteFooter() {
         <div className="foot-col">
           <h4>{f.columns}</h4>
           {COLUMNS.map((col) => (
-            <Link key={col.id} href={`/columns/${col.id}`}>
+            <Link key={col.id} href={href(`/columns/${col.id}`)}>
               {messages.columns[col.id].zh}
             </Link>
           ))}
@@ -29,7 +29,7 @@ export function SiteFooter() {
         <div className="foot-col">
           <h4>{f.topics}</h4>
           {TOPICS.map((topic) => (
-            <Link key={topic.id} href={`/topics/${topic.id}`}>
+            <Link key={topic.id} href={href(`/topics/${topic.id}`)}>
               {messages.topics[topic.id].zh}
             </Link>
           ))}
@@ -37,11 +37,11 @@ export function SiteFooter() {
 
         <div className="foot-col">
           <h4>{f.publication}</h4>
-          <Link href="/masters">{f.masters}</Link>
-          <Link href="/archive">{f.archive}</Link>
-          <Link href="/search">{f.search}</Link>
-          <Link href="/studio">{f.studio}</Link>
-          <Link href="/about">{f.about}</Link>
+          <Link href={href("/masters")}>{f.masters}</Link>
+          <Link href={href("/archive")}>{f.archive}</Link>
+          <Link href={href("/search")}>{f.search}</Link>
+          <Link href={href("/studio")}>{f.studio}</Link>
+          <Link href={href("/about")}>{f.about}</Link>
           <a href="/rss.xml">{f.rss}</a>
         </div>
       </div>

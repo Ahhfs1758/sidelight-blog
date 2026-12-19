@@ -4,7 +4,8 @@ import Link from "next/link";
 import { Fragment, useEffect, useState } from "react";
 import { Check, Link2 } from "lucide-react";
 import type { PostFull, PostSummary } from "@/lib/posts";
-import { PackPlate } from "./PackPlate";
+import { PackPlate, packCaption } from "./PackPlate";
+import type { LightboxSlide } from "./PlateLightbox";
 import { POST_HEROES, POST_INLINE } from "@/lib/lacquerPack";
 import { CopyLinkButton } from "./CopyLinkButton";
 import type { CraftSpec } from "@/lib/craft";
@@ -66,7 +67,7 @@ export function ArticleReader({
   topicLabel?: { id: string; zh: string; en: string };
   spec?: CraftSpec;
 }) {
-  const { locale, messages, fmt } = useLocale();
+  const { locale, messages, fmt, href } = useLocale();
   const a = messages.article;
   const foreign = isForeignLocale(locale);
   const lp = localizePost(post, locale);
@@ -169,7 +170,7 @@ export function ArticleReader({
 
       <div className="article-wrap">
         <div className="article-sticky-bar">
-          <Link href="/" className="back-link" style={{ marginBottom: 0 }}>
+          <Link href={href("/")} className="back-link" style={{ marginBottom: 0 }}>
             {a.back}
           </Link>
 
@@ -217,13 +218,13 @@ export function ArticleReader({
           <article className="article-main">
             <header>
               <div className="article-kicker">
-                <Link href={`/columns/${post.column}`}>
+                <Link href={href(`/columns/${post.column}`)}>
                   {columnName(messages, post.column)}
                 </Link>
                 {topicLabel && (
                   <>
                     {" / "}
-                    <Link href={`/topics/${topicLabel.id}`}>{a.topicPrefix}{topicName(messages, topicLabel.id)}</Link>
+                    <Link href={href(`/topics/${topicLabel.id}`)}>{a.topicPrefix}{topicName(messages, topicLabel.id)}</Link>
                   </>
                 )}
               </div>
@@ -236,7 +237,7 @@ export function ArticleReader({
                 </div>
                 <div className="article-tags">
                   {tags.map((tag, ti) => (
-                    <Link key={tag} href={`/archive?tag=${encodeURIComponent(post.tags[ti])}`} className="tag-chip">
+                    <Link key={tag} href={href(`/archive?tag=${encodeURIComponent(post.tags[ti])}`)} className="tag-chip">
                       #{tag}
                     </Link>
                   ))}
@@ -285,15 +286,39 @@ export function ArticleReader({
               </p>
             )}
 
-            <div className="article-plate-wrap">
-              {POST_HEROES[post.slug] ? (
-                <PackPlate image={POST_HEROES[post.slug]} aspect="wide" lightbox eager code={messages.ui.plate + " · " + columnName(messages, post.column)} />
-              ) : null}
-            </div>
+            {(() => {
+              const hero = POST_HEROES[post.slug];
+              const inlineList = POST_INLINE[post.slug] ?? [];
+              const heroCode = messages.ui.plate + " · " + columnName(messages, post.column);
+              const gallery: LightboxSlide[] = [
+                ...(hero ? [{ src: hero.src, caption: packCaption(hero, locale), code: heroCode }] : []),
+                ...inlineList.map((f, idx) => ({
+                  src: f.src,
+                  caption: packCaption(f, locale),
+                  code: `${messages.ui.fig} ${String(idx + 1).padStart(2, "0")}`,
+                })),
+              ];
+              return hero ? (
+                <div className="article-plate-wrap">
+                  <PackPlate image={hero} aspect="wide" lightbox eager code={heroCode} gallery={gallery} galleryIndex={0} />
+                </div>
+              ) : null;
+            })()}
 
             {(() => {
               const chunks = splitSections(body.html);
+              const hero = POST_HEROES[post.slug];
               const inline = POST_INLINE[post.slug] ?? [];
+              const heroCode = messages.ui.plate + " · " + columnName(messages, post.column);
+              const gallery: LightboxSlide[] = [
+                ...(hero ? [{ src: hero.src, caption: packCaption(hero, locale), code: heroCode }] : []),
+                ...inline.map((f, idx) => ({
+                  src: f.src,
+                  caption: packCaption(f, locale),
+                  code: `${messages.ui.fig} ${String(idx + 1).padStart(2, "0")}`,
+                })),
+              ];
+              const offset = hero ? 1 : 0;
               const sectionChunks = chunks.filter((c) => c.startsWith("<h2"));
               const lead = chunks.length && !chunks[0].startsWith("<h2") ? chunks[0] : "";
               let figNo = 0;
@@ -309,7 +334,7 @@ export function ArticleReader({
                           figNo += 1;
                           return (
                             <div key={f.src + k} className="inline-figure">
-                              <PackPlate image={f} aspect="inline" lightbox index={figNo} />
+                              <PackPlate image={f} aspect="inline" lightbox index={figNo} gallery={gallery} galleryIndex={offset + figNo - 1} />
                             </div>
                           );
                         })}
@@ -320,7 +345,7 @@ export function ArticleReader({
                     .filter((f) => f.afterSectionIndex >= sectionChunks.length)
                     .map((f) => (
                       <div key={f.src} className="inline-figure">
-                        <PackPlate image={f} aspect="inline" lightbox />
+                        <PackPlate image={f} aspect="inline" lightbox gallery={gallery} galleryIndex={offset + inline.indexOf(f)} />
                       </div>
                     ))}
                 </div>
@@ -330,7 +355,7 @@ export function ArticleReader({
             <nav className="article-nav" aria-label={a.navAria}>
               <div>
                 {prev && (
-                  <Link href={`/articles/${prev.slug}`}>
+                  <Link href={href(`/articles/${prev.slug}`)}>
                     <div className="dir">{a.prev}</div>
                     <div className="t">{titleOf(prev)}</div>
                   </Link>
@@ -338,7 +363,7 @@ export function ArticleReader({
               </div>
               <div className="next">
                 {next && (
-                  <Link href={`/articles/${next.slug}`}>
+                  <Link href={href(`/articles/${next.slug}`)}>
                     <div className="dir">{a.next}</div>
                     <div className="t">{titleOf(next)}</div>
                   </Link>
@@ -362,7 +387,7 @@ export function ArticleReader({
                 </div>
                 <div className="related-grid">
                   {related.map((item) => (
-                    <Link key={item.slug} href={`/articles/${item.slug}`} className="related-card">
+                    <Link key={item.slug} href={href(`/articles/${item.slug}`)} className="related-card">
                       <div>
                         <div className="rc-meta">
                           {columnName(messages, item.column)}

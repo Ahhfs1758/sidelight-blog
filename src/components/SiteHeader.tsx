@@ -8,6 +8,7 @@ import type { SiteSearchDocument } from "@/lib/search";
 import { useLocale } from "./LocaleProvider";
 import { LanguageSwitcher } from "./LanguageSwitcher";
 import { columnName, isForeignLocale, localizeMaster, localizePost } from "@/lib/i18n/content";
+import { stripLocale } from "@/lib/i18n/routing";
 import { MASTERS } from "@/lib/masters";
 
 const NAV_ITEMS = [
@@ -23,10 +24,11 @@ const NAV_ITEMS = [
 
 export function SiteHeader({ searchDocs }: { searchDocs: SiteSearchDocument[] }) {
   const pathname = usePathname();
-  const { locale, messages, fmt } = useLocale();
+  const { locale, messages, fmt, href } = useLocale();
   const t = messages.nav;
   const router = useRouter();
-  const isHome = pathname === "/";
+  const cleanPath = stripLocale(pathname);
+  const isHome = cleanPath === "/";
   const [scrolled, setScrolled] = useState(false);
   const [drawerOpen, setDrawerOpen] = useState(false);
   const [cmdkOpen, setCmdkOpen] = useState(false);
@@ -139,7 +141,7 @@ export function SiteHeader({ searchDocs }: { searchDocs: SiteSearchDocument[] })
   return (
     <>
       <header className={`nav ${navIsCover ? "is-cover" : ""}`}>
-        <Link href="/" className="nav-brand" aria-label={t.homeAria}>
+        <Link href={href("/")} className="nav-brand" aria-label={t.homeAria}>
           {messages.ui.brand}
         </Link>
 
@@ -148,10 +150,10 @@ export function SiteHeader({ searchDocs }: { searchDocs: SiteSearchDocument[] })
             {NAV_ITEMS.map((item) => {
               const active =
                 item.href === "/"
-                  ? pathname === "/"
-                  : pathname === item.href || pathname.startsWith(`${item.href}/`);
+                  ? cleanPath === "/"
+                  : cleanPath === item.href || cleanPath.startsWith(`${item.href}/`);
               return (
-                <Link key={item.href} href={item.href} className={active ? "is-active" : undefined}>
+                <Link key={item.href} href={href(item.href)} className={active ? "is-active" : undefined}>
                   {t[item.key]}
                 </Link>
               );
@@ -194,7 +196,7 @@ export function SiteHeader({ searchDocs }: { searchDocs: SiteSearchDocument[] })
           return (
             <Link
               key={item.href}
-              href={item.href}
+              href={href(item.href)}
               className={active ? "is-active" : undefined}
               onClick={() => setDrawerOpen(false)}
             >
@@ -269,7 +271,7 @@ export function SiteHeader({ searchDocs }: { searchDocs: SiteSearchDocument[] })
             <div className="cmdk-foot">
               <span>{messages.cmdk.foot}</span>
               <Link
-                href={query.trim() ? `/search?q=${encodeURIComponent(query.trim())}` : "/search"}
+                href={href(query.trim() ? `/search?q=${encodeURIComponent(query.trim())}` : "/search")}
                 onClick={() => setCmdkOpen(false)}
                 style={{ color: "var(--ember)" }}
               >

@@ -128,7 +128,7 @@ const GAP = 3;
 type LayerKey = "topcoat" | "decor" | "sealer" | "ground" | "core";
 
 export function StrataExplorer() {
-  const { locale, messages } = useLocale();
+  const { locale, messages, href } = useLocale();
   const st = messages.strata;
   const layerText = (id: string) => st.layers[id as LayerKey];
   const linkLabel = (href: string, fallback: string) => {
@@ -341,7 +341,7 @@ export function StrataExplorer() {
               <div className="strata-links">
                 <div className="strata-links-label">{st.linksLabel}</div>
                 {cur.links.map((l) => (
-                  <Link key={l.href} href={l.href} className="strata-link">
+                  <Link key={l.href} href={href(l.href)} className="strata-link">
                     <span>{linkLabel(l.href, l.label)}</span>
                     <span aria-hidden="true">→</span>
                   </Link>

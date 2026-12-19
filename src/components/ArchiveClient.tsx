@@ -16,7 +16,7 @@ export function ArchiveClient({
   tags: { tag: string; count: number }[];
   initialTag?: string;
 }) {
-  const { locale, messages, fmt } = useLocale();
+  const { locale, messages, fmt, href } = useLocale();
   const t = messages.archive;
   const foreign = isForeignLocale(locale);
   const tagLabel = (tag: string) => {
@@ -111,7 +111,7 @@ export function ArchiveClient({
             </h2>
             <div>
               {list.map((post) => (
-                <Link key={post.slug} href={`/articles/${post.slug}`} className="latest-row">
+                <Link key={post.slug} href={href(`/articles/${post.slug}`)} className="latest-row">
                   <span className="d">{post.date}</span>
                   <span className="c">{columnName(messages, post.column)}</span>
                   <span className="lt">

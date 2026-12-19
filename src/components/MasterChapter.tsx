@@ -27,7 +27,7 @@ export function MasterChapter({
   prev: Master | null;
   next: Master | null;
 }) {
-  const { locale, messages, fmt } = useLocale();
+  const { locale, messages, fmt, href } = useLocale();
   const t = messages.masters;
   const lm = localizeMaster(m, locale);
   const foreign = isForeignLocale(locale);
@@ -38,7 +38,7 @@ export function MasterChapter({
       <section className="master-hero">
         <div className="master-hero-inner">
           <div className="master-hero-top">
-            <Link href="/masters" className="master-back">
+            <Link href={href("/masters")} className="master-back">
               {t.back}
             </Link>
             <span className="master-hero-no">
@@ -169,18 +169,18 @@ export function MasterChapter({
         <nav className="master-nav" aria-label={t.navAria}>
           <div>
             {prev && (
-              <Link href={"/masters/" + prev.slug}>
+              <Link href={href("/masters/" + prev.slug)}>
                 <span className="dir">{t.prev}</span>
                 <span className="t">{localizeMaster(prev, locale).name}</span>
               </Link>
             )}
           </div>
-          <Link href="/masters" className="master-nav-index">
+          <Link href={href("/masters")} className="master-nav-index">
             {t.backIndex}
           </Link>
           <div className="next">
             {next && (
-              <Link href={"/masters/" + next.slug}>
+              <Link href={href("/masters/" + next.slug)}>
                 <span className="dir">{t.next}</span>
                 <span className="t">{localizeMaster(next, locale).name}</span>
               </Link>

@@ -8,33 +8,72 @@ import { countWordsAndMinutes, renderMarkdown } from "@/lib/markdown";
 
 type PreviewTheme = "light" | "sepia" | "dark";
 
-const INITIAL_BODY = [
-  "*True lacquer never shouts in direct light; it waits for an oblique beam to reveal its depth.*",
-  "",
-  "在这里直接用 Markdown 起草「大漆人生」新稿。右侧会按正文排版实时预览，包含英文导语、中文小节标题与斜体引文块。",
-  "",
-  "## 阴影里的观察",
-  "",
-  "不在正光里追逐浮艳，把版面留给胎骨、灰料、荫房固化与推光幽光。写完后可一键导出为带完整 Frontmatter 的 Markdown 文件，直接放入 content/posts/ 目录即可发布。",
-  "",
-  "> Clarity begins when the noise stops.",
-  ">",
-  "> 清晰始于噪音退场的那一刻。",
-].join("\n");
+function getDefaultDraft(locale: string) {
+  if (locale === "zh-HK" || locale === "zh-TW") {
+    return {
+      title: "蔭房出漆後的第一道細炭推磨",
+      enTitle: "First charcoal polish out of the curing room",
+      subtitle: "當漆膜剛過指乾，細炭與水如何在暗處磨出第一層溫潤。",
+      tags: "大漆, 推光, 蔭房",
+      body: [
+        "在這裏直接用 Markdown 起草「大漆人生」新稿。右側會按正文排版即時預覽，包含小節標題與引文區塊。",
+        "",
+        "## 陰影裏的觀察",
+        "",
+        "不在正光裏追逐浮豔，把版面留給胎骨、灰料、蔭房固化與推光幽光。寫完後可一鍵匯出為附帶完整標頭的 Markdown 檔案。",
+        "",
+        "> 清晰始於噪音退場的那一刻。",
+      ].join("\n"),
+    };
+  }
+  if (locale === "zh-CN") {
+    return {
+      title: "荫房出漆后的第一道细炭推磨",
+      enTitle: "First charcoal polish out of the curing room",
+      subtitle: "当漆膜刚过指干，细炭与水如何在暗处磨出第一层温润。",
+      tags: "大漆, 推光, 荫房",
+      body: [
+        "在这里直接用 Markdown 起草「大漆人生」新稿。右侧会按正文排版实时预览，包含小节标题与引文块。",
+        "",
+        "## 阴影里的观察",
+        "",
+        "不在正光里追逐浮艳，把版面留给胎骨、灰料、荫房固化与推光幽光。写完后可一键导出为带完整文件头的 Markdown 文件。",
+        "",
+        "> 清晰始于噪音退场的那一刻。",
+      ].join("\n"),
+    };
+  }
+  return {
+    title: "First charcoal polish out of the curing room",
+    enTitle: "First charcoal polish out of the curing room",
+    subtitle: "How fine charcoal and water coax the first quiet sheen from a newly cured urushi film.",
+    tags: "raw lacquer, polishing, curing room",
+    body: [
+      "Draft a new Urushi Life essay here in Markdown. The live preview pane on the right mirrors the article layout, headings, and pull quotes.",
+      "",
+      "## Notes from the shadow room",
+      "",
+      "Skip the glare of frontal light and leave the page to substrate, mineral ash, curing humidity, and palm-polished depth. Export the finished file with frontmatter in one click.",
+      "",
+      "> Clarity begins when the noise stops.",
+    ].join("\n"),
+  };
+}
 
 export function StudioClient() {
   const { locale, messages, fmt } = useLocale();
   const st = messages.studio;
-  const [title, setTitle] = useState("荫房出漆后的第一道细炭推磨");
-  const [enTitle, setEnTitle] = useState("First charcoal polish out of the curing room");
-  const [subtitle, setSubtitle] = useState("当漆膜刚过指干，细炭与水如何在暗处磨出第一层温润。");
+  const init = getDefaultDraft(locale);
+  const [title, setTitle] = useState(init.title);
+  const [enTitle, setEnTitle] = useState(init.enTitle);
+  const [subtitle, setSubtitle] = useState(init.subtitle);
   const [slug, setSlug] = useState("charcoal-polish-draft");
   const [column, setColumn] = useState<ColumnId>("lacquer");
   const [topic, setTopic] = useState<TopicId | "">("luster");
-  const [tagsText, setTagsText] = useState("大漆, 推光, 荫房");
-  const [date, setDate] = useState("2026-12-18");
-  const [body, setBody] = useState(INITIAL_BODY);
-  const [previewTheme, setPreviewTheme] = useState<PreviewTheme>("light");
+  const [tagsText, setTagsText] = useState(init.tags);
+  const [date, setDate] = useState("2026-12-20");
+  const [body, setBody] = useState(init.body);
+  const [previewTheme, setPreviewTheme] = useState<"light" | "sepia" | "dark">("light");
   const [copied, setCopied] = useState(false);
   const textareaRef = useRef<HTMLTextAreaElement>(null);
 
